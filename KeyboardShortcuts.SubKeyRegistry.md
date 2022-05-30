@@ -18,6 +18,7 @@ Create a SubKeyRegistry.
 **Parameters:**
 _master_: The master KeyRegistry to stay in sync with.
 
+
 ### RegisterExistingShortcuts
 
 

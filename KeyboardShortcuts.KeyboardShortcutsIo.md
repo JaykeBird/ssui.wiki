@@ -17,7 +17,9 @@ Load a list of keyboard shortcuts from a file. The list of available actions is 
 
 **Parameters:**
 _file_: The file to load from.
+
 _list_: A list of actions available to be accessed via keyboard shortcuts.
+
 
 **Exceptions:**
 _System.IO.FileNotFoundException_: Thrown if the file does not exist.
@@ -32,5 +34,7 @@ Write a list of keyboard shortcuts to a file.
 
 **Parameters:**
 _registry_: They keyboard shortcut registry to read from.
+
 _file_: The file to write to.
+
 

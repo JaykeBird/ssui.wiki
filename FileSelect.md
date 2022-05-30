@@ -146,6 +146,7 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 **Parameters:**
 _cs_: The color scheme to apply.
 
+
 ### ClearAllSelectedFiles
 
 
@@ -177,6 +178,7 @@ Select a file.
 **Parameters:**
 _file_: The full path to the file.
 
+
 **Remarks:**
 If there is no file at the specified path, it is not selected.
 
@@ -188,6 +190,7 @@ Select a list of files.
 **Parameters:**
 _files_: An enumeration of files, each string being a separate full path to a file.
 
+
 **Remarks:**
 If there is no file at the specified path, it is not selected.
 
@@ -198,7 +201,9 @@ Check if a file matches against a collection of filters.
 
 **Parameters:**
 _file_: The file path to check.
+
 _filters_: The filters to check against. If using the FileFilter property, split the string via the <c>Split</c> function, splitting with the ";" delimiter.
+
 
 ### OpenFilesForReading
 

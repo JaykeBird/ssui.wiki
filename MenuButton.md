@@ -60,10 +60,13 @@ Apply a color scheme to this control, and set some other optional appearance set
 
 **Parameters:**
 _cs_: The color scheme to apply
+
 _transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the <c>TransparentBack</c> property.
+
 _useAccentColors_: Set if accent colors should be used for this button, rather than the main color scheme colors.
             This can also be achieved with the <c>UseAccentColors</c> property.
             
+
 
 ### ApplyColorScheme(SolidShineUi.HighContrastOption,System.Boolean)
 
@@ -72,7 +75,9 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 
 **Parameters:**
 _hco_: The high-contrast color scheme to apply.
+
 _transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the <c>TransparentBack</c> property.
+
 
 ### MenuButton_Click(System.Object,System.Windows.RoutedEventArgs)
 

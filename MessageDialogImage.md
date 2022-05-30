@@ -10,14 +10,16 @@ The image to use when displaying a message dialog.
 
 ## Methods
 
-### onverter.GetImage(,Converter.MessageDialogImageColor)
+### Converter.GetImage(,Converter.MessageDialogImageColor)
 
 
 Return a 32x32 image to use with a message dialog. If the MessageDialogImage argument is "None", then <c>null</c> is returned.
 
 **Parameters:**
 _image_: The image to display. If "None", then <c>null</c> is returned.
+
 _color_: The color to use for the image. Use black or white for high-contrast themes.
+
 
 ## Fields
 

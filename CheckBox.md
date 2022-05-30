@@ -103,6 +103,7 @@ Sets up the button to be clicked. This must be run before PerformClick.
 **Parameters:**
 _rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
 
+
 ### PerformClick(System.Boolean)
 
 
@@ -110,6 +111,7 @@ If the button is prepared by PerformPress, perform the Click actions, including 
 
 **Parameters:**
 _rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
+
 
 ### DoClick
 

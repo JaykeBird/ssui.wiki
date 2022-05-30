@@ -17,7 +17,9 @@ Attach a handler for the IsEnabledChanged event for a particular MenuItem.
 
 **Parameters:**
 _mi_: The MenuItem to attach to.
+
 _eh_: The event handler to use.
+
 
 **Remarks:**
 When done listening to this event or when deconstructing or cleaning up the UI, call <c>DetachEnabledHandler</c> to detach this event handler.
@@ -29,5 +31,7 @@ Detach a handler for the IsEnabledChanged event for a particular MenuItem.
 
 **Parameters:**
 _mi_: The MenuItem to detach from.
+
 _eh_: The event handler to detach.
+
 

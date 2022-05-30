@@ -133,6 +133,7 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 **Parameters:**
 _cs_: The color scheme to apply.
 
+
 ### ApplyColorScheme(SolidShineUi.HighContrastOption)
 
 
@@ -140,6 +141,7 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 
 **Parameters:**
 _hco_: The high-contrast color scheme to apply.
+
 
 ### DisableMaximizeAction
 

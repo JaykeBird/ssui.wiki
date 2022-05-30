@@ -32,6 +32,7 @@ Create a KeyboardShortcutHandler and connect it to a window.
 **Parameters:**
 _w_: The window to connect to this KeyboardShortcutHandler.
 
+
 ### LoadShortcutsFromList(System.Collections.Generic.List{SolidShineUi.KeyboardShortcuts.KeyboardShortcut})
 
 
@@ -40,6 +41,7 @@ Load in and register a list of keyboard shortcuts.
 **Parameters:**
 _ks_: The list of shortcuts to load.
 
+
 ### LoadShortcutsFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
 
 
@@ -47,7 +49,9 @@ Load in and register keyboard shortcuts from a file. A KeyActionList is needed t
 
 **Parameters:**
 _file_: The file to load from.
+
 _methodList_: The list of actions available for keyboard shortcuts, to use for mapping.
+
 
 **Exceptions:**
 _System.IO.FileNotFoundException_: Thrown if the file cannot be found.
@@ -65,4 +69,5 @@ Write the currently registered keyboard shortcuts to a file, which can be loaded
 
 **Parameters:**
 _file_: 
+
 

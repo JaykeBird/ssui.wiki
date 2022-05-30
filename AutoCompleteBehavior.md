@@ -27,7 +27,9 @@ Used for moving the caret to the end of the suggested auto-completion text.
 
 **Parameters:**
 _sender_: 
+
 _e_: 
+
 
 ### OnTextChanged(System.Object,System.Windows.Controls.TextChangedEventArgs)
 
@@ -36,7 +38,9 @@ Search for auto-completion suggestions.
 
 **Parameters:**
 _sender_: 
+
 _e_: 
+
 
 ## Fields
 

@@ -104,6 +104,7 @@ Close a specific tab in this TabControl.
 **Parameters:**
 _tab_: The tab to close.
 
+
 **Remarks:**
 
 If <paramref name="tab" /> is not in this TabControl, or if the tab closing is cancelled via the TabClosing event, then nothing will happen.

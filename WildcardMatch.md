@@ -17,7 +17,9 @@ Match a string against a given target string with wildcards ("*" and "?" are sup
 
 **Parameters:**
 _text_: The string to test.
+
 _wildcardString_: The string to match against, containing the wildcards.
+
 
 **Remarks:**
 
@@ -38,8 +40,11 @@ Match a string against a given target string with wildcards ("*" and "?" are sup
 
 **Parameters:**
 _text_: The string to test.
+
 _wildcardString_: The string to match against, containing the wildcards.
+
 _ignoreCase_: Set if letter casing is ignored while matching.
+
 
 **Remarks:**
 

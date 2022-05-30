@@ -128,6 +128,7 @@ Create a color scheme with a single preset color as the basis. All other colors 
 **Parameters:**
 _mainColor_: The main base color for this color scheme.
 
+
 ### #ctor(System.Windows.Media.Color,System.Windows.Media.Color)
 
 
@@ -135,7 +136,9 @@ Create a color scheme with a preset color for the basis, and an additional prese
 
 **Parameters:**
 _mainColor_: The main base color for this color scheme.
+
 _accentColor_: The base color to use as the accent color for this color scheme.
+
 
 ### GetHighContrastScheme(SolidShineUi.HighContrastOption)
 
@@ -144,4 +147,5 @@ Create a color scheme with high-contrast colors, based upon one of the available
 
 **Parameters:**
 _hco_: The high-contrast scheme option to create.
+
 

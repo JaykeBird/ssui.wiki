@@ -17,7 +17,9 @@ Reads a ASCII string of the specified length.
 
 **Parameters:**
 _stream_: The stream to read the data from.
+
 _length_: The number of characters in the string.
+
 
 ### ReadSingleBigEndian(System.IO.Stream)
 
@@ -27,6 +29,7 @@ Reads a 4-byte floating point value from the current stream using big-endian enc
 **Parameters:**
 _stream_: The stream to read the data from.
 
+
 ### ReadStringBigEndian(System.IO.Stream,System.Int32)
 
 
@@ -34,7 +37,9 @@ Reads a unicode string of the specified length in big-endian format.
 
 **Parameters:**
 _stream_: The stream to read the data from.
+
 _length_: The number of characters in the string.
+
 
 ### ReadStringBigEndian(System.IO.Stream)
 
@@ -44,6 +49,7 @@ Reads a unicode string from the current stream in big-endian format. The string 
 **Parameters:**
 _stream_: The stream to read the data from.
 
+
 ### ReadUInt16BigEndian(System.IO.Stream)
 
 
@@ -52,6 +58,7 @@ Reads a 2-byte unsigned integer from the current stream using big-endian encodin
 **Parameters:**
 _stream_: The stream to read the data from.
 
+
 ### ReadUInt32BigEndian(System.IO.Stream)
 
 
@@ -59,4 +66,5 @@ Reads a 4-byte unsigned integer from the current stream using big-endian encodin
 
 **Parameters:**
 _stream_: The stream to read the data from.
+
 

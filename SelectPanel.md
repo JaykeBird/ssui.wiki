@@ -134,7 +134,9 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 
 **Parameters:**
 _cs_: The color scheme to apply.
+
 _useLighterBorder_: Set if a lighter border color should be used.
+
 
 ### GetSelectedItemsOfType``1
 

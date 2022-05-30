@@ -36,7 +36,9 @@ Event when the control is loaded.
 
 **Parameters:**
 _sender_: The sender.
+
 _e_: The <see cref="T:System.Windows.RoutedEventArgs" /> instance containing the event data.
+
 
 ### CloseButtonClick(System.Object,System.Windows.RoutedEventArgs)
 
@@ -45,7 +47,9 @@ Action on the button to close the window.
 
 **Parameters:**
 _sender_: The sender.
+
 _e_: The <see cref="T:System.Windows.RoutedEventArgs" /> instance containing the event data.
+
 
 ### RestoreButtonClick(System.Object,System.Windows.RoutedEventArgs)
 
@@ -54,7 +58,9 @@ Changes the view of the window (maximized or normal).
 
 **Parameters:**
 _sender_: The sender.
+
 _e_: The <see cref="T:System.Windows.RoutedEventArgs" /> instance containing the event data.
+
 
 ### MinimizeButtonClick(System.Object,System.Windows.RoutedEventArgs)
 
@@ -63,7 +69,9 @@ Minimizes the Window.
 
 **Parameters:**
 _sender_: The sender.
+
 _e_: The <see cref="T:System.Windows.RoutedEventArgs" /> instance containing the event data.
+
 
 ### GetTopParent
 

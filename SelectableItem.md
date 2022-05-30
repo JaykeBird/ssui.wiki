@@ -97,6 +97,7 @@ Create a SelectableItem to use with a SelectPanel, with the text preset.
 **Parameters:**
 _text_: The text to display in the item.
 
+
 ### #ctor(System.String,System.Windows.Media.ImageSource,System.Double)
 
 
@@ -104,8 +105,11 @@ Create a SelectableItem to use with a SelectPanel, with certain properties prese
 
 **Parameters:**
 _text_: The text to display in the item.
+
 _image_: The image to display in the item. (If the image is wider than 16 pixels, you may need to update the <c>ImageWidth</c> property.) Set to <c>null</c> to not show an image.
+
 _indent_: The left indent to apply to the item's content. The indent can be used to make an improvised tree view.
+
 
 ### DisplayEditText
 

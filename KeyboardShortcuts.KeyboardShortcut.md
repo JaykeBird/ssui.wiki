@@ -10,13 +10,13 @@ Represents a single keyboard shortcut entry.
 
 ## Properties
 
-### andler.Window
+### Handler.Window
 
 
 Get the window that this KeyboardShortcutHandler is connected to. When keys are pressed in this window, this will activate keyboard shortcuts.
 
 
-### andler.KeyRegistry
+### Handler.KeyRegistry
 
 
 Get the KeyRegistry used by this KeyboardShortcutHandler. The KeyRegistry contains a list of all the shortcuts registered.
@@ -60,7 +60,7 @@ Get or set the element associated with this keyboard shortcut and action (such a
 
 ## Methods
 
-### andler.#ctor(System.Windows.Window)
+### Handler.#ctor(System.Windows.Window)
 
 
 Create a KeyboardShortcutHandler and connect it to a window.
@@ -68,7 +68,8 @@ Create a KeyboardShortcutHandler and connect it to a window.
 **Parameters:**
 _w_: The window to connect to this KeyboardShortcutHandler.
 
-### andler.LoadShortcutsFromList(System.Collections.Generic.List{})
+
+### Handler.LoadShortcutsFromList(System.Collections.Generic.List{})
 
 
 Load in and register a list of keyboard shortcuts.
@@ -76,14 +77,17 @@ Load in and register a list of keyboard shortcuts.
 **Parameters:**
 _ks_: The list of shortcuts to load.
 
-### andler.LoadShortcutsFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
+
+### Handler.LoadShortcutsFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
 
 
 Load in and register keyboard shortcuts from a file. A KeyActionList is needed to map the shortcuts to their actions.
 
 **Parameters:**
 _file_: The file to load from.
+
 _methodList_: The list of actions available for keyboard shortcuts, to use for mapping.
+
 
 **Exceptions:**
 _System.IO.FileNotFoundException_: Thrown if the file cannot be found.
@@ -94,7 +98,7 @@ If there is a shortcut in the file that references an action not in the <paramre
 Also, if a shortcut in the file has the same keyboard combination and key as a shortcut already registed, that shortcut is skipped.
 
 
-### andler.WriteShortcutsToFileAsync(System.String)
+### Handler.WriteShortcutsToFileAsync(System.String)
 
 
 Write the currently registered keyboard shortcuts to a file, which can be loaded in later.
@@ -102,14 +106,17 @@ Write the currently registered keyboard shortcuts to a file, which can be loaded
 **Parameters:**
 _file_: 
 
-### Io.LoadFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
+
+### sIo.LoadFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
 
 
 Load a list of keyboard shortcuts from a file. The list of available actions is also needed to map the shortcuts to these actions.
 
 **Parameters:**
 _file_: The file to load from.
+
 _list_: A list of actions available to be accessed via keyboard shortcuts.
+
 
 **Exceptions:**
 _System.IO.FileNotFoundException_: Thrown if the file does not exist.
@@ -117,14 +124,16 @@ _System.IO.FileNotFoundException_: Thrown if the file does not exist.
 **Remarks:**
 If there is a shortcut in this file that reference an action ID that isn't on the <paramref name="list" />, then that shortcut is skipped.
 
-### Io.WriteToFile(SolidShineUi.KeyboardShortcuts.KeyRegistry,System.String)
+### sIo.WriteToFile(SolidShineUi.KeyboardShortcuts.KeyRegistry,System.String)
 
 
 Write a list of keyboard shortcuts to a file.
 
 **Parameters:**
 _registry_: They keyboard shortcut registry to read from.
+
 _file_: The file to write to.
+
 
 ### #ctor(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key,SolidShineUi.KeyboardShortcuts.IKeyAction)
 
@@ -133,8 +142,11 @@ Create a keyboard shortcut entry.
 
 **Parameters:**
 _combination_: The key combination needed, if any, for activating this shortcut.
+
 _key_: The specific key that corresponds to this shortcut.
+
 _action_: The action to perform when this shortcut is activated.
+
 
 ### GenerateKeyString
 

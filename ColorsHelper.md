@@ -151,8 +151,11 @@ Create a color based upon RGB values.
 
 **Parameters:**
 _r_: The red value of the color.
+
 _g_: The green value of the color.
+
 _b_: The blue value of the color.
+
 
 ### CreateFromArgb(System.Byte,System.Byte,System.Byte,System.Byte)
 
@@ -161,9 +164,13 @@ Create a color based upon RGB values, with alpha transparency as well.
 
 **Parameters:**
 _a_: The alpha value (transparency) of the color.
+
 _r_: The red value of the color.
+
 _g_: The green value of the color.
+
 _b_: The blue value of the color.
+
 
 ### CreateFromHex(System.String)
 
@@ -172,6 +179,7 @@ Create a color based upon a hex string.
 
 **Parameters:**
 _hex_: The hex string. Should have 3, 6, or 8 characters (i.e. "FFF", "FF00FF", or "FF00FF00"). The starting hash is also allowed (such as "#FF00FF").
+
 
 **Exceptions:**
 _System.FormatException_: Thrown if the string is not a hex string, or incorrectly formatted (including if the string is not of the length 3, 6, or 8).
@@ -184,14 +192,18 @@ Returns an RGB hex triplet string that corresponds to this color. Note that A (a
 **Parameters:**
 _color_: The color to convert to a hex string.
 
+
 ### Blend(System.Windows.Media.Color,System.Windows.Media.Color,System.Double)
 
 Blends the specified colors together.
 **Parameters:**
 _color_: Color to blend onto the background color.
+
 _backColor_: Color to blend the other color onto.
+
 _amount_: How much of <paramref name="color" /> to keep,
             “on top of” <paramref name="backColor" />. Must be between 0 and 1.
+
 
 ### ToHSV(System.Windows.Media.Color,System.Double@,System.Double@,System.Double@)
 
@@ -200,9 +212,13 @@ Get the HSV values for a particular color.
 
 **Parameters:**
 _color_: The color to convert to HSV.
+
 _hue_: The hue value of the color.
+
 _saturation_: The saturation value of the color.
+
 _value_: The value (also known as brightness) value of the color.
+
 
 ### CreateFromHSV(System.Double,System.Double,System.Double)
 
@@ -211,8 +227,11 @@ Create a color based upon HSV values.
 
 **Parameters:**
 _hue_: The hue of the color.
+
 _saturation_: The saturation of the color.
+
 _value_: The value of the color.
+
 
 ### GetX11Color(System.String)
 
@@ -221,6 +240,7 @@ Get a color from the X11 Color table (<c>System.Windows.Media.Colors</c>) with a
 
 **Parameters:**
 _colorName_: The name of the color to get.
+
 
 **Exceptions:**
 _System.ArgumentException_: Thrown if there is no X11 color with that name.

@@ -61,6 +61,7 @@ Create a StringInputDialog with a color scheme.
 **Parameters:**
 _cs_: The color scheme to use for the window.
 
+
 ### #ctor(SolidShineUi.ColorScheme,System.String,System.String,System.String)
 
 
@@ -68,9 +69,13 @@ Create a StringInputBox with prefilled values.
 
 **Parameters:**
 _cs_: The color scheme to use for the window.
+
 _title_: The title of the window.
+
 _desc_: The description to give to the user.
+
 _value_: The value to place in the text box. By default, the text box is empty.
+
 
 ### InitializeComponent
 

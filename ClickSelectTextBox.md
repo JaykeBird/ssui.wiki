@@ -30,7 +30,9 @@ Handler for when the left mouse button is pressed.
 
 **Parameters:**
 _sender_: The sender of the event.
+
 _e_: Event arguments representing the mouse button being pressed.
+
 
 ### SelectAllText(System.Object,System.Windows.RoutedEventArgs)
 
@@ -39,5 +41,7 @@ Locate the TextBox and have it select all text.
 
 **Parameters:**
 _sender_: The sender of the event.
+
 _e_: Event arguments providing details about the event.
+
 

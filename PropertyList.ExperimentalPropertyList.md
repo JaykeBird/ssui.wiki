@@ -28,6 +28,7 @@ _filter_:
             The filter text to apply. Use <c>null</c> or an empty string to not apply a filter. Start the string with "@" to only filter by property name (not type).
             
 
+
 ### RegisterEditor(System.Type,System.Type)
 
 
@@ -35,7 +36,9 @@ Register an editor for a certain property type. When the control loads an object
 
 **Parameters:**
 _type_: The type to register the <paramref name="editor" /> for.
+
 _editor_: The type of the IPropertyEditor control that will handle viewing and editing <paramref name="type" />.
+
 
 **Exceptions:**
 _System.ArgumentException_: Thrown if the editor type does not inherit the IPropertyEditor interface.
@@ -50,6 +53,7 @@ Unregister the editor for a certain type.
 
 **Parameters:**
 _type_: The property type to unregister the editor of. (For example, enter in <c>typeof(string)</c>, not <c>typeof(StringEditor)</c>).
+
 
 ### InitializeComponent
 
