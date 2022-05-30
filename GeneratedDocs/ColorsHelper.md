@@ -181,11 +181,6 @@ Create a color based upon a hex string.
 **Parameter:**
 _hex_: The hex string. Should have 3, 6, or 8 characters (i.e. "FFF", "FF00FF", or "FF00FF00"). The starting hash is also allowed (such as "#FF00FF").
 
-**Parameters:**
-
-_hex_: The hex string. Should have 3, 6, or 8 characters (i.e. "FFF", "FF00FF", or "FF00FF00"). The starting hash is also allowed (such as "#FF00FF").
-
-
 **Exception:**
 _System.FormatException_: Thrown if the string is not a hex string, or incorrectly formatted (including if the string is not of the length 3, 6, or 8).
 
@@ -235,11 +230,6 @@ Get a color from the X11 Color table (<c>System.Windows.Media.Colors</c>) with a
 **Parameter:**
 _colorName_: The name of the color to get.
 
-**Parameters:**
-
-_colorName_: The name of the color to get.
-
-
 **Exception:**
 _System.ArgumentException_: Thrown if there is no X11 color with that name.
 
@@ -258,11 +248,6 @@ Returns an RGB hex triplet string that corresponds to this color. Note that A (a
 
 **Parameter:**
 _color_: The color to convert to a hex string.
-
-**Parameters:**
-
-_color_: The color to convert to a hex string.
-
 
 ### ToHSV(System.Windows.Media.Color,System.Double@,System.Double@,System.Double@)
 

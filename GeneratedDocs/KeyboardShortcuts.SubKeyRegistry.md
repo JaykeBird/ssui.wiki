@@ -8,9 +8,9 @@ SolidShineUi.KeyboardShortcuts.SubKeyRegistry
 A key registry that has a master key registry that it syncs up with. Useful in scenarios where you want to have multiple layers of shortcuts, with only some layers being applicable at certain points.
 
 
-## Methods
+## Constructors
 
-### #ctor(SolidShineUi.KeyboardShortcuts.KeyRegistry)
+### SubKeyRegistry(SolidShineUi.KeyboardShortcuts.KeyRegistry)
 
 
 Create a SubKeyRegistry.
@@ -18,10 +18,7 @@ Create a SubKeyRegistry.
 **Parameter:**
 _master_: The master KeyRegistry to stay in sync with.
 
-**Parameters:**
-
-_master_: The master KeyRegistry to stay in sync with.
-
+## Methods
 
 ### RegisterExistingShortcuts
 

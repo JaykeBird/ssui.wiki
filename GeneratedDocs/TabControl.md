@@ -5,7 +5,7 @@
 SolidShineUi.TabControl
 ```
 
-A control that can house multiple controls under a number of tabs. Each tab has a title, icon, and close button (see *SolidShineUi.TabItem*).
+A control that can house multiple controls under a number of tabs. Each tab has a title, icon, and close button (see **SolidShineUi.TabItem**).
 
 
 ## Properties
@@ -103,11 +103,6 @@ Close a specific tab in this TabControl.
 
 **Parameter:**
 _tab_: The tab to close.
-
-**Parameters:**
-
-_tab_: The tab to close.
-
 
 **Remarks:**
 

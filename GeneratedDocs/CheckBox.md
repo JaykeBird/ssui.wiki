@@ -8,6 +8,13 @@ SolidShineUi.CheckBox
 A CheckBox control with more customization over the appearance, and a larger box for a more touch-friendly UI.
 
 
+## Constructors
+
+### CheckBox
+
+
+Create a new CheckBox control.
+
 ## Properties
 
 ### BackgroundDisabledBrush
@@ -90,11 +97,6 @@ Gets or sets whether the checkbox should cycle through three states (rather than
 
 ## Methods
 
-### #ctor
-
-
-Create a new CheckBox control.
-
 ### DoClick
 
 
@@ -108,11 +110,6 @@ If the button is prepared by PerformPress, perform the Click actions, including 
 **Parameter:**
 _rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
 
-**Parameters:**
-
-_rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
-
-
 ### PerformPress(System.Boolean)
 
 
@@ -120,11 +117,6 @@ Sets up the button to be clicked. This must be run before PerformClick.
 
 **Parameter:**
 _rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
-
-**Parameters:**
-
-_rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
-
 
 ## Events
 

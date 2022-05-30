@@ -52,12 +52,7 @@ _ctrl_: Set if the Ctrl key is part of this shortcut.
 Get a list of keyboard shortcuts registered to a certain method.
 
 **Parameter:**
-_methodId_: The name of the method. If you used *M:SolidShineUi.KeyboardShortcuts.RoutedEventKeyAction.CreateListFromMenu(SolidShineUi.Menu)* to fill from a menu, the name will be the name of the MenuItem itself.
-
-**Parameters:**
-
-_methodId_: The name of the method. If you used *M:SolidShineUi.KeyboardShortcuts.RoutedEventKeyAction.CreateListFromMenu(SolidShineUi.Menu)* to fill from a menu, the name will be the name of the MenuItem itself.
-
+_methodId_: The name of the method. If you used **M:SolidShineUi.KeyboardShortcuts.RoutedEventKeyAction.CreateListFromMenu(SolidShineUi.Menu)** to fill from a menu, the name will be the name of the MenuItem itself.
 
 ### RegisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key,SolidShineUi.KeyboardShortcuts.IKeyAction)
 
@@ -81,11 +76,6 @@ Register a keyboard shortcut with the registry.
 **Parameter:**
 _kc_: The keyboard shortcut to register.
 
-**Parameters:**
-
-_kc_: The keyboard shortcut to register.
-
-
 ### UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)
 
 
@@ -106,12 +96,7 @@ Unregister (remove) a shortcut from this registry.
 **Parameter:**
 _ks_: The keyboard shortcut to unregister.
 
-**Parameters:**
-
-_ks_: The keyboard shortcut to unregister.
-
-
 **Remarks:**
 This overload of this method looks for a specific keyboard shortcut instance that is currently in the registry.
-To remove based upon the keys being pressed, use the other overload instead (*M:SolidShineUi.KeyboardShortcuts.KeyRegistry.UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)*).
+To remove based upon the keys being pressed, use the other overload instead (**M:SolidShineUi.KeyboardShortcuts.KeyRegistry.UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)**).
 

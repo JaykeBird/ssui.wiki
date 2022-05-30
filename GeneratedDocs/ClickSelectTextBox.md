@@ -8,6 +8,13 @@ SolidShineUi.ClickSelectTextBox
 A TextBox where all the text is automatically selected when the text box gets focus (i.e. mouse click or keyboard focus).
 
 
+## Constructors
+
+### ClickSelectTextBox
+
+
+Creates a new ClickSelectTextBox and defines the default event handlers.
+
 ## Properties
 
 ### SelectOnFocus
@@ -17,11 +24,6 @@ Get or set whether all text will be selected when the text box receives focus.
 
 
 ## Methods
-
-### #ctor
-
-
-Creates a new ClickSelectTextBox and defines the default event handlers.
 
 ### MouseButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)
 

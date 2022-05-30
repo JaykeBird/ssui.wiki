@@ -28,13 +28,6 @@ _filter_:
             The filter text to apply. Use <c>null</c> or an empty string to not apply a filter. Start the string with "@" to only filter by property name (not type).
             
 
-**Parameters:**
-
-_filter_: 
-            The filter text to apply. Use <c>null</c> or an empty string to not apply a filter. Start the string with "@" to only filter by property name (not type).
-            
-
-
 ### InitializeComponent
 
 
@@ -65,9 +58,4 @@ Unregister the editor for a certain type.
 
 **Parameter:**
 _type_: The property type to unregister the editor of. (For example, enter in <c>typeof(string)</c>, not <c>typeof(StringEditor)</c>).
-
-**Parameters:**
-
-_type_: The property type to unregister the editor of. (For example, enter in <c>typeof(string)</c>, not <c>typeof(StringEditor)</c>).
-
 

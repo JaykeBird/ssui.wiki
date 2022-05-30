@@ -18,11 +18,6 @@ Loads colors from the palette present in TIFF and GIF image files (.tif;.tiff;.g
 **Parameter:**
 _filename_: The file to load.
 
-**Parameters:**
-
-_filename_: The file to load.
-
-
 **Exceptions:**
 
 _System.ArgumentException_: Thrown if the file cannot be opened.
@@ -40,11 +35,6 @@ Loads colors from a GIMP color palette file (.gpl).
 **Parameter:**
 _filename_: The file to load.
 
-**Parameters:**
-
-_filename_: The file to load.
-
-
 **Exceptions:**
 
 _System.FormatException_: Thrown if the file doesn't match the GIMP file format (the first line must say "gimp palette").
@@ -59,11 +49,6 @@ Loads colors from a color palette file formatted using the JASC format.
 
 **Parameter:**
 _filename_: The file to load.
-
-**Parameters:**
-
-_filename_: The file to load.
-
 
 **Exceptions:**
 
@@ -80,11 +65,6 @@ Loads colors from a PAINT.NET or basic HEX color palette file (.txt;.hex).
 **Parameter:**
 _filename_: The file to load.
 
-**Parameters:**
-
-_filename_: The file to load.
-
-
 **Exception:**
 _System.ArgumentException_: Thrown if the file cannot be opened.
 
@@ -95,11 +75,6 @@ Loads colors from a .pal color palette file. Supports JASC and RIFF file types.
 
 **Parameter:**
 _filename_: The file to load.
-
-**Parameters:**
-
-_filename_: The file to load.
-
 
 **Exception:**
 _System.FormatException_: Thrown if the file format doesn't match the JASC or RIFF types.
@@ -112,11 +87,6 @@ Loads colors from a Photoshop color palette file (.aco). Note that Adobe Swatch 
 **Parameter:**
 _filename_: The file to load.
 
-**Parameters:**
-
-_filename_: The file to load.
-
-
 **Exception:**
 _System.FormatException_: Thrown if the file doesn't match the expected format.
 
@@ -127,11 +97,6 @@ Load a color palette from a text file (.txt) that was exported by the Microsoft 
 
 **Parameter:**
 _filename_: The name of the file to read.
-
-**Parameters:**
-
-_filename_: The name of the file to read.
-
 
 **Exception:**
 _System.ArgumentException_: Thrown if the file could not be opened for reading.
@@ -154,11 +119,6 @@ Loads colors from a color palette file, reading from raw binary bytes.
 **Parameter:**
 _filename_: The file to load.
 
-**Parameters:**
-
-_filename_: The file to load.
-
-
 **Exceptions:**
 
 _System.ArgumentNullException_: Thrown if the file cannot be opened for reading.
@@ -174,11 +134,6 @@ Loads colors from a color palette file formatted using the RIFF format.
 **Parameter:**
 _filename_: The file to load.
 
-**Parameters:**
-
-_filename_: The file to load.
-
-
 **Exception:**
 _System.FormatException_: Thrown if the file doesn't match the expected format.
 
@@ -190,11 +145,6 @@ Reads a 16bit unsigned integer in big-endian format.
 **Parameter:**
 _stream_: The stream to read the data from.
 
-**Parameters:**
-
-_stream_: The stream to read the data from.
-
-
 ### ReadInt32(System.IO.Stream)
 
 
@@ -202,11 +152,6 @@ Reads a 32bit unsigned integer in big-endian format.
 
 **Parameter:**
 _stream_: The stream to read the data from.
-
-**Parameters:**
-
-_stream_: The stream to read the data from.
-
 
 ### ReadString(System.IO.Stream,System.Int32)
 

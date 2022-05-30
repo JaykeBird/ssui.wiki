@@ -8,6 +8,33 @@ SolidShineUi.ColorScheme
 A collection of colors and other settings that can be used to set the color and appearance of various Solid Shine UI controls.
 
 
+## Constructors
+
+### ColorScheme
+
+
+Create a color scheme with no colors preset; default values are all grey. Can be used to custom build a scheme color by color.
+
+### ColorScheme(System.Windows.Media.Color,System.Windows.Media.Color)
+
+
+Create a color scheme with a preset color for the basis, and an additional preset color to use as a secondary accent. All other colors are based off one of these two colors.
+
+**Parameters:**
+
+_mainColor_: The main base color for this color scheme.
+
+_accentColor_: The base color to use as the accent color for this color scheme.
+
+
+### ColorScheme(System.Windows.Media.Color)
+
+
+Create a color scheme with a single preset color as the basis. All other colors in the scheme are based off this color.
+
+**Parameter:**
+_mainColor_: The main base color for this color scheme.
+
 ## Properties
 
 ### BackgroundColor
@@ -74,7 +101,7 @@ This is the main interface color, and generally the most vibrant. Despite the na
 
 
 This is the secondary interface color, which can be used to differentiate regions of a user interface by color.
-Do not use this with High Contrast color schemes (use *P:SolidShineUi.ColorScheme.IsHighContrast* to check if this color scheme is a high contrast theme.
+Do not use this with High Contrast color schemes (use **P:SolidShineUi.ColorScheme.IsHighContrast** to check if this color scheme is a high contrast theme.
 
 
 ### SecondHighlightColor
@@ -115,36 +142,6 @@ This color is used for the text in the title bar of windows, as well as for the 
 
 ## Methods
 
-### #ctor
-
-
-Create a color scheme with no colors preset; default values are all grey. Can be used to custom build a scheme color by color.
-
-### #ctor(System.Windows.Media.Color,System.Windows.Media.Color)
-
-
-Create a color scheme with a preset color for the basis, and an additional preset color to use as a secondary accent. All other colors are based off one of these two colors.
-
-**Parameters:**
-
-_mainColor_: The main base color for this color scheme.
-
-_accentColor_: The base color to use as the accent color for this color scheme.
-
-
-### #ctor(System.Windows.Media.Color)
-
-
-Create a color scheme with a single preset color as the basis. All other colors in the scheme are based off this color.
-
-**Parameter:**
-_mainColor_: The main base color for this color scheme.
-
-**Parameters:**
-
-_mainColor_: The main base color for this color scheme.
-
-
 ### GetHighContrastScheme(SolidShineUi.HighContrastOption)
 
 
@@ -152,9 +149,4 @@ Create a color scheme with high-contrast colors, based upon one of the available
 
 **Parameter:**
 _hco_: The high-contrast scheme option to create.
-
-**Parameters:**
-
-_hco_: The high-contrast scheme option to create.
-
 

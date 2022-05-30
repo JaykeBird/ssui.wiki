@@ -18,11 +18,6 @@ Evaluate an arithmetic expression and output the result (i.e. "2+5" will output 
 **Parameter:**
 _input_: The arithmetic expression to evaluate.
 
-**Parameters:**
-
-_input_: The arithmetic expression to evaluate.
-
-
 **Exception:**
 _System.FormatException_: Thrown if the expression is not valid (contains unrecognized characters or a mismatched number of parantheses).
 
@@ -40,9 +35,4 @@ Check if a string can be parsed as an expression.
 
 **Parameter:**
 _input_: The string to parse.
-
-**Parameters:**
-
-_input_: The string to parse.
-
 

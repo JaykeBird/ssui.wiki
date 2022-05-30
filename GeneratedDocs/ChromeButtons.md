@@ -8,6 +8,13 @@ SolidShineUi.ChromeButtons
 Interaction logic for ChromeButtons.xaml
 
 
+## Constructors
+
+### ChromeButtons
+
+
+Initializes a new instance of the **SolidShineUi.ChromeButtons** class.
+
 ## Properties
 
 ### DisplayType
@@ -24,11 +31,6 @@ Gets or sets the margin button.
 
 ## Methods
 
-### #ctor
-
-
-Initializes a new instance of the *SolidShineUi.ChromeButtons* class.
-
 ### CaptionButtonsLoaded(System.Object,System.Windows.RoutedEventArgs)
 
 
@@ -38,7 +40,7 @@ Event when the control is loaded.
 
 _sender_: The sender.
 
-_e_: The *System.Windows.RoutedEventArgs* instance containing the event data.
+_e_: The **System.Windows.RoutedEventArgs** instance containing the event data.
 
 
 ### CloseButtonClick(System.Object,System.Windows.RoutedEventArgs)
@@ -50,7 +52,7 @@ Action on the button to close the window.
 
 _sender_: The sender.
 
-_e_: The *System.Windows.RoutedEventArgs* instance containing the event data.
+_e_: The **System.Windows.RoutedEventArgs** instance containing the event data.
 
 
 ### GetTopParent
@@ -72,7 +74,7 @@ Minimizes the Window.
 
 _sender_: The sender.
 
-_e_: The *System.Windows.RoutedEventArgs* instance containing the event data.
+_e_: The **System.Windows.RoutedEventArgs** instance containing the event data.
 
 
 ### RestoreButtonClick(System.Object,System.Windows.RoutedEventArgs)
@@ -84,7 +86,7 @@ Changes the view of the window (maximized or normal).
 
 _sender_: The sender.
 
-_e_: The *System.Windows.RoutedEventArgs* instance containing the event data.
+_e_: The **System.Windows.RoutedEventArgs** instance containing the event data.
 
 
 ## Fields
@@ -101,25 +103,25 @@ The parent Window of the control.
 The dependency property for the Margin between the buttons.
 
 
-### CaptionType.Full
+### Full
 
 
 Display the close, maximize/restore, and minimize buttons.
 
 
-### CaptionType.Close
+### Close
 
 
 Display only the close button.
 
 
-### CaptionType.MinimizeClose
+### MinimizeClose
 
 
 Display only the close and minimize buttons.
 
 
-### CaptionType.MaximizeClose
+### MaximizeClose
 
 
 Display only the close and maximize/restore buttons.

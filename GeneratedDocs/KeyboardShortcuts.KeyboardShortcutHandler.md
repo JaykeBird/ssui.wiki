@@ -8,6 +8,16 @@ SolidShineUi.KeyboardShortcuts.KeyboardShortcutHandler
 A helper class to manage keyboard shortcut support for a given WPF window. Connect this to a window to easily add and manage keyboard shortcuts.
 
 
+## Constructors
+
+### KeyboardShortcutHandler(System.Windows.Window)
+
+
+Create a KeyboardShortcutHandler and connect it to a window.
+
+**Parameter:**
+_w_: The window to connect to this KeyboardShortcutHandler.
+
 ## Properties
 
 ### KeyRegistry
@@ -23,19 +33,6 @@ Get the window that this KeyboardShortcutHandler is connected to. When keys are 
 
 
 ## Methods
-
-### #ctor(System.Windows.Window)
-
-
-Create a KeyboardShortcutHandler and connect it to a window.
-
-**Parameter:**
-_w_: The window to connect to this KeyboardShortcutHandler.
-
-**Parameters:**
-
-_w_: The window to connect to this KeyboardShortcutHandler.
-
 
 ### LoadShortcutsFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
 
@@ -66,11 +63,6 @@ Load in and register a list of keyboard shortcuts.
 **Parameter:**
 _ks_: The list of shortcuts to load.
 
-**Parameters:**
-
-_ks_: The list of shortcuts to load.
-
-
 ### WriteShortcutsToFileAsync(System.String)
 
 
@@ -78,9 +70,4 @@ Write the currently registered keyboard shortcuts to a file, which can be loaded
 
 **Parameter:**
 _file_: 
-
-**Parameters:**
-
-_file_: 
-
 

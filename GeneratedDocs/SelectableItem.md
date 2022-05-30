@@ -8,6 +8,35 @@ SolidShineUi.SelectableItem
 Interaction logic for SelectableItem.xaml
 
 
+## Constructors
+
+### SelectableItem
+
+
+Create a SelectableItem to use with a SelectPanel.
+
+### SelectableItem(System.String,System.Windows.Media.ImageSource,System.Double)
+
+
+Create a SelectableItem to use with a SelectPanel, with certain properties preset.
+
+**Parameters:**
+
+_text_: The text to display in the item.
+
+_image_: The image to display in the item. (If the image is wider than 16 pixels, you may need to update the <c>ImageWidth</c> property.) Set to <c>null</c> to not show an image.
+
+_indent_: The left indent to apply to the item's content. The indent can be used to make an improvised tree view.
+
+
+### SelectableItem(System.String)
+
+
+Create a SelectableItem to use with a SelectPanel, with the text preset.
+
+**Parameter:**
+_text_: The text to display in the item.
+
 ## Properties
 
 ### AllowTextEditing
@@ -67,7 +96,7 @@ Get or set whether to display an image on the left side of the item. Set the ima
 ### Text
 
 
-Get or set the text to display within the item. This text can be edited by setting <c>AllowTextEditing</c> to true, or by calling *M:SolidShineUi.SelectableItem.DisplayEditText*.
+Get or set the text to display within the item. This text can be edited by setting <c>AllowTextEditing</c> to true, or by calling **M:SolidShineUi.SelectableItem.DisplayEditText**.
 
 
 ### TextTrimming
@@ -83,38 +112,6 @@ Get or set if the text should have an underline effect when the mouse is over th
 
 
 ## Methods
-
-### #ctor
-
-
-Create a SelectableItem to use with a SelectPanel.
-
-### #ctor(System.String,System.Windows.Media.ImageSource,System.Double)
-
-
-Create a SelectableItem to use with a SelectPanel, with certain properties preset.
-
-**Parameters:**
-
-_text_: The text to display in the item.
-
-_image_: The image to display in the item. (If the image is wider than 16 pixels, you may need to update the <c>ImageWidth</c> property.) Set to <c>null</c> to not show an image.
-
-_indent_: The left indent to apply to the item's content. The indent can be used to make an improvised tree view.
-
-
-### #ctor(System.String)
-
-
-Create a SelectableItem to use with a SelectPanel, with the text preset.
-
-**Parameter:**
-_text_: The text to display in the item.
-
-**Parameters:**
-
-_text_: The text to display in the item.
-
 
 ### CancelEdit
 

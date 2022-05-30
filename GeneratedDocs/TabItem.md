@@ -5,7 +5,7 @@
 SolidShineUi.TabItem
 ```
 
-A tab that can be added onto a *SolidShineUi.TabControl*. Each tab has a title, icon, and close button by default.
+A tab that can be added onto a **SolidShineUi.TabControl**. Each tab has a title, icon, and close button by default.
 
 
 ## Properties

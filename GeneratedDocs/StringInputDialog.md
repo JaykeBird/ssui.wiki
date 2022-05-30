@@ -8,6 +8,37 @@ SolidShineUi.StringInputDialog
 A dialog for the user to enter in a string (in response to a message or prompt).
 
 
+## Constructors
+
+### StringInputDialog
+
+
+Create a StringInputDialog with nothing preset.
+
+### StringInputDialog(SolidShineUi.ColorScheme,System.String,System.String,System.String)
+
+
+Create a StringInputBox with prefilled values.
+
+**Parameters:**
+
+_cs_: The color scheme to use for the window.
+
+_title_: The title of the window.
+
+_desc_: The description to give to the user.
+
+_value_: The value to place in the text box. By default, the text box is empty.
+
+
+### StringInputDialog(SolidShineUi.ColorScheme)
+
+
+Create a StringInputDialog with a color scheme.
+
+**Parameter:**
+_cs_: The color scheme to use for the window.
+
 ## Properties
 
 ### Description
@@ -47,40 +78,6 @@ Get or set the text value of the input dialog's text box.
 
 
 ## Methods
-
-### #ctor
-
-
-Create a StringInputDialog with nothing preset.
-
-### #ctor(SolidShineUi.ColorScheme,System.String,System.String,System.String)
-
-
-Create a StringInputBox with prefilled values.
-
-**Parameters:**
-
-_cs_: The color scheme to use for the window.
-
-_title_: The title of the window.
-
-_desc_: The description to give to the user.
-
-_value_: The value to place in the text box. By default, the text box is empty.
-
-
-### #ctor(SolidShineUi.ColorScheme)
-
-
-Create a StringInputDialog with a color scheme.
-
-**Parameter:**
-_cs_: The color scheme to use for the window.
-
-**Parameters:**
-
-_cs_: The color scheme to use for the window.
-
 
 ### InitializeComponent
 

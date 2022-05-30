@@ -8,6 +8,13 @@ SolidShineUi.MenuButton
 A flat-styled button that displays a menu when it is clicked.
 
 
+## Constructors
+
+### MenuButton
+
+
+Create a new MenuButton.
+
 ## Properties
 
 ### KeepMenuArrowOnRight
@@ -47,11 +54,6 @@ Get or set if the menu should close automatically. Remember to set the <c>StaysO
 
 
 ## Methods
-
-### #ctor
-
-
-Create a new MenuButton.
 
 ### ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean,System.Boolean)
 

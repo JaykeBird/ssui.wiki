@@ -8,6 +8,13 @@ SolidShineUi.FlatWindow
 A WPF window that has a custom, flat style and additional functionality.
 
 
+## Constructors
+
+### FlatWindow
+
+
+Create a new FlatWindow.
+
 ## Properties
 
 ### Background
@@ -120,11 +127,6 @@ Gets or sets the UI element to place in the top-right of the window, to the left
 
 ## Methods
 
-### #ctor
-
-
-Create a new FlatWindow.
-
 ### ApplyColorScheme(SolidShineUi.ColorScheme)
 
 
@@ -132,11 +134,6 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 
 **Parameter:**
 _cs_: The color scheme to apply.
-
-**Parameters:**
-
-_cs_: The color scheme to apply.
-
 
 ### ApplyColorScheme(SolidShineUi.HighContrastOption)
 
@@ -146,26 +143,21 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 **Parameter:**
 _hco_: The high-contrast color scheme to apply.
 
-**Parameters:**
-
-_hco_: The high-contrast color scheme to apply.
-
-
 ### DisableMaximizeAction
 
 
-Calls the native Windows method to disable the Maximize action (via the right-click menu and the like). For *SolidShineUi.FlatWindow*,
+Calls the native Windows method to disable the Maximize action (via the right-click menu and the like). For **SolidShineUi.FlatWindow**,
 you'll want to update the CaptionDisplayType to remove the physical button.
 
 ### DisableMaximizeAndMinimizeActions
 
 
-Calls the native Windows method to disable the Minimize and Maximize actions (via the right-click menu and the like). For *SolidShineUi.FlatWindow*,
+Calls the native Windows method to disable the Minimize and Maximize actions (via the right-click menu and the like). For **SolidShineUi.FlatWindow**,
 you'll want to update the CaptionDisplayType to remove the physical buttons.
 
 ### DisableMinimizeAction
 
 
-Calls the native Windows method to disable the Minimize action (via the right-click menu and the like). For *SolidShineUi.FlatWindow*,
+Calls the native Windows method to disable the Minimize action (via the right-click menu and the like). For **SolidShineUi.FlatWindow**,
 you'll want to update the CaptionDisplayType to remove the physical button.
 

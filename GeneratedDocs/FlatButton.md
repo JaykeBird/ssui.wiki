@@ -8,6 +8,13 @@ SolidShineUi.FlatButton
 A button with a custom, flat style and additional funcionality. Use <c>SelectOnClick</c> to have the button act like a toggle button.
 
 
+## Constructors
+
+### FlatButton
+
+
+Create a new FlatButton.
+
 ## Properties
 
 ### Background
@@ -121,11 +128,6 @@ Get or set if the button should use the accent colors of the color scheme, rathe
 
 
 ## Methods
-
-### #ctor
-
-
-Create a new FlatButton.
 
 ### ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean,System.Boolean)
 

@@ -8,6 +8,13 @@ SolidShineUi.SelectPanel
 A ListBox-like control that can be used to select and interact with multiple items, with extra functionality and a visual style that matches the rest of the Solid Shine UI controls.
 
 
+## Constructors
+
+### SelectPanel
+
+
+Create a new NewSelectPanel.
+
 ## Properties
 
 ### AllowParentScrolling
@@ -121,11 +128,6 @@ Get or set the appearance of the vertical scroll bar for this control.
 
 
 ## Methods
-
-### #ctor
-
-
-Create a new NewSelectPanel.
 
 ### ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean)
 

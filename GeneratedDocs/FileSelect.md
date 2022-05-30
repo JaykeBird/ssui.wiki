@@ -8,6 +8,13 @@ SolidShineUi.FileSelect
 A control that provides a responsive and customizable UI for users to select files on their computer, similar to the "<c>input type="file"</c>" element in HTML.
 
 
+## Constructors
+
+### FileSelect
+
+
+Create a new FileSelect control.
+
 ## Properties
 
 ### AllowMultipleFiles
@@ -133,11 +140,6 @@ Get or set the appearance of the vertical scroll bar when displaying the list of
 
 ## Methods
 
-### #ctor
-
-
-Create a new FileSelect control.
-
 ### ApplyColorScheme(SolidShineUi.ColorScheme)
 
 
@@ -145,11 +147,6 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 
 **Parameter:**
 _cs_: The color scheme to apply.
-
-**Parameters:**
-
-_cs_: The color scheme to apply.
-
 
 ### BrowseFiles
 
@@ -210,11 +207,6 @@ Select a list of files.
 **Parameter:**
 _files_: An enumeration of files, each string being a separate full path to a file.
 
-**Parameters:**
-
-_files_: An enumeration of files, each string being a separate full path to a file.
-
-
 **Remarks:**
 If there is no file at the specified path, it is not selected.
 
@@ -225,11 +217,6 @@ Select a file.
 
 **Parameter:**
 _file_: The full path to the file.
-
-**Parameters:**
-
-_file_: The full path to the file.
-
 
 **Remarks:**
 If there is no file at the specified path, it is not selected.
