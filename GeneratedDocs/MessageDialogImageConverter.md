@@ -10,7 +10,7 @@ A helper class that can retrieve a BitmapImage from a MessageDialogImage.
 
 ## Methods
 
-### GetImage(SolidShineUi.MessageDialogImage,.MessageDialogImageColor)
+### GetImage(SolidShineUi.MessageDialogImage, .MessageDialogImageColor)
 
 
 Return a 32x32 image to use with a message dialog. If the MessageDialogImage argument is "None", then <c>null</c> is returned.

@@ -10,7 +10,7 @@ A small collection of methods to interact with native Windows libraries, used to
 
 ## Methods
 
-### CreateRoundRectRgn(System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)
+### CreateRoundRectRgn(int, int, int, int, int, int)
 
 
 Create a rounded rectangular region.
@@ -57,7 +57,7 @@ Get a handle to the display context, either for a certain window or for the enti
 **Parameter:**
 _hwnd_: The pointer to the item you want the display context for. Use <c>IntPtr.Zero</c> for the entire screen, or a window handle for that window.
 
-### GetLargeIcon(System.String)
+### GetLargeIcon(string)
 
 
 Get an 32x32 image that is associated with a file.
@@ -65,7 +65,7 @@ Get an 32x32 image that is associated with a file.
 **Parameter:**
 _path_: The file to get the icon for.
 
-### GetLargeIconHandle(System.String)
+### GetLargeIconHandle(string)
 
 
 Get a handle for a large (32x32) icon associated with a file.
@@ -73,7 +73,7 @@ Get a handle for a large (32x32) icon associated with a file.
 **Parameter:**
 _path_: The file to get the icon for.
 
-### GetPixel(System.IntPtr,System.Int32,System.Int32)
+### GetPixel(System.IntPtr, int, int)
 
 
 Get color info for a particular pixel in a display context.
@@ -87,7 +87,7 @@ _nXPos_: The X position of the pixel.
 _nYPos_: The Y position of the pixel.
 
 
-### GetSmallIcon(System.String)
+### GetSmallIcon(string)
 
 
 Get an 16x16 image that is associated with a file.
@@ -95,7 +95,7 @@ Get an 16x16 image that is associated with a file.
 **Parameter:**
 _path_: The file to get the icon for.
 
-### GetSmallIconHandle(System.String)
+### GetSmallIconHandle(string)
 
 
 Get a handle for a small (16x16) icon associated with a file.
@@ -103,7 +103,7 @@ Get a handle for a small (16x16) icon associated with a file.
 **Parameter:**
 _path_: The file to get the icon for.
 
-### GetWindowLong(System.IntPtr,System.Int32)
+### GetWindowLong(System.IntPtr, int)
 
 
 Get this window's long value, which can be used for further modification.
@@ -163,7 +163,7 @@ Hide/disable the minimize button, so that the window cannot be minimized (hidden
 **Parameter:**
 _w_: The window to hide the button on.
 
-### ReleaseDC(System.IntPtr,System.IntPtr)
+### ReleaseDC(System.IntPtr, System.IntPtr)
 
 
 Release the handle to the display context. Do this when you're done using the display context. Must be in the same thread that GetDC was called.
@@ -183,7 +183,7 @@ Moves a specified window to the foreground.
 **Parameter:**
 _hWnd_: The handle of the window.
 
-### SetWindowLong(System.IntPtr,System.Int32,System.Int32)
+### SetWindowLong(System.IntPtr, int, int)
 
 
 Set this window's long value, which is used to modify features and abilities of this window.
@@ -197,7 +197,7 @@ _nIndex_: The standard style of this window.
 _dwNewLong_: The long to set for this window.
 
 
-### SetWindowRgn(System.IntPtr,System.IntPtr,System.Boolean)
+### SetWindowRgn(System.IntPtr, System.IntPtr, bool)
 
 
 Set the region (location, size) of a window, using the handle of a created region.
@@ -211,7 +211,7 @@ _hRgn_: The handle of the region.
 _redraw_: Set if the window's redraw function should be called right after. If the window is visible, this typically should be "true".
 
 
-### ShowWindow(System.IntPtr,System.Int32)
+### ShowWindow(System.IntPtr, int)
 
 
 Displays the window of a specified handle.

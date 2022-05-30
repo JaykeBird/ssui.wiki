@@ -15,7 +15,7 @@ Adds basic auto-complete behavior to text boxes via attached properties. Created
 
 Return the string list/enumerable associated with a specified object; this list is used as the source for the auto complete list.
 
-### OnPreviewKeyDown(System.Object,System.Windows.Input.KeyEventArgs)
+### OnPreviewKeyDown(object, System.Windows.Input.KeyEventArgs)
 
 
 Used for moving the caret to the end of the suggested auto-completion text.
@@ -27,7 +27,7 @@ _sender_:
 _e_: 
 
 
-### OnTextChanged(System.Object,System.Windows.Controls.TextChangedEventArgs)
+### OnTextChanged(object, System.Windows.Controls.TextChangedEventArgs)
 
 
 Search for auto-completion suggestions.
@@ -39,7 +39,7 @@ _sender_:
 _e_: 
 
 
-### SetAutoCompleteItemsSource(System.Windows.DependencyObject,System.Collections.Generic.IEnumerable{System.String})
+### SetAutoCompleteItemsSource(System.Windows.DependencyObject, System.Collections.Generic.IEnumerable{System.String})
 
 
 Set the string list/enumerable used for the auto complete list for the specified object.

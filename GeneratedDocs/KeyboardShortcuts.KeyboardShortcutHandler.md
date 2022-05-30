@@ -34,7 +34,7 @@ Get the window that this KeyboardShortcutHandler is connected to. When keys are 
 
 ## Methods
 
-### LoadShortcutsFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
+### LoadShortcutsFromFile(string, SolidShineUi.KeyboardShortcuts.KeyActionList)
 
 
 Load in and register keyboard shortcuts from a file. A KeyActionList is needed to map the shortcuts to their actions.
@@ -63,7 +63,7 @@ Load in and register a list of keyboard shortcuts.
 **Parameter:**
 _ks_: The list of shortcuts to load.
 
-### WriteShortcutsToFileAsync(System.String)
+### WriteShortcutsToFileAsync(string)
 
 
 Write the currently registered keyboard shortcuts to a file, which can be loaded in later.

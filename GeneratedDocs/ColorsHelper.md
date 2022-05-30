@@ -144,7 +144,7 @@ A preselected color, good to use for a color scheme. Has hex string FFBE00.
 
 ## Methods
 
-### Blend(System.Windows.Media.Color,System.Windows.Media.Color,System.Double)
+### Blend(System.Windows.Media.Color, System.Windows.Media.Color, double)
 
 Blends the specified colors together.
 **Parameters:**
@@ -157,7 +157,7 @@ _amount_: How much of _color_ to keep,
             “on top of” _backColor_. Must be between 0 and 1.
 
 
-### CreateFromArgb(System.Byte,System.Byte,System.Byte,System.Byte)
+### CreateFromArgb(byte, byte, byte, byte)
 
 
 Create a color based upon RGB values, with alpha transparency as well.
@@ -173,7 +173,7 @@ _g_: The green value of the color.
 _b_: The blue value of the color.
 
 
-### CreateFromHex(System.String)
+### CreateFromHex(string)
 
 
 Create a color based upon a hex string.
@@ -184,7 +184,7 @@ _hex_: The hex string. Should have 3, 6, or 8 characters (i.e. "FFF", "FF00FF", 
 **Exception:**
 _System.FormatException_: Thrown if the string is not a hex string, or incorrectly formatted (including if the string is not of the length 3, 6, or 8).
 
-### CreateFromHSV(System.Double,System.Double,System.Double)
+### CreateFromHSV(double, double, double)
 
 
 Create a color based upon HSV values.
@@ -198,7 +198,7 @@ _saturation_: The saturation of the color.
 _value_: The value of the color.
 
 
-### CreateFromRgb(System.Byte,System.Byte,System.Byte)
+### CreateFromRgb(byte, byte, byte)
 
 
 Create a color based upon RGB values.
@@ -222,7 +222,7 @@ Get a hex triplet string for this color. Does not include the hash symbol.
 
 Get the color that is the invert of this color. The A (alpha) value of the color is also kept.
 
-### GetX11Color(System.String)
+### GetX11Color(string)
 
 
 Get a color from the X11 Color table (<c>System.Windows.Media.Colors</c>) with a particular name.
@@ -249,7 +249,7 @@ Returns an RGB hex triplet string that corresponds to this color. Note that A (a
 **Parameter:**
 _color_: The color to convert to a hex string.
 
-### ToHSV(System.Windows.Media.Color,System.Double@,System.Double@,System.Double@)
+### ToHSV(System.Windows.Media.Color, _out_ double, _out_ double, _out_ double)
 
 
 Get the HSV values for a particular color.

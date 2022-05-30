@@ -18,7 +18,7 @@ Get a list of editors currently registered for each property type.
 
 ## Methods
 
-### FilterProperties(System.String)
+### FilterProperties(string)
 
 
 Change the text used to filter the list of properties. Applying a filter text will hide any properties that don't contain this text (or its type doesn't contain this text).
@@ -33,7 +33,7 @@ _filter_:
 
 InitializeComponent
 
-### RegisterEditor(System.Type,System.Type)
+### RegisterEditor(System.Type, System.Type)
 
 
 Register an editor for a certain property type. When the control loads an object with a property of this type, the registered editor will be used to view and edit it.

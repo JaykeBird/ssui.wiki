@@ -18,7 +18,7 @@ A read-only list of all keyboard shortcuts registed in this registry. Use the Re
 
 ## Methods
 
-### GetActionForKey(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)
+### GetActionForKey(SolidShineUi.KeyboardShortcuts.KeyboardCombination, System.Windows.Input.Key)
 
 
 Get the IKeyAction associated with a certain keyboard shortcut.
@@ -30,7 +30,7 @@ _key_: The key for this shortcut.
 _combination_: The combination of modifier keys to have pressed for this shortcut.
 
 
-### GetActionForKey(System.Windows.Input.Key,System.Boolean,System.Boolean,System.Boolean)
+### GetActionForKey(System.Windows.Input.Key, bool, bool, bool)
 
 
 Get the IKeyAction associated with a certain keyboard shortcut.
@@ -46,7 +46,7 @@ _alt_: Set if the Alt key is part of this shortcut.
 _ctrl_: Set if the Ctrl key is part of this shortcut.
 
 
-### GetShortcutsForMethod(System.String)
+### GetShortcutsForMethod(string)
 
 
 Get a list of keyboard shortcuts registered to a certain method.
@@ -54,7 +54,7 @@ Get a list of keyboard shortcuts registered to a certain method.
 **Parameter:**
 _methodId_: The name of the method. If you used **M:SolidShineUi.KeyboardShortcuts.RoutedEventKeyAction.CreateListFromMenu(SolidShineUi.Menu)** to fill from a menu, the name will be the name of the MenuItem itself.
 
-### RegisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key,SolidShineUi.KeyboardShortcuts.IKeyAction)
+### RegisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination, System.Windows.Input.Key, SolidShineUi.KeyboardShortcuts.IKeyAction)
 
 
 Register a keyboard shortcut with the registry.
@@ -76,7 +76,7 @@ Register a keyboard shortcut with the registry.
 **Parameter:**
 _kc_: The keyboard shortcut to register.
 
-### UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)
+### UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination, System.Windows.Input.Key)
 
 
 Unregister (remove) a shortcut from this registry.

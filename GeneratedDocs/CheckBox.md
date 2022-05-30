@@ -102,7 +102,7 @@ Gets or sets whether the checkbox should cycle through three states (rather than
 
 Perform a click programattically. The checkbox responds the same way as if it was clicked by the user.
 
-### PerformClick(System.Boolean)
+### PerformClick(bool)
 
 
 If the button is prepared by PerformPress, perform the Click actions, including raising the Click event.
@@ -110,7 +110,7 @@ If the button is prepared by PerformPress, perform the Click actions, including 
 **Parameter:**
 _rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
 
-### PerformPress(System.Boolean)
+### PerformPress(bool)
 
 
 Sets up the button to be clicked. This must be run before PerformClick.

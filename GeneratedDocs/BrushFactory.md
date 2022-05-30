@@ -10,7 +10,7 @@ A class that creates various brushes conveniently.
 
 ## Methods
 
-### Create(System.String)
+### Create(string)
 
 
 Create a brush based upon a single color.
@@ -18,7 +18,7 @@ Create a brush based upon a single color.
 **Parameter:**
 _hex_: The hex value of the color to use.
 
-### Create(System.Windows.Media.Color,System.Windows.Media.Color,System.Double)
+### Create(System.Windows.Media.Color, System.Windows.Media.Color, double)
 
 
 Create a brush based upon two colors, made into a linear gradient.

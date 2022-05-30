@@ -129,7 +129,7 @@ Get or set the appearance of the vertical scroll bar for this control.
 
 ## Methods
 
-### ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean)
+### ApplyColorScheme(SolidShineUi.ColorScheme, bool)
 
 
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.

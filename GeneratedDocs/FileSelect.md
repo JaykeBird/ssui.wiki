@@ -166,7 +166,7 @@ Copy the filenames for all the selected files to the clipboard. Each file path i
 **Exception:**
 _System.InvalidOperationException_: No files are currently selected.
 
-### FileMatchesFilter(System.String,System.String[])
+### FileMatchesFilter(string, System.String[])
 
 
 Check if a file matches against a collection of filters.
@@ -210,7 +210,7 @@ _files_: An enumeration of files, each string being a separate full path to a fi
 **Remarks:**
 If there is no file at the specified path, it is not selected.
 
-### SelectFiles(System.String)
+### SelectFiles(string)
 
 
 Select a file.

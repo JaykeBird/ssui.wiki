@@ -129,7 +129,7 @@ Get or set if the button should use the accent colors of the color scheme, rathe
 
 ## Methods
 
-### ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean,System.Boolean)
+### ApplyColorScheme(SolidShineUi.ColorScheme, bool, bool)
 
 
 Apply a color scheme to this control, and set some other optional appearance settings. The color scheme can quickly apply a whole visual style to the control.
@@ -145,7 +145,7 @@ _useAccentColors_: Set if accent colors should be used for this button, rather t
             
 
 
-### ApplyColorScheme(SolidShineUi.HighContrastOption,System.Boolean)
+### ApplyColorScheme(SolidShineUi.HighContrastOption, bool)
 
 
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.

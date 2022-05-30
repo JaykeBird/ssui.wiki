@@ -15,7 +15,7 @@ A dialog for the user to enter in a string (in response to a message or prompt).
 
 Create a StringInputDialog with nothing preset.
 
-### StringInputDialog(SolidShineUi.ColorScheme,System.String,System.String,System.String)
+### StringInputDialog(SolidShineUi.ColorScheme, string, string, string)
 
 
 Create a StringInputBox with prefilled values.

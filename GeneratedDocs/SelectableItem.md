@@ -15,7 +15,7 @@ Interaction logic for SelectableItem.xaml
 
 Create a SelectableItem to use with a SelectPanel.
 
-### SelectableItem(System.String,System.Windows.Media.ImageSource,System.Double)
+### SelectableItem(string, System.Windows.Media.ImageSource, double)
 
 
 Create a SelectableItem to use with a SelectPanel, with certain properties preset.
@@ -29,7 +29,7 @@ _image_: The image to display in the item. (If the image is wider than 16 pixels
 _indent_: The left indent to apply to the item's content. The indent can be used to make an improvised tree view.
 
 
-### SelectableItem(System.String)
+### SelectableItem(string)
 
 
 Create a SelectableItem to use with a SelectPanel, with the text preset.

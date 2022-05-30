@@ -31,7 +31,7 @@ Gets or sets the margin button.
 
 ## Methods
 
-### CaptionButtonsLoaded(System.Object,System.Windows.RoutedEventArgs)
+### CaptionButtonsLoaded(object, System.Windows.RoutedEventArgs)
 
 
 Event when the control is loaded.
@@ -43,7 +43,7 @@ _sender_: The sender.
 _e_: The **System.Windows.RoutedEventArgs** instance containing the event data.
 
 
-### CloseButtonClick(System.Object,System.Windows.RoutedEventArgs)
+### CloseButtonClick(object, System.Windows.RoutedEventArgs)
 
 
 Action on the button to close the window.
@@ -65,7 +65,7 @@ Gets the top parent (Window).
 
 InitializeComponent
 
-### MinimizeButtonClick(System.Object,System.Windows.RoutedEventArgs)
+### MinimizeButtonClick(object, System.Windows.RoutedEventArgs)
 
 
 Minimizes the Window.
@@ -77,7 +77,7 @@ _sender_: The sender.
 _e_: The **System.Windows.RoutedEventArgs** instance containing the event data.
 
 
-### RestoreButtonClick(System.Object,System.Windows.RoutedEventArgs)
+### RestoreButtonClick(object, System.Windows.RoutedEventArgs)
 
 
 Changes the view of the window (maximized or normal).

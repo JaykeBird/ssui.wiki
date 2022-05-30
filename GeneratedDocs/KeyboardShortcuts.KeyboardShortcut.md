@@ -10,7 +10,7 @@ Represents a single keyboard shortcut entry.
 
 ## Constructors
 
-### KeyboardShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key,SolidShineUi.KeyboardShortcuts.IKeyAction)
+### KeyboardShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination, System.Windows.Input.Key, SolidShineUi.KeyboardShortcuts.IKeyAction)
 
 
 Create a keyboard shortcut entry.

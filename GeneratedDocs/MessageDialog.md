@@ -72,7 +72,7 @@ InitializeComponent
 
 Display this message dialog. Use the properties such as <c>OkButtonText</c> or <c>CancelButtonText</c> and <c>Message</c> to control the appearance of the message dialog.
 
-### ShowDialog(System.String,SolidShineUi.ColorScheme,System.Windows.Window,System.String,ButtonDisplay,Image,Result,System.String,System.String,System.String,System.String,System.String,System.String,System.String)
+### ShowDialog(string, SolidShineUi.ColorScheme, System.Windows.Window, string, ButtonDisplay, Image, Result, string, string, string, string, string, string, string)
 
 
 Display this message dialog.
@@ -108,7 +108,7 @@ _extraButton3Text_: The text to use in the third extra button. If this is set to
 _checkBoxText_: The text to use in the check box. If this is set to a null or empty string, the check box will not be displayed.
 
 
-### ShowDialog(System.String,SolidShineUi.ColorScheme,System.Windows.Window,System.String,System.Boolean,Image,Result,System.String,System.String,System.String,System.String,System.String,System.String)
+### ShowDialog(string, SolidShineUi.ColorScheme, System.Windows.Window, string, bool, Image, Result, string, string, string, string, string, string)
 
 
 Display this message dialog. This is an obsolete method, please use one of the other ones.

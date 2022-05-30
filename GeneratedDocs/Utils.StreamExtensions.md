@@ -10,7 +10,7 @@ Extension methods for Streams. Used in color palette file handling. In the futur
 
 ## Methods
 
-### ReadAsciiString(System.IO.Stream,System.Int32)
+### ReadAsciiString(System.IO.Stream, int)
 
 
 Reads a ASCII string of the specified length.
@@ -30,7 +30,7 @@ Reads a 4-byte floating point value from the current stream using big-endian enc
 **Parameter:**
 _stream_: The stream to read the data from.
 
-### ReadStringBigEndian(System.IO.Stream,System.Int32)
+### ReadStringBigEndian(System.IO.Stream, int)
 
 
 Reads a unicode string of the specified length in big-endian format.

@@ -15,7 +15,7 @@ A collection of colors and other settings that can be used to set the color and 
 
 Create a color scheme with no colors preset; default values are all grey. Can be used to custom build a scheme color by color.
 
-### ColorScheme(System.Windows.Media.Color,System.Windows.Media.Color)
+### ColorScheme(System.Windows.Media.Color, System.Windows.Media.Color)
 
 
 Create a color scheme with a preset color for the basis, and an additional preset color to use as a secondary accent. All other colors are based off one of these two colors.
