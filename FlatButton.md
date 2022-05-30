@@ -10,111 +10,111 @@ A button with a custom, flat style and additional funcionality. Use <c>SelectOnC
 
 ## Properties
 
-###Background
+### Background
 
 
 Get or set the brush used for the background of the control.
 
 
-###ClickBrush
+### ClickBrush
 
 
 Get or set the brush used for the background of the control while the mouse is clicking it.
 
 
-###SelectedBrush
+### SelectedBrush
 
 
 Get or set the brush used for the background of this button while it is selected
 (i.e. the <c>IsSelected</c> property is true).
 
 
-###HighlightBrush
+### HighlightBrush
 
 
 Get or set the brush used for the background of the control while the mouse is over it, or it has keyboard focus.
 
 
-###DisabledBrush
+### DisabledBrush
 
 
 Get or set the brush used for the background of the control when the control is disabled.
 
 
-###BorderDisabledBrush
+### BorderDisabledBrush
 
 
 Get or set the brush used for the border of the control when the control is disabled.
 
 
-###BorderBrush
+### BorderBrush
 
 
 Get or set the brush used for the border around the edges of the control.
 
 
-###BorderHighlightBrush
+### BorderHighlightBrush
 
 
 Get or set the brush used for the border while the control has the mouse over it (or it has keyboard focus).
 
 
-###BorderSelectedBrush
+### BorderSelectedBrush
 
 
 Get or set the brush used for the border while the control is selected
 (i.e. the <c>IsSelected</c> property is true).
 
 
-###ColorScheme
+### ColorScheme
 
 
 Get or set the color scheme to use with the button.
 
 
-###TransparentBack
+### TransparentBack
 
 
 Get or set whether the button should have a transparent background when the button is not focused.
 
 
-###UseAccentColors
+### UseAccentColors
 
 
 Get or set if the button should use the accent colors of the color scheme, rather than the standard colors.
 
 
-###BorderThickness
+### BorderThickness
 
 
 Get or set the thickness of the border around the button.
 
 
-###BorderSelectionThickness
+### BorderSelectionThickness
 
 
 Get or set the thickness of the border around the button, while the button is in a selected (<c>IsSelected</c>) state.
 
 
-###CornerRadius
+### CornerRadius
 
 
 Get or set the corner radius (or radii) to use for the button and its border. Can be used to create a rounded button.
 
 
-###IsSelected
+### IsSelected
 
 
 Gets or sets whether this button is selected. This property (combined with <c>SelectOnClick</c>) allows the button to function like a ToggleButton.
 
 
-###SelectOnClick
+### SelectOnClick
 
 
 Gets or sets whether the button should change its IsSelected property when a click is performed. With this enabled, this allows the button to take on the functionality of a ToggleButton.
 
 
-###IsDefaulted
+### IsDefaulted
 
 
 Specifies whether or not this button is the button that would be invoked when Enter is pressed.
@@ -122,12 +122,12 @@ Specifies whether or not this button is the button that would be invoked when En
 
 ## Methods
 
-####ctor
+### #ctor
 
 
 Create a new FlatButton.
 
-###ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean,System.Boolean)
+### ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean,System.Boolean)
 
 
 Apply a color scheme to this control, and set some other optional appearance settings. The color scheme can quickly apply a whole visual style to the control.
@@ -139,7 +139,7 @@ _useAccentColors_: Set if accent colors should be used for this button, rather t
             This can also be achieved with the <c>UseAccentColors</c> property.
             
 
-###ApplyColorScheme(SolidShineUi.HighContrastOption,System.Boolean)
+### ApplyColorScheme(SolidShineUi.HighContrastOption,System.Boolean)
 
 
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -148,24 +148,24 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 _hco_: The high-contrast color scheme to apply.
 _transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the <c>TransparentBack</c> property.
 
-###PressRightClick
+### PressRightClick
 
 
 Sets up the button to be clicked. This must be run before PerformClick.
 
-###PerformRightClick
+### PerformRightClick
 
 
 If the button is prepared by PerformPress, perform the Click actions, including raising the Click event.
 
-###DoClick
+### DoClick
 
 
 Perform a click programattically. The button responds the same way as if it was clicked by the user.
 
 ## Fields
 
-###IsDefaultedPropertyKey
+### IsDefaultedPropertyKey
 
 
 The key needed set a read-only property.
@@ -173,13 +173,13 @@ The key needed set a read-only property.
 
 ## Events
 
-###IsSelectedChanged
+### IsSelectedChanged
 
 
 Raised if the button's IsSelected value is changed. This can be used to have the button act as a ToggleButton.
 
 
-###RightClick
+### RightClick
 
 
 Raised when the user right-clicks on the button, via a mouse click or via the keyboard.

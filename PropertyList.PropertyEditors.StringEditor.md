@@ -10,7 +10,7 @@ Interaction logic for StringEditor.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

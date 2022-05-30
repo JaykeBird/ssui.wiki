@@ -10,7 +10,7 @@ Interaction logic for BrushEditor.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

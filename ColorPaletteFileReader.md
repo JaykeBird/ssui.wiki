@@ -10,7 +10,7 @@ A class containing methods that can be used to load colors from various color pa
 
 ## Methods
 
-###LoadPalFilePalette(System.String)
+### LoadPalFilePalette(System.String)
 
 
 Loads colors from a .pal color palette file. Supports JASC and RIFF file types.
@@ -21,7 +21,7 @@ _filename_: The file to load.
 **Exceptions:**
 _System.FormatException_: Thrown if the file format doesn't match the JASC or RIFF types.
 
-###LoadRiffPalette(System.String)
+### LoadRiffPalette(System.String)
 
 
 Loads colors from a color palette file formatted using the RIFF format.
@@ -32,7 +32,7 @@ _filename_: The file to load.
 **Exceptions:**
 _System.FormatException_: Thrown if the file doesn't match the expected format.
 
-###LoadJascPalette(System.String)
+### LoadJascPalette(System.String)
 
 
 Loads colors from a color palette file formatted using the JASC format.
@@ -44,7 +44,7 @@ _filename_: The file to load.
 _System.ArgumentNullException_: Thrown if the file cannot be opened for reading.
 _System.FormatException_: Thrown if the file doesn't match the expected format.
 
-###LoadRawPalette(System.String)
+### LoadRawPalette(System.String)
 
 
 Loads colors from a color palette file, reading from raw binary bytes.
@@ -56,7 +56,7 @@ _filename_: The file to load.
 _System.ArgumentNullException_: Thrown if the file cannot be opened for reading.
 _System.FormatException_: Thrown if the file doesn't match the expected format.
 
-###ReadInt16(System.IO.Stream)
+### ReadInt16(System.IO.Stream)
 
 
 Reads a 16bit unsigned integer in big-endian format.
@@ -64,7 +64,7 @@ Reads a 16bit unsigned integer in big-endian format.
 **Parameters:**
 _stream_: The stream to read the data from.
 
-###ReadInt32(System.IO.Stream)
+### ReadInt32(System.IO.Stream)
 
 
 Reads a 32bit unsigned integer in big-endian format.
@@ -72,7 +72,7 @@ Reads a 32bit unsigned integer in big-endian format.
 **Parameters:**
 _stream_: The stream to read the data from.
 
-###LoadPhotoshopPalette(System.String)
+### LoadPhotoshopPalette(System.String)
 
 
 Loads colors from a Photoshop color palette file (.aco). Note that Adobe Swatch Exchange files (.ase) are not supported.
@@ -83,7 +83,7 @@ _filename_: The file to load.
 **Exceptions:**
 _System.FormatException_: Thrown if the file doesn't match the expected format.
 
-###ReadString(System.IO.Stream,System.Int32)
+### ReadString(System.IO.Stream,System.Int32)
 
 
 Reads a unicode string of the specified length.
@@ -92,7 +92,7 @@ Reads a unicode string of the specified length.
 _stream_: The stream to read the data from.
 _length_: The number of characters in the string.
 
-###LoadPaintNetPalette(System.String)
+### LoadPaintNetPalette(System.String)
 
 
 Loads colors from a PAINT.NET or basic HEX color palette file (.txt;.hex).
@@ -103,7 +103,7 @@ _filename_: The file to load.
 **Exceptions:**
 _System.ArgumentException_: Thrown if the file cannot be opened.
 
-###LoadGimpPalette(System.String)
+### LoadGimpPalette(System.String)
 
 
 Loads colors from a GIMP color palette file (.gpl).
@@ -115,7 +115,7 @@ _filename_: The file to load.
 _System.FormatException_: Thrown if the file doesn't match the GIMP file format (the first line must say "gimp palette").
 _System.ArgumentException_: Thrown if the file cannot be opened.
 
-###LoadPowerToysColorList(System.String)
+### LoadPowerToysColorList(System.String)
 
 
 Load a color palette from a text file (.txt) that was exported by the Microsoft PowerToys Color Picker tool.
@@ -136,7 +136,7 @@ then you'll see an empty list returned. A non-empty list will be returned if the
 This is built to support the files exported by PowerToys version 0.57.
 
 
-###LoadBitmapImagePalette(System.String)
+### LoadBitmapImagePalette(System.String)
 
 
 Loads colors from the palette present in TIFF and GIF image files (.tif;.tiff;.gif). Only the first 256 colors are loaded.

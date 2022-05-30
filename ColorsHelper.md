@@ -10,141 +10,141 @@ Contains a collection of helper functions in relation to colors.
 
 ## Properties
 
-###Blue
+### Blue
 
 A preselected color, good to use for a color scheme. Has hex string 168FE5.
 
-###Cyan
+### Cyan
 
 A preselected color, good to use for a color scheme. Has hex string 00AEDB.
 
-###GrayBlue
+### GrayBlue
 
 A preselected color. Has hex string 5C8ED3.
 
-###Yellow
+### Yellow
 
 A preselected color, good to use for a color scheme. Has hex string FFBE00.
 
-###Orange
+### Orange
 
 A preselected color, good to use for a color scheme. Has hex string FF7000.
 
-###Red
+### Red
 
 A preselected color, good to use for a color scheme. Has hex string E34234.
 
-###SkyBlue
+### SkyBlue
 
 A preselected color, good to use for a color scheme. Has hex string 93D2FA.
 
-###Pink
+### Pink
 
 A preselected color, good to use for a color scheme. Has hex string FDBCB9.
 
-###Green
+### Green
 
 A preselected color, good to use for a color scheme. Has hex string 228B22.
 
-###DullGreen
+### DullGreen
 
 A preselected color, good to use for a color scheme. Has hex string 21B17E.
 
-###LightGreen
+### LightGreen
 
 A preselected color, good to use for a color scheme. Has hex string 74C365.
 
-###GrayGreen
+### GrayGreen
 
 A preselected color, good to use for a color scheme. Has hex string 6C7C59.
 
-###LightViolet
+### LightViolet
 
 A preselected color, good to use for a color scheme. Has hex string 947CFB.
 
-###Violet
+### Violet
 
 A preselected color, good to use for a color scheme. Has hex string 7F66AF.
 
-###Purple
+### Purple
 
 A preselected color, good to use for a color scheme. Has hex string B571C7.
 
-###Gray
+### Gray
 
 A preselected color, good to use for a color scheme. Has hex string 808080.
 
-###RedBrown
+### RedBrown
 
 A preselected color, good to use for a color scheme. Has hex string 954535.
 
-###Salmon
+### Salmon
 
 A preselected color, good to use for a color scheme. Has hex string D95E40.
 
-###Brown
+### Brown
 
 A preselected color, good to use for a color scheme. Has hex string B05010.
 
-###White
+### White
 
 A preselected color. Has hex string FFFFFF.
 
-###Black
+### Black
 
 A preselected color. Has hex string 000000.
 
-###LightGray
+### LightGray
 
 A preselected color, good to use for a color scheme. Has hex string C0C0C0.
 
-###Olive
+### Olive
 
 A preselected color. Has hex string 808000.
 
-###DarkGray
+### DarkGray
 
 A preselected color, good to use for a color scheme. Has hex string 666666.
 
-###Gold
+### Gold
 
 A preselected color. Has hex string FFC22C.
 
-###HighContrastLightBlue
+### HighContrastLightBlue
 
 A color used in high contrast color schemes, which mirrors Windows's high contrast themes. Has hex string 1AEBFF.
 
-###HighContrastPurple
+### HighContrastPurple
 
 A color used in high contrast color schemes, which mirrors Windows's high contrast themes. Has hex string 37006E.
 
-###HighContrastLightPurple
+### HighContrastLightPurple
 
 A color used in high contrast color schemes, which mirrors Windows's high contrast themes. Has hex string 9B7FB6.
 
-###HighContrastGreen
+### HighContrastGreen
 
 A color used in high contrast color schemes, which mirrors Windows's high contrast themes. Has hex string 00FF00.
 
-###HighContrastLightGreen
+### HighContrastLightGreen
 
 A color used in high contrast color schemes, which mirrors Windows's high contrast themes. Has hex string 81FF81.
 
-###HighContrastBlue
+### HighContrastBlue
 
 A color used in high contrast color schemes, which mirrors Windows's high contrast themes. Has hex string 0000FF.
 
-###HighContrastGray
+### HighContrastGray
 
 A color used in high contrast color schemes, which mirrors Windows's high contrast themes. Has hex string C0C0C0.
 
-###HighContrastRed
+### HighContrastRed
 
 A color used in high contrast color schemes, which mirrors Windows's high contrast themes. Has hex string 900000.
 
 ## Methods
 
-###CreateFromRgb(System.Byte,System.Byte,System.Byte)
+### CreateFromRgb(System.Byte,System.Byte,System.Byte)
 
 
 Create a color based upon RGB values.
@@ -154,7 +154,7 @@ _r_: The red value of the color.
 _g_: The green value of the color.
 _b_: The blue value of the color.
 
-###CreateFromArgb(System.Byte,System.Byte,System.Byte,System.Byte)
+### CreateFromArgb(System.Byte,System.Byte,System.Byte,System.Byte)
 
 
 Create a color based upon RGB values, with alpha transparency as well.
@@ -165,7 +165,7 @@ _r_: The red value of the color.
 _g_: The green value of the color.
 _b_: The blue value of the color.
 
-###CreateFromHex(System.String)
+### CreateFromHex(System.String)
 
 
 Create a color based upon a hex string.
@@ -176,7 +176,7 @@ _hex_: The hex string. Should have 3, 6, or 8 characters (i.e. "FFF", "FF00FF", 
 **Exceptions:**
 _System.FormatException_: Thrown if the string is not a hex string, or incorrectly formatted (including if the string is not of the length 3, 6, or 8).
 
-###ToHexString(System.Windows.Media.Color)
+### ToHexString(System.Windows.Media.Color)
 
 
 Returns an RGB hex triplet string that corresponds to this color. Note that A (alpha) is dropped.
@@ -184,7 +184,7 @@ Returns an RGB hex triplet string that corresponds to this color. Note that A (a
 **Parameters:**
 _color_: The color to convert to a hex string.
 
-###Blend(System.Windows.Media.Color,System.Windows.Media.Color,System.Double)
+### Blend(System.Windows.Media.Color,System.Windows.Media.Color,System.Double)
 
 Blends the specified colors together.
 **Parameters:**
@@ -193,7 +193,7 @@ _backColor_: Color to blend the other color onto.
 _amount_: How much of <paramref name="color" /> to keep,
             “on top of” <paramref name="backColor" />. Must be between 0 and 1.
 
-###ToHSV(System.Windows.Media.Color,System.Double@,System.Double@,System.Double@)
+### ToHSV(System.Windows.Media.Color,System.Double@,System.Double@,System.Double@)
 
 
 Get the HSV values for a particular color.
@@ -204,7 +204,7 @@ _hue_: The hue value of the color.
 _saturation_: The saturation value of the color.
 _value_: The value (also known as brightness) value of the color.
 
-###CreateFromHSV(System.Double,System.Double,System.Double)
+### CreateFromHSV(System.Double,System.Double,System.Double)
 
 
 Create a color based upon HSV values.
@@ -214,7 +214,7 @@ _hue_: The hue of the color.
 _saturation_: The saturation of the color.
 _value_: The value of the color.
 
-###GetX11Color(System.String)
+### GetX11Color(System.String)
 
 
 Get a color from the X11 Color table (<c>System.Windows.Media.Colors</c>) with a particular name.
@@ -228,17 +228,17 @@ _System.ArgumentException_: Thrown if there is no X11 color with that name.
 **Remarks:**
 Make sure to enter the name as it appears in the class <c>System.Windows.Media.Colors</c>, with no spaces or alternate spellings.
 
-###ToBrush(System.Windows.Media.Color)
+### ToBrush(System.Windows.Media.Color)
 
 
 Get a SolidColorBrush for this color.
 
-###GetHexString(System.Windows.Media.Color)
+### GetHexString(System.Windows.Media.Color)
 
 
 Get a hex triplet string for this color. Does not include the hash symbol.
 
-###GetInversion(System.Windows.Media.Color)
+### GetInversion(System.Windows.Media.Color)
 
 
 Get the color that is the invert of this color. The A (alpha) value of the color is also kept.

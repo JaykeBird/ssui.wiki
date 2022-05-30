@@ -10,7 +10,7 @@ Interaction logic for BooleanEditor.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

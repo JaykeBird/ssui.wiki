@@ -10,23 +10,23 @@ References the action to take when the currently-selected tab is closed.
 
 ## Fields
 
-###SelectNothing
+### SelectNothing
 
 Do not select anything; all tabs are deselected and nothing is shown.
 
-###SelectFirstTab
+### SelectFirstTab
 
 Select the first (leftmost) tab on the TabControl.
 
-###SelectLastTab
+### SelectLastTab
 
 Select the last (rightmost) tab on the TabControl.
 
-###SelectTabToLeft
+### SelectTabToLeft
 
 Select the tab to the left of the one being closed.
 
-###SelectTabToRight
+### SelectTabToRight
 
 Select the tab to the right of the one being closed.
 

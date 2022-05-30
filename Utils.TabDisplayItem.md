@@ -10,19 +10,19 @@ Interaction logic for TabDisplayItem.xaml
 
 ## Properties
 
-###ColorScheme
+### ColorScheme
 
 
 Get or set the color scheme to apply to the window.
 
 
-###AllowDragDrop
+### AllowDragDrop
 
 
 Get or set if the tab can be dragged and dropped.
 
 
-###AllowDataDragDrop
+### AllowDataDragDrop
 
 
 Get or set if the tab can be dragged and dropped.
@@ -30,7 +30,7 @@ Get or set if the tab can be dragged and dropped.
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

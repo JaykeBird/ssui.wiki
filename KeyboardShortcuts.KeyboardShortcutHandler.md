@@ -10,13 +10,13 @@ A helper class to manage keyboard shortcut support for a given WPF window. Conne
 
 ## Properties
 
-###Window
+### Window
 
 
 Get the window that this KeyboardShortcutHandler is connected to. When keys are pressed in this window, this will activate keyboard shortcuts.
 
 
-###KeyRegistry
+### KeyRegistry
 
 
 Get the KeyRegistry used by this KeyboardShortcutHandler. The KeyRegistry contains a list of all the shortcuts registered.
@@ -24,7 +24,7 @@ Get the KeyRegistry used by this KeyboardShortcutHandler. The KeyRegistry contai
 
 ## Methods
 
-####ctor(System.Windows.Window)
+### #ctor(System.Windows.Window)
 
 
 Create a KeyboardShortcutHandler and connect it to a window.
@@ -32,7 +32,7 @@ Create a KeyboardShortcutHandler and connect it to a window.
 **Parameters:**
 _w_: The window to connect to this KeyboardShortcutHandler.
 
-###LoadShortcutsFromList(System.Collections.Generic.List{SolidShineUi.KeyboardShortcuts.KeyboardShortcut})
+### LoadShortcutsFromList(System.Collections.Generic.List{SolidShineUi.KeyboardShortcuts.KeyboardShortcut})
 
 
 Load in and register a list of keyboard shortcuts.
@@ -40,7 +40,7 @@ Load in and register a list of keyboard shortcuts.
 **Parameters:**
 _ks_: The list of shortcuts to load.
 
-###LoadShortcutsFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
+### LoadShortcutsFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
 
 
 Load in and register keyboard shortcuts from a file. A KeyActionList is needed to map the shortcuts to their actions.
@@ -58,7 +58,7 @@ If there is a shortcut in the file that references an action not in the <paramre
 Also, if a shortcut in the file has the same keyboard combination and key as a shortcut already registed, that shortcut is skipped.
 
 
-###WriteShortcutsToFileAsync(System.String)
+### WriteShortcutsToFileAsync(System.String)
 
 
 Write the currently registered keyboard shortcuts to a file, which can be loaded in later.

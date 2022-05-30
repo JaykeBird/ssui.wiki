@@ -10,7 +10,7 @@ Interaction logic for IntegerEditor.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

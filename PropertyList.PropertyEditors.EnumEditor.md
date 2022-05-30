@@ -10,7 +10,7 @@ Interaction logic for EnumEditor.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

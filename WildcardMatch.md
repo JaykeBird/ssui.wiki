@@ -10,7 +10,7 @@ A class that can match a string against a given target string with wildcards (i.
 
 ## Methods
 
-###MatchesWildcard(System.String,System.String)
+### MatchesWildcard(System.String,System.String)
 
 
 Match a string against a given target string with wildcards ("*" and "?" are supported). See Remarks for more details.
@@ -31,7 +31,7 @@ Regex (regular expressions) is a lot more powerful than what wildcards alone can
 This class was written by H.A. Sullivan.
 
 
-###MatchesWildcard(System.String,System.String,System.Boolean)
+### MatchesWildcard(System.String,System.String,System.Boolean)
 
 
 Match a string against a given target string with wildcards ("*" and "?" are supported). See Remarks for details.

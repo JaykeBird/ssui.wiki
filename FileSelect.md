@@ -10,122 +10,122 @@ A control that provides a responsive and customizable UI for users to select fil
 
 ## Properties
 
-###ColorScheme
+### ColorScheme
 
 
 Get or set the color scheme used for this control. The color scheme can quickly apply a whole visual style to your control.
 
 
-###Background
+### Background
 
 
 Get or set the brush used for the background of the control.
 
 
-###ButtonBackground
+### ButtonBackground
 
 
 Get or set the brush used for the background of the Browse button in the control.
 
 
-###ButtonHighlightBrush
+### ButtonHighlightBrush
 
 
 Get or set the brush used for the background of the Browse button while the mouse is over it.
 
 
-###ButtonClickBrush
+### ButtonClickBrush
 
 
 Get or set the brush used for the background of the Browse button while the mouse is clicking it.
 
 
-###BackgroundDisabledBrush
+### BackgroundDisabledBrush
 
 
 Get or set the brush used for the background of the control (and button) when the control is disabled.
 
 
-###BorderDisabledBrush
+### BorderDisabledBrush
 
 
 Get or set the brush used for the border of the control (and button) when the control is disabled.
 
 
-###BorderBrush
+### BorderBrush
 
 
 Get or set the brush used for the border around the edges of the control.
 
 
-###CornerRadius
+### CornerRadius
 
 
 Get or set how much rounding to apply to the corners of the control. Setting the corners to 0 means no rounding is done; straight corners are shown.
 
 
-###ButtonCornerRadius
+### ButtonCornerRadius
 
 
 Get or set how much rounding to apply to the Browse button inside the control. Settings the corners to 0 means no rounding is done; straight corners are shown.
 
 
-###BrowseButtonText
+### BrowseButtonText
 
 
 Get or set the text displayed in the Browse button. The default value is "Browse...".
 
 
-###NoFilesSelectedMessage
+### NoFilesSelectedMessage
 
 
 Get or set the message displayed when no files have been selected. The default value is "(no files selected)".
 
 
-###ShowIcon
+### ShowIcon
 
 
 Get or set if the file icons are shown for selected files.
 
 
-###ButtonPlacement
+### ButtonPlacement
 
 
 Get or set the placement location of the Browse button. The button can be placed on any of the four edges of the control, or it can be hidden entirely.
 
 
-###DisplayFilenames
+### DisplayFilenames
 
 
 Get or set if the filenames of the selected files are displayed. If true, then all selected files are displayed in a vertical list (with scrolling if needed).
 If false, then only a count is displayed (i.e. "3 file(s) selected").
 
 
-###HorizontalScrollBarVisibility
+### HorizontalScrollBarVisibility
 
 
 Get or set the appearance of the horizontal scroll bar when displaying the list of filenames. Does nothing if <c>DisplayFilenames</c> is set to false.
 
 
-###VerticalScrollBarVisibility
+### VerticalScrollBarVisibility
 
 
 Get or set the appearance of the vertical scroll bar when displaying the list of filenames. Does nothing if <c>DisplayFilenames</c> is set to false.
 
 
-###SelectedFiles
+### SelectedFiles
 
 
 Get the list of files selected in this FileSelect. You can add or remove items from the collection, or set the collection's max size via the <c>Capacity</c> property.
 
 
-###FileFilter
+### FileFilter
 
 
 Get or set the file filter used when selecting files. Use semicolons (;) to separate multiple extensions/filters (i.e. <c>*.docx;*.xlsx;*.pptx</c>). Supports * and ? wildcards like Windows.
 
 
-###AllowMultipleFiles
+### AllowMultipleFiles
 
 
 Get or set if multiple files can be selected with the FileSelect. If false, only one file can be selected.
@@ -133,12 +133,12 @@ Get or set if multiple files can be selected with the FileSelect. If false, only
 
 ## Methods
 
-####ctor
+### #ctor
 
 
 Create a new FileSelect control.
 
-###ApplyColorScheme(SolidShineUi.ColorScheme)
+### ApplyColorScheme(SolidShineUi.ColorScheme)
 
 
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -146,17 +146,17 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 **Parameters:**
 _cs_: The color scheme to apply.
 
-###ClearAllSelectedFiles
+### ClearAllSelectedFiles
 
 
 Clears all files from the SelectedFiles list. No files are then selected.
 
-###BrowseFiles
+### BrowseFiles
 
 
 Display an OpenFileDialog for the user to select files.
 
-###CopyFilenamesToClipboard
+### CopyFilenamesToClipboard
 
 
 Copy the filenames for all the selected files to the clipboard. Each file path is on its own separate line.
@@ -164,12 +164,12 @@ Copy the filenames for all the selected files to the clipboard. Each file path i
 **Exceptions:**
 _System.InvalidOperationException_: No files are currently selected.
 
-###OpenContainingFoldersOfSelectedFiles
+### OpenContainingFoldersOfSelectedFiles
 
 
 Open the containing folder in Windows Explorer for each of the selected files. If multiple files are in the same folder, that folder may be opened multiple times.
 
-###SelectFiles(System.String)
+### SelectFiles(System.String)
 
 
 Select a file.
@@ -180,7 +180,7 @@ _file_: The full path to the file.
 **Remarks:**
 If there is no file at the specified path, it is not selected.
 
-###SelectFiles(System.Collections.Generic.IEnumerable{System.String})
+### SelectFiles(System.Collections.Generic.IEnumerable{System.String})
 
 
 Select a list of files.
@@ -191,7 +191,7 @@ _files_: An enumeration of files, each string being a separate full path to a fi
 **Remarks:**
 If there is no file at the specified path, it is not selected.
 
-###FileMatchesFilter(System.String,System.String[])
+### FileMatchesFilter(System.String,System.String[])
 
 
 Check if a file matches against a collection of filters.
@@ -200,7 +200,7 @@ Check if a file matches against a collection of filters.
 _file_: The file path to check.
 _filters_: The filters to check against. If using the FileFilter property, split the string via the <c>Split</c> function, splitting with the ";" delimiter.
 
-###OpenFilesForReading
+### OpenFilesForReading
 
 
 Create a file stream for each selected file, which can be used for reading the files.
@@ -208,7 +208,7 @@ Create a file stream for each selected file, which can be used for reading the f
 **Exceptions:**
 _System.InvalidOperationException_: No files are currently selected.
 
-###OpenFilesForWriting
+### OpenFilesForWriting
 
 
 Create a file stream for each selected file, which can be used for reading or writing the files.
@@ -218,27 +218,27 @@ _System.InvalidOperationException_: No files are currently selected.
 
 ## Fields
 
-###BrowseForFile
+### BrowseForFile
 
 When executed, displays the Browse for Files dialog so a user can select one (or more) files.
 
-###ClearSelectedFiles
+### ClearSelectedFiles
 
 When executed, clears all files from the SelectedFiles list. Only executable if there is one or more files currently selected.
 
-###CopyFilenames
+### CopyFilenames
 
 When executed, copies a list of the selected files to the clipboard. Only executable if there is one or more files currently selected.
 
-###OpenContainingFolders
+### OpenContainingFolders
 
 When executed, opens the containing folders of each selected file. Only executable if there is one or more files currently selected.
 
-###RemoveSelectedFile
+### RemoveSelectedFile
 
 When executed, removes the specific file passed in through the command parameter. Only executable if the file is present in the list of selected files.
 
-###ALL_FILES_FILTER
+### ALL_FILES_FILTER
 
 
 Defines the standard filter for displaying all files (as in, no filter is applied).
@@ -246,25 +246,25 @@ Defines the standard filter for displaying all files (as in, no filter is applie
 
 ## Events
 
-###ColorSchemeChanged
+### ColorSchemeChanged
 
 
 Raised when the ColorScheme property is changed.
 
 
-###CornerRadiusChanged
+### CornerRadiusChanged
 
 
 Raised when the CornerRadius property is changed.
 
 
-###SelectionChanged
+### SelectionChanged
 
 
 Raised when the list of selected files is changed.
 
 
-###AllowMultipleFilesChanged
+### AllowMultipleFilesChanged
 
 
 Raised when the AllowMultipleFiles property is changed.

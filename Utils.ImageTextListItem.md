@@ -10,7 +10,7 @@ Interaction logic for ImageTextListItem.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

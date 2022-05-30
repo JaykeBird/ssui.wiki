@@ -10,7 +10,7 @@ Interaction logic for ColorListItem.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

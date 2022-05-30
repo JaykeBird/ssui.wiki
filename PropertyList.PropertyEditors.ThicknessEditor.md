@@ -10,7 +10,7 @@ Interaction logic for ThicknessEditor.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

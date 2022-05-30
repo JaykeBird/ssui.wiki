@@ -10,111 +10,111 @@ A ListBox-like control that can be used to select and interact with multiple ite
 
 ## Properties
 
-###Items
+### Items
 
 
 Get or set the list of items in this SelectPanel. This Items property can be used to add items, remove items, and also select items via the Select method.
 
 
-###MultiSelect
+### MultiSelect
 
 
 Get or set if multiple items can be selected at once. If false, then only 1 item can be selected at a time.
 
 
-###ColorScheme
+### ColorScheme
 
 
 Get or set the color scheme to apply to the control. The color scheme can quickly apply a whole visual style to your control.
 
 
-###UseLighterBorder
+### UseLighterBorder
 
 
 Use a lighter border color when applying color schemes. Note that this does not apply in high-contrast mode,
 nor does it apply if you are not using color schemes to set this control's appearance.
 
 
-###HorizontalScrollBarVisibility
+### HorizontalScrollBarVisibility
 
 
 Get or set the appearance of the horizontal scroll bar for this control.
 
 
-###VerticalScrollBarVisibility
+### VerticalScrollBarVisibility
 
 
 Get or set the appearance of the vertical scroll bar for this control.
 
 
-###Background
+### Background
 
 
 Get or set the brush used for the background of this control.
 
 
-###ClickBrush
+### ClickBrush
 
 
 Get or set the brush used when an item in this control is being clicked.
 
 
-###SelectedBrush
+### SelectedBrush
 
 
 Get or set the brush used when an item in this control is selected.
 
 
-###HighlightBrush
+### HighlightBrush
 
 
 Get or set the brush used when an item in this control is highlighted (i.e. has the mouse over it or has keyboard focus).
 
 
-###DisabledBrush
+### DisabledBrush
 
 
 Get or set the brush used for the background when this control is disabled.
 
 
-###BorderDisabledBrush
+### BorderDisabledBrush
 
 
 Get or set the brush used for the border when this control is disabled.
 
 
-###BorderBrush
+### BorderBrush
 
 
 Get or set the brush used for the border around this control.
 
 
-###BorderThickness
+### BorderThickness
 
 
 Get or set the thickness of the border around this control.
 
 
-###CornerRadius
+### CornerRadius
 
 
 Get or set the corner radius (or radii) to use for the control's border. Setting the corners to 0 means there is no rounding; square corners are used.
 Any corners with a higher number will be rounded.
 
 
-###Count
+### Count
 
 
 Gets the number of items in this NewSelectPanel.
 
 
-###SelectionCount
+### SelectionCount
 
 
 Gets the number of items that are currently selected.
 
 
-###AllowParentScrolling
+### AllowParentScrolling
 
 
 Set whether the SelectPanel should allow its parent to scroll if the SelectPanel doesn't need to scroll. Note that enabling this may disable any child items from scrolling.
@@ -122,12 +122,12 @@ Set whether the SelectPanel should allow its parent to scroll if the SelectPanel
 
 ## Methods
 
-####ctor
+### #ctor
 
 
 Create a new NewSelectPanel.
 
-###ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean)
+### ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean)
 
 
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -136,46 +136,46 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 _cs_: The color scheme to apply.
 _useLighterBorder_: Set if a lighter border color should be used.
 
-###GetSelectedItemsOfType``1
+### GetSelectedItemsOfType``1
 
 
 Get a collection of items that have been selected, returned as a certain type (that inherits from SelectableUserControl).
 
-###SelectAll
+### SelectAll
 
 
 Select all items in this NewSelectPanel.
 
-###DeselectAll
+### DeselectAll
 
 
 Deselect all items in this NewSelectPanel.
 
-###MoveSelectedItemsUp
+### MoveSelectedItemsUp
 
 
 Move the currently selected items up by one in the list.
 
-###MoveSelectedItemsDown
+### MoveSelectedItemsDown
 
 
 Move the currently selected items down by one in the list.
 
 ## Events
 
-###SelectionChanged
+### SelectionChanged
 
 
 Raised when an item is selected or deselected in this list.
 
 
-###ItemsAdded
+### ItemsAdded
 
 
 Raised when an item is added to this list.
 
 
-###ItemsRemoved
+### ItemsRemoved
 
 
 Raised when an item is removed from this list.

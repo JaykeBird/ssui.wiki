@@ -10,17 +10,17 @@ Adds basic auto-complete behavior to text boxes via attached properties. Created
 
 ## Methods
 
-###GetAutoCompleteItemsSource(System.Windows.DependencyObject)
+### GetAutoCompleteItemsSource(System.Windows.DependencyObject)
 
 
 Return the string list/enumerable associated with a specified object; this list is used as the source for the auto complete list.
 
-###SetAutoCompleteItemsSource(System.Windows.DependencyObject,System.Collections.Generic.IEnumerable{System.String})
+### SetAutoCompleteItemsSource(System.Windows.DependencyObject,System.Collections.Generic.IEnumerable{System.String})
 
 
 Set the string list/enumerable used for the auto complete list for the specified object.
 
-###OnPreviewKeyDown(System.Object,System.Windows.Input.KeyEventArgs)
+### OnPreviewKeyDown(System.Object,System.Windows.Input.KeyEventArgs)
 
 
 Used for moving the caret to the end of the suggested auto-completion text.
@@ -29,7 +29,7 @@ Used for moving the caret to the end of the suggested auto-completion text.
 _sender_: 
 _e_: 
 
-###OnTextChanged(System.Object,System.Windows.Controls.TextChangedEventArgs)
+### OnTextChanged(System.Object,System.Windows.Controls.TextChangedEventArgs)
 
 
 Search for auto-completion suggestions.
@@ -40,19 +40,19 @@ _e_:
 
 ## Fields
 
-###AutoCompleteItemsSource
+### AutoCompleteItemsSource
 
 
 The collection to search for matches from.
 
 
-###AutoCompleteStringComparison
+### AutoCompleteStringComparison
 
 
 Whether or not to ignore case when searching for matches.
 
 
-###AutoCompleteIndicator
+### AutoCompleteIndicator
 
 
 What string should indicate that we should start giving auto-completion suggestions.  For example: @

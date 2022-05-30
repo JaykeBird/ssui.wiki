@@ -10,7 +10,7 @@ Interaction logic for DoubleEditor.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

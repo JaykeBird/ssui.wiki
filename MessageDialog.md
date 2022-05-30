@@ -10,64 +10,64 @@ A dialog to display a message to the user, and potentially allowing them to sele
 
 ## Properties
 
-###ColorScheme
+### ColorScheme
 
 
 The color scheme to use with the message dialog.
 
 
-###OkButtonText
+### OkButtonText
 
 Get or set the text to display in the OK button. If empty, the button will not be displayed (unless the other buttons are also not displayed, in which case this one will be).
 
-###CancelButtonText
+### CancelButtonText
 
 Get or set the text to display in the Cancel button. If empty, the button will not be displayed.
 
-###DiscardButtonText
+### DiscardButtonText
 
 Get or set the text to display in the Discard button. If empty, the button will not be displayed.
 
-###ExtraButton1Text
+### ExtraButton1Text
 
 Get or set the text to display in the first extra button. If empty, the button will not be displayed.
 
-###ExtraButton2Text
+### ExtraButton2Text
 
 Get or set the text to display in the second extra button. If empty, the button will not be displayed.
 
-###ExtraButton3Text
+### ExtraButton3Text
 
 Get or set the text to display in the third extra button. If empty, the button will not be displayed.
 
-###DialogResult
+### DialogResult
 
 Get the result of the message dialog, indicating which button the user pressed.
 
-###Message
+### Message
 
 Get or set the text to display for the message.
 
-###CheckBoxText
+### CheckBoxText
 
 Get or set the text to display with the checkbox. If empty, the checkbox will not be displayed.
 
-###CheckBoxValue
+### CheckBoxValue
 
 Get or set the checked state of the checkbox. Use the checkbox to display a "Remember my choice"-style option.
 
-###Image
+### Image
 
 Get or set the image to display with the message.
 
 ## Methods
 
-###ShowDialog
+### ShowDialog
 
 
 Display this message dialog. Use the properties such as <c>OkButtonText</c> or <c>CancelButtonText</c> and <c>Message</c> to control the appearance of the message dialog.
 
-###ShowDialog(System.String,SolidShineUi.ColorScheme,System.Windows.Window,System.String,System.Boolean,Image,Result,System.String,System.String,System.String,System.String,System.String,System.String)
+### ShowDialog(System.String,SolidShineUi.ColorScheme,System.Windows.Window,System.String,System.Boolean,Image,Result,System.String,System.String,System.String,System.String,System.String,System.String)
 
 
 Display this message dialog. This is an obsolete method, please use one of the other ones.
@@ -87,7 +87,7 @@ _extraButton2Text_: The text to use in the second extra button. If this is set t
 _extraButton3Text_: The text to use in the third extra button. If this is set to a null or empty string, this button will not be displayed.
 _checkBoxText_: The text to use in the check box. If this is set to a null or empty string, the check box will not be displayed.
 
-###ShowDialog(System.String,SolidShineUi.ColorScheme,System.Windows.Window,System.String,ButtonDisplay,Image,Result,System.String,System.String,System.String,System.String,System.String,System.String,System.String)
+### ShowDialog(System.String,SolidShineUi.ColorScheme,System.Windows.Window,System.String,ButtonDisplay,Image,Result,System.String,System.String,System.String,System.String,System.String,System.String,System.String)
 
 
 Display this message dialog.
@@ -108,12 +108,12 @@ _extraButton2Text_: The text to use in the second extra button. If this is set t
 _extraButton3Text_: The text to use in the third extra button. If this is set to a null or empty string, this button will not be displayed.
 _checkBoxText_: The text to use in the check box. If this is set to a null or empty string, the check box will not be displayed.
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent
 
-###mageConverter.GetImage(Image,ImageConverter.MessageDialogImageColor)
+### mageConverter.GetImage(Image,ImageConverter.MessageDialogImageColor)
 
 
 Return a 32x32 image to use with a message dialog. If the MessageDialogImage argument is "None", then <c>null</c> is returned.
@@ -124,57 +124,57 @@ _color_: The color to use for the image. Use black or white for high-contrast th
 
 ## Fields
 
-###mage.None
+### mage.None
 
 No image is displayed. This may be good for generic messages, but is not recommended for situations where the user should pay attention to the message.
 
-###mage.Error
+### mage.Error
 
 A white X on a red background is displayed. This is good for situations where an error or exception has occurred, or something isn't acting as intended.
 
-###mage.Warning
+### mage.Warning
 
 An exclamation point on a yellow triangle is displayed. This is good when informing the user about potential errors or unintended side effects.
 
-###mage.Question
+### mage.Question
 
 A white question mark on a blue background is displayed. This is good when asking a question or when asking for confirmation for a routine task.
 
-###mage.Hand
+### mage.Hand
 
 A white exclamation point on a blue background is displayed. This is good for when wanting to alert the user about something that isn't considered a warning.
 
-###mage.Info
+### mage.Info
 
 A white I on a blue background is displayed. This is good for generally informing the user about something, such as a task being completed or the response to a request.
 
-###mage.Stop
+### mage.Stop
 
 A red stop sign is displayed. This is good for informing the user that this action isn't valid in the current state, or that an unavoidable major issue has occurred.
 
-###mage.Lock
+### mage.Lock
 
 A yellow lock is displayed. This is good for situations where security or authentication are involved.
 
-###uttonDisplay.Auto
+### uttonDisplay.Auto
 
 
 If set, uses the OkButtonText, CancelButtonText, and DiscardButtonText properties to determine which buttons should be displayed. If a property is null, then the corresponding button isn't displayed.
 
 
-###uttonDisplay.One
+### uttonDisplay.One
 
 
 Display only one button, the OK button. Outputs as <c>MessageDialogResult.OK</c> when clicked.
 
 
-###uttonDisplay.Two
+### uttonDisplay.Two
 
 
 Display two buttons, the OK and Cancel buttons. Outputs as <c>MessageDialogResult.OK</c> or <c>MessageDialogResult.Cancel</c> when clicked.
 
 
-###uttonDisplay.Three
+### uttonDisplay.Three
 
 
 Display three buttons, the OK, Discard, and Cancel buttons. Outputs as <c>MessageDialogResult.OK</c>, <c>MessageDialogResult.Discard</c> or <c>MessageDialogResult.Cancel</c> when clicked.

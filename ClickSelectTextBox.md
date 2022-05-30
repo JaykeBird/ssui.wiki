@@ -10,7 +10,7 @@ A TextBox where all the text is automatically selected when the text box gets fo
 
 ## Properties
 
-###SelectOnFocus
+### SelectOnFocus
 
 
 Get or set whether all text will be selected when the text box receives focus.
@@ -18,12 +18,12 @@ Get or set whether all text will be selected when the text box receives focus.
 
 ## Methods
 
-####ctor
+### #ctor
 
 
 Creates a new ClickSelectTextBox and defines the default event handlers.
 
-###MouseButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)
+### MouseButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)
 
 
 Handler for when the left mouse button is pressed.
@@ -32,7 +32,7 @@ Handler for when the left mouse button is pressed.
 _sender_: The sender of the event.
 _e_: Event arguments representing the mouse button being pressed.
 
-###SelectAllText(System.Object,System.Windows.RoutedEventArgs)
+### SelectAllText(System.Object,System.Windows.RoutedEventArgs)
 
 
 Locate the TextBox and have it select all text.

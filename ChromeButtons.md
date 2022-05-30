@@ -10,13 +10,13 @@ Interaction logic for ChromeButtons.xaml
 
 ## Properties
 
-###MarginButton
+### MarginButton
 
 
 Gets or sets the margin button.
 
 
-###DisplayType
+### DisplayType
 
 
 Gets or sets the visibility of the buttons.
@@ -24,12 +24,12 @@ Gets or sets the visibility of the buttons.
 
 ## Methods
 
-####ctor
+### #ctor
 
 
 Initializes a new instance of the <see cref="T:SolidShineUi.ChromeButtons" /> class.
 
-###CaptionButtonsLoaded(System.Object,System.Windows.RoutedEventArgs)
+### CaptionButtonsLoaded(System.Object,System.Windows.RoutedEventArgs)
 
 
 Event when the control is loaded.
@@ -38,7 +38,7 @@ Event when the control is loaded.
 _sender_: The sender.
 _e_: The <see cref="T:System.Windows.RoutedEventArgs" /> instance containing the event data.
 
-###CloseButtonClick(System.Object,System.Windows.RoutedEventArgs)
+### CloseButtonClick(System.Object,System.Windows.RoutedEventArgs)
 
 
 Action on the button to close the window.
@@ -47,7 +47,7 @@ Action on the button to close the window.
 _sender_: The sender.
 _e_: The <see cref="T:System.Windows.RoutedEventArgs" /> instance containing the event data.
 
-###RestoreButtonClick(System.Object,System.Windows.RoutedEventArgs)
+### RestoreButtonClick(System.Object,System.Windows.RoutedEventArgs)
 
 
 Changes the view of the window (maximized or normal).
@@ -56,7 +56,7 @@ Changes the view of the window (maximized or normal).
 _sender_: The sender.
 _e_: The <see cref="T:System.Windows.RoutedEventArgs" /> instance containing the event data.
 
-###MinimizeButtonClick(System.Object,System.Windows.RoutedEventArgs)
+### MinimizeButtonClick(System.Object,System.Windows.RoutedEventArgs)
 
 
 Minimizes the Window.
@@ -65,55 +65,55 @@ Minimizes the Window.
 _sender_: The sender.
 _e_: The <see cref="T:System.Windows.RoutedEventArgs" /> instance containing the event data.
 
-###GetTopParent
+### GetTopParent
 
 
 Gets the top parent (Window).
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent
 
 ## Fields
 
-###_parent
+### _parent
 
 
 The parent Window of the control.
 
 
-###MarginButtonProperty
+### MarginButtonProperty
 
 
 The dependency property for the Margin between the buttons.
 
 
-###CaptionType.Full
+### CaptionType.Full
 
 
 Display the close, maximize/restore, and minimize buttons.
 
 
-###CaptionType.Close
+### CaptionType.Close
 
 
 Display only the close button.
 
 
-###CaptionType.MinimizeClose
+### CaptionType.MinimizeClose
 
 
 Display only the close and minimize buttons.
 
 
-###CaptionType.MaximizeClose
+### CaptionType.MaximizeClose
 
 
 Display only the close and maximize/restore buttons.
 
 
-###TypeProperty
+### TypeProperty
 
 
 The dependency property for the Margin between the buttons.

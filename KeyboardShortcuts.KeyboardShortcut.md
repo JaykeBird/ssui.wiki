@@ -10,49 +10,49 @@ Represents a single keyboard shortcut entry.
 
 ## Properties
 
-###andler.Window
+### andler.Window
 
 
 Get the window that this KeyboardShortcutHandler is connected to. When keys are pressed in this window, this will activate keyboard shortcuts.
 
 
-###andler.KeyRegistry
+### andler.KeyRegistry
 
 
 Get the KeyRegistry used by this KeyboardShortcutHandler. The KeyRegistry contains a list of all the shortcuts registered.
 
 
-###Combination
+### Combination
 
 
 The control key combination needed before activating this shortcut. This shortcut will not activate unless these keys are also held down.
 
 
-###Key
+### Key
 
 
 The specific key that, when pressed, triggers the shortcut.
 
 
-###KeyString
+### KeyString
 
 
 The string to display to the user, so they know which keys to press to activate the shortcut.
 
 
-###Action
+### Action
 
 
 The action associated with this keyboard shortcut. When this shortcut is activated, this is the action that will occur.
 
 
-###MethodId
+### MethodId
 
 
 Get or set the ID associated with the action of the keyboard shortcut, which is used for mapping shortcuts to actions (for example while loading or saving files). This should match the ID in the Action property.
 
 
-###SourceElement
+### SourceElement
 
 
 Get or set the element associated with this keyboard shortcut and action (such as a menu item if the action is associated with the command of a menu item). Having an element is not required.
@@ -60,7 +60,7 @@ Get or set the element associated with this keyboard shortcut and action (such a
 
 ## Methods
 
-###andler.#ctor(System.Windows.Window)
+### andler.#ctor(System.Windows.Window)
 
 
 Create a KeyboardShortcutHandler and connect it to a window.
@@ -68,7 +68,7 @@ Create a KeyboardShortcutHandler and connect it to a window.
 **Parameters:**
 _w_: The window to connect to this KeyboardShortcutHandler.
 
-###andler.LoadShortcutsFromList(System.Collections.Generic.List{})
+### andler.LoadShortcutsFromList(System.Collections.Generic.List{})
 
 
 Load in and register a list of keyboard shortcuts.
@@ -76,7 +76,7 @@ Load in and register a list of keyboard shortcuts.
 **Parameters:**
 _ks_: The list of shortcuts to load.
 
-###andler.LoadShortcutsFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
+### andler.LoadShortcutsFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
 
 
 Load in and register keyboard shortcuts from a file. A KeyActionList is needed to map the shortcuts to their actions.
@@ -94,7 +94,7 @@ If there is a shortcut in the file that references an action not in the <paramre
 Also, if a shortcut in the file has the same keyboard combination and key as a shortcut already registed, that shortcut is skipped.
 
 
-###andler.WriteShortcutsToFileAsync(System.String)
+### andler.WriteShortcutsToFileAsync(System.String)
 
 
 Write the currently registered keyboard shortcuts to a file, which can be loaded in later.
@@ -102,7 +102,7 @@ Write the currently registered keyboard shortcuts to a file, which can be loaded
 **Parameters:**
 _file_: 
 
-###Io.LoadFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
+### Io.LoadFromFile(System.String,SolidShineUi.KeyboardShortcuts.KeyActionList)
 
 
 Load a list of keyboard shortcuts from a file. The list of available actions is also needed to map the shortcuts to these actions.
@@ -117,7 +117,7 @@ _System.IO.FileNotFoundException_: Thrown if the file does not exist.
 **Remarks:**
 If there is a shortcut in this file that reference an action ID that isn't on the <paramref name="list" />, then that shortcut is skipped.
 
-###Io.WriteToFile(SolidShineUi.KeyboardShortcuts.KeyRegistry,System.String)
+### Io.WriteToFile(SolidShineUi.KeyboardShortcuts.KeyRegistry,System.String)
 
 
 Write a list of keyboard shortcuts to a file.
@@ -126,7 +126,7 @@ Write a list of keyboard shortcuts to a file.
 _registry_: They keyboard shortcut registry to read from.
 _file_: The file to write to.
 
-####ctor(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key,SolidShineUi.KeyboardShortcuts.IKeyAction)
+### #ctor(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key,SolidShineUi.KeyboardShortcuts.IKeyAction)
 
 
 Create a keyboard shortcut entry.
@@ -136,14 +136,14 @@ _combination_: The key combination needed, if any, for activating this shortcut.
 _key_: The specific key that corresponds to this shortcut.
 _action_: The action to perform when this shortcut is activated.
 
-###GenerateKeyString
+### GenerateKeyString
 
 
 Generate the string to display to the user, so they know which keys to press to activate the shortcut, such as "Ctrl+G" or "F12".
 
 ## Fields
 
-###UnmodifiedSafeKeys
+### UnmodifiedSafeKeys
 
 
 Get a list of keys that are safe to use for keyboard shortcuts without having Ctrl or Alt pressed.

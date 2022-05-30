@@ -10,7 +10,7 @@ A key registry that has a master key registry that it syncs up with. Useful in s
 
 ## Methods
 
-####ctor(SolidShineUi.KeyboardShortcuts.KeyRegistry)
+### #ctor(SolidShineUi.KeyboardShortcuts.KeyRegistry)
 
 
 Create a SubKeyRegistry.
@@ -18,7 +18,7 @@ Create a SubKeyRegistry.
 **Parameters:**
 _master_: The master KeyRegistry to stay in sync with.
 
-###RegisterExistingShortcuts
+### RegisterExistingShortcuts
 
 
 Register all shortcuts into this SubKeyRegistry that are currently in the master KeyRegistry.

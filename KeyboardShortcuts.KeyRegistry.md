@@ -10,7 +10,7 @@ A class to hold and handle keyboard shortcuts, and determine which shortcut to u
 
 ## Properties
 
-###RegisteredShortcuts
+### RegisteredShortcuts
 
 
 A read-only list of all keyboard shortcuts registed in this registry. Use the RegisteryKeyShortcut and UnregisterKeyShortcut methods to add or remove shortcuts.
@@ -18,7 +18,7 @@ A read-only list of all keyboard shortcuts registed in this registry. Use the Re
 
 ## Methods
 
-###RegisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardShortcut)
+### RegisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardShortcut)
 
 
 Register a keyboard shortcut with the registry.
@@ -26,7 +26,7 @@ Register a keyboard shortcut with the registry.
 **Parameters:**
 _kc_: The keyboard shortcut to register.
 
-###RegisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key,SolidShineUi.KeyboardShortcuts.IKeyAction)
+### RegisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key,SolidShineUi.KeyboardShortcuts.IKeyAction)
 
 
 Register a keyboard shortcut with the registry.
@@ -36,7 +36,7 @@ _combination_: The combination of modifier keys to press for this shortcut.
 _key_: The specific key that activates this keyboard shortcut.
 _action_: The action to perform when the keyboard shortcut is pressed.
 
-###UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardShortcut)
+### UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardShortcut)
 
 
 Unregister (remove) a shortcut from this registry.
@@ -48,7 +48,7 @@ _ks_: The keyboard shortcut to unregister.
 This overload of this method looks for a specific keyboard shortcut instance that is currently in the registry.
 To remove based upon the keys being pressed, use the other overload instead (<see cref="M:SolidShineUi.KeyboardShortcuts.KeyRegistry.UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)" />).
 
-###UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)
+### UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)
 
 
 Unregister (remove) a shortcut from this registry.
@@ -57,7 +57,7 @@ Unregister (remove) a shortcut from this registry.
 _combination_: The combination of modifier keys to be pressed for this shortcut.
 _key_: The key to press to activate this shortcut.
 
-###GetShortcutsForMethod(System.String)
+### GetShortcutsForMethod(System.String)
 
 
 Get a list of keyboard shortcuts registered to a certain method.
@@ -65,7 +65,7 @@ Get a list of keyboard shortcuts registered to a certain method.
 **Parameters:**
 _methodId_: The name of the method. If you used <see cref="M:SolidShineUi.KeyboardShortcuts.RoutedEventKeyAction.CreateListFromMenu(SolidShineUi.Menu)" /> to fill from a menu, the name will be the name of the MenuItem itself.
 
-###GetActionForKey(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)
+### GetActionForKey(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)
 
 
 Get the IKeyAction associated with a certain keyboard shortcut.
@@ -74,7 +74,7 @@ Get the IKeyAction associated with a certain keyboard shortcut.
 _key_: The key for this shortcut.
 _combination_: The combination of modifier keys to have pressed for this shortcut.
 
-###GetActionForKey(System.Windows.Input.Key,System.Boolean,System.Boolean,System.Boolean)
+### GetActionForKey(System.Windows.Input.Key,System.Boolean,System.Boolean,System.Boolean)
 
 
 Get the IKeyAction associated with a certain keyboard shortcut.

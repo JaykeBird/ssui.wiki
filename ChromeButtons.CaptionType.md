@@ -10,25 +10,25 @@ Determines which caption buttons will appear on a window.
 
 ## Fields
 
-###Full
+### Full
 
 
 Display the close, maximize/restore, and minimize buttons.
 
 
-###Close
+### Close
 
 
 Display only the close button.
 
 
-###MinimizeClose
+### MinimizeClose
 
 
 Display only the close and minimize buttons.
 
 
-###MaximizeClose
+### MaximizeClose
 
 
 Display only the close and maximize/restore buttons.

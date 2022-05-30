@@ -10,85 +10,85 @@ A control that can house multiple controls under a number of tabs. Each tab has 
 
 ## Properties
 
-###SelectFirstTabOnLoad
+### SelectFirstTabOnLoad
 
 
 Get or set if the first tab should be selected right away when the control is loaded. This property has no effect after the control is loaded.
 
 
-###Items
+### Items
 
 
 Get or set the list of tabs in this TabControl. This Items property can be used to add tabs, remove tabs, and also select tabs via the Select method.
 
 
-###CurrentTab
+### CurrentTab
 
 
 Get the tab currently selected. Use <c>Items.Select()</c> to select another tab.
 
 
-###SelectedTab
+### SelectedTab
 
 
 Get the tab currently selected. Use <c>Items.Select()</c> to select another tab.
 
 
-###ShowTabsOnBottom
+### ShowTabsOnBottom
 
 
 Get or set if the tab bar should be shown at the bottom of the control, rather than the top.
 
 
-###HorizontalTabBarHeight
+### HorizontalTabBarHeight
 
 
 Get or set if the tab bar should be shown at the bottom of the control, rather than the top.
 
 
-###LeftTabBarElement
+### LeftTabBarElement
 
 
 Get or set the element to display on the left side of the tab bar.
 
 
-###RightTabBarElement
+### RightTabBarElement
 
 
 Get or set the element to display on the right side of the tab bar (to the left of the Tab List Menu).
 
 
-###ShowTabListMenu
+### ShowTabListMenu
 
 
 Get or set if a tab list menu should be shown on the far-right edge of the control's tab bar, listing all the open tabs. This mimics a similar menu in Visual Studio.
 
 
-###TabMinWidth
+### TabMinWidth
 
 
 Get or set the minimum width a tab should have in the tab bar. While tabs may be wider than this width, they will never be shorter than it.
 
 
-###SelectedTabClosedAction
+### SelectedTabClosedAction
 
 
 Get or set the action to take when the currently selected tab is closed.
 
 
-###AllowTabDragDrop
+### AllowTabDragDrop
 
 
 Get or set if tabs can be dragged and dropped.
 
 
-###ColorScheme
+### ColorScheme
 
 
 Get or set the color scheme to apply to the control.
 
 
-###ScrollButtonsVisible
+### ScrollButtonsVisible
 
 
 Get if the scroll buttons are currently visible in the tab bar.
@@ -96,7 +96,7 @@ Get if the scroll buttons are currently visible in the tab bar.
 
 ## Methods
 
-###CloseTab(SolidShineUi.TabItem)
+### CloseTab(SolidShineUi.TabItem)
 
 
 Close a specific tab in this TabControl.
@@ -112,39 +112,39 @@ This does not take the <paramref name="tab" />'s CanClose property into account;
 
 ## Fields
 
-###CloseCurrentTab
+### CloseCurrentTab
 
 Close the currently open tab.
 
-###CloseSpecificTab
+### CloseSpecificTab
 
 Close a specific tab on this TabControl.
 
-###SwitchToTab
+### SwitchToTab
 
 Select and display a specific tab on this TabControl.
 
 ## Events
 
-###TabChanged
+### TabChanged
 
 
 Raised when the tab currently selected is changed.
 
 
-###TabClosing
+### TabClosing
 
 
 Raised when a tab is about to be closed, with the ability to cancel the action.
 
 
-###TabClosed
+### TabClosed
 
 
 Raised when a tab is closed.
 
 
-###TabsCleared
+### TabsCleared
 
 
 Raised when all tabs are closed at once (via <c>Items.Clear()</c>).

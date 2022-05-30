@@ -10,7 +10,7 @@ Interaction logic for FontStyleEditor.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

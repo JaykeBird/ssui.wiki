@@ -10,79 +10,79 @@ A CheckBox control with more customization over the appearance, and a larger box
 
 ## Properties
 
-###IsChecked
+### IsChecked
 
 
 Get or set if the check box is checked. (Note: if in the Indeterminate state, it will still return true as checked.)
 
 
-###IsIndeterminate
+### IsIndeterminate
 
 
 Get or set if the check box is in the Indeterminate state.
 
 
-###CheckState
+### CheckState
 
 
 Get or set the state of the checkbox, via a CheckState enum. Can be set via this property or via the IsChecked and IsIndeterminate properties.
 
 
-###ColorScheme
+### ColorScheme
 
 
 Get or set the color scheme used for this checkbox. For easier color scheme management, bind this to the window or larger control you're using.
 
 
-###CheckBackground
+### CheckBackground
 
 
 Get or set the brush used for the background of the checkbox's box. This is not set via a color scheme.
 
 
-###CheckForeground
+### CheckForeground
 
 
 Get or set the brush used for the check mark in the checkbox's box.
 
 
-###BackgroundDisabledBrush
+### BackgroundDisabledBrush
 
 
 Get or set the brush to use for the background of the checkbox's box when it is disabled.
 
 
-###CheckDisabledBrush
+### CheckDisabledBrush
 
 
 Get or set the brush used for the check mark when the control is disabled.
 
 
-###BorderBrush
+### BorderBrush
 
 
 Get or set the brush used for the border of the checkbox's box.
 
 
-###BorderHighlightBrush
+### BorderHighlightBrush
 
 
 Get or set the brush used for the border of the checkbox's box, while the mouse is over the control or it has keyboard focus.
 
 
-###ClickOnPress
+### ClickOnPress
 
 
 Gets or sets whether the Click event should be raised when the checkbox is pressed, rather than when it is released.
 
 
-###TriStateClick
+### TriStateClick
 
 
 Gets or sets whether the checkbox should cycle through three states (rather than two) when clicked. The third state is the "Indeterminate" state, which can be checked via the IsIndeterminate property.
 
 
-###OnlyAllowCheckBoxClick
+### OnlyAllowCheckBoxClick
 
 
 Gets or sets whether clicking should only occur when the checkbox's box is clicked, and not the rest of the control.
@@ -90,12 +90,12 @@ Gets or sets whether clicking should only occur when the checkbox's box is click
 
 ## Methods
 
-####ctor
+### #ctor
 
 
 Create a new CheckBox control.
 
-###PerformPress(System.Boolean)
+### PerformPress(System.Boolean)
 
 
 Sets up the button to be clicked. This must be run before PerformClick.
@@ -103,7 +103,7 @@ Sets up the button to be clicked. This must be run before PerformClick.
 **Parameters:**
 _rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
 
-###PerformClick(System.Boolean)
+### PerformClick(System.Boolean)
 
 
 If the button is prepared by PerformPress, perform the Click actions, including raising the Click event.
@@ -111,14 +111,14 @@ If the button is prepared by PerformPress, perform the Click actions, including 
 **Parameters:**
 _rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
 
-###DoClick
+### DoClick
 
 
 Perform a click programattically. The checkbox responds the same way as if it was clicked by the user.
 
 ## Events
 
-###CheckBoxClick
+### CheckBoxClick
 
 
 An event that raises only when the checkbox itself is clicked.

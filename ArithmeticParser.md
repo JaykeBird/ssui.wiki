@@ -10,7 +10,7 @@ Contains functionality to parse and evaluate math arithmetic expressions.
 
 ## Methods
 
-###Evaluate(System.String)
+### Evaluate(System.String)
 
 
 Evaluate an arithmetic expression and output the result (i.e. "2+5" will output "7"). See remarks for more info on supported functions.
@@ -28,7 +28,7 @@ Uses order of operations: exponents, division, multiplication, subtraction, addi
 
 Whitespace and new-line characters are removed prior to evaluation, and the literal characters ×, ⋅, and ÷ are replaced with their representations *, *, and /.
 
-###IsValidString(System.String)
+### IsValidString(System.String)
 
 
 Check if a string can be parsed as an expression.

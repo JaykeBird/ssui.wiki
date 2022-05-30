@@ -10,37 +10,37 @@ A flat-styled button that displays a menu when it is clicked.
 
 ## Properties
 
-###Menu
+### Menu
 
 
 Get or set the menu that appears when the button is clicked.
 
 
-###MenuPlacement
+### MenuPlacement
 
 
 Get or set the placement mode for the MenuButton's menu.
 
 
-###MenuPlacementRectangle
+### MenuPlacementRectangle
 
 
 Get or set the placement rectangle for the MenuButton's menu. This sets the area relative to the button that the menu is positioned.
 
 
-###StaysOpen
+### StaysOpen
 
 
 Get or set if the menu should close automatically. Remember to set the <c>StaysOpenOnClick</c> property for child menu items as well.
 
 
-###ShowMenuArrow
+### ShowMenuArrow
 
 
 Get or set if an arrow should be shown to the right of the button content to indicate the button as a menu button.
 
 
-###KeepMenuArrowOnRight
+### KeepMenuArrowOnRight
 
 
 Get or set if the arrow should be kept to the right side of the button, even if the content of the button is left or center aligned.
@@ -48,12 +48,12 @@ Get or set if the arrow should be kept to the right side of the button, even if 
 
 ## Methods
 
-####ctor
+### #ctor
 
 
 Create a new MenuButton.
 
-###ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean,System.Boolean)
+### ApplyColorScheme(SolidShineUi.ColorScheme,System.Boolean,System.Boolean)
 
 
 Apply a color scheme to this control, and set some other optional appearance settings. The color scheme can quickly apply a whole visual style to the control.
@@ -65,7 +65,7 @@ _useAccentColors_: Set if accent colors should be used for this button, rather t
             This can also be achieved with the <c>UseAccentColors</c> property.
             
 
-###ApplyColorScheme(SolidShineUi.HighContrastOption,System.Boolean)
+### ApplyColorScheme(SolidShineUi.HighContrastOption,System.Boolean)
 
 
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -74,14 +74,14 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 _hco_: The high-contrast color scheme to apply.
 _transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the <c>TransparentBack</c> property.
 
-###MenuButton_Click(System.Object,System.Windows.RoutedEventArgs)
+### MenuButton_Click(System.Object,System.Windows.RoutedEventArgs)
 
 
 Internal method for opening up the menu when the button is clicked
 
 ## Fields
 
-###MenuClosed
+### MenuClosed
 
 
 This event is raised when this MenuButtons's menu is closed.

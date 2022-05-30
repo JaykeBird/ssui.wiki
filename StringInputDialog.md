@@ -10,37 +10,37 @@ A dialog for the user to enter in a string (in response to a message or prompt).
 
 ## Properties
 
-###Value
+### Value
 
 
 Get or set the text value of the input dialog's text box.
 
 
-###DialogResult
+### DialogResult
 
 
 Get the result of the dialog when it is closed. "False" refers to the user cancelling the operation, while "True" refers to the user confirming, by clicking "OK" or pressing the Enter key.
 
 
-###EnterKeyConfirms
+### EnterKeyConfirms
 
 
 Get or set whether the Enter key can be used to confirm the dialog. If enabled, pressing down the Enter key will be treated as if the user pressed "OK".
 
 
-###EscapeKeyCancels
+### EscapeKeyCancels
 
 
 Get or set whether the Escape key can be used to cancel the dialog. If enabled, pressing down the Escape key will be treated as if the user pressed "Cancel".
 
 
-###SelectTextOnFocus
+### SelectTextOnFocus
 
 
 Get or set whether all of the text in the text box should be selected when the text box receives focus.
 
 
-###Description
+### Description
 
 
 Get or set the description text to display above the text box. This text should describe what the user should enter into the text box.
@@ -48,12 +48,12 @@ Get or set the description text to display above the text box. This text should 
 
 ## Methods
 
-####ctor
+### #ctor
 
 
 Create a StringInputDialog with nothing preset.
 
-####ctor(SolidShineUi.ColorScheme)
+### #ctor(SolidShineUi.ColorScheme)
 
 
 Create a StringInputDialog with a color scheme.
@@ -61,7 +61,7 @@ Create a StringInputDialog with a color scheme.
 **Parameters:**
 _cs_: The color scheme to use for the window.
 
-####ctor(SolidShineUi.ColorScheme,System.String,System.String,System.String)
+### #ctor(SolidShineUi.ColorScheme,System.String,System.String,System.String)
 
 
 Create a StringInputBox with prefilled values.
@@ -72,7 +72,7 @@ _title_: The title of the window.
 _desc_: The description to give to the user.
 _value_: The value to place in the text box. By default, the text box is empty.
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

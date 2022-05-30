@@ -10,7 +10,7 @@ Interaction logic for PropertyEditorItem.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

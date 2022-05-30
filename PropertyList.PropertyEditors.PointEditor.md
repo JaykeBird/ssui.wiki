@@ -10,7 +10,7 @@ Interaction logic for SizeEditor.xaml
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

@@ -10,43 +10,43 @@ Interaction logic for IntegerSpinner.xaml
 
 ## Properties
 
-###Value
+### Value
 
 
 Get or set the value of the spinner.
 
 
-###Step
+### Step
 
 
 Get or set how much to change the value by when you press the up or down button.
 
 
-###MinValue
+### MinValue
 
 
 Get or set the minimum value allowed for this spinner (inclusive).
 
 
-###MaxValue
+### MaxValue
 
 
 Get or set the maximum value allowed for this spinner (inclusive).
 
 
-###RepeatDelay
+### RepeatDelay
 
 
 Get or set the delay period before starting the repeatedly stepping up or down while the button is held, in milliseconds. Default is 300 milliseconds.
 
 
-###AcceptExpressions
+### AcceptExpressions
 
 
 Get or set if the spinner should evaluate arithmetic expressions (such as "2+5") to accept as a value.
 
 
-###ShowArrows
+### ShowArrows
 
 
 Get or set whether the up and down arrow buttons are shown.
@@ -54,12 +54,12 @@ Get or set whether the up and down arrow buttons are shown.
 
 ## Methods
 
-###ValidateValue
+### ValidateValue
 
 
 Validate the value and update the UI if needed.
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent

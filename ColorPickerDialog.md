@@ -10,7 +10,7 @@ A dialog for the user to be able to select a color, either from a preset list, o
 
 ## Methods
 
-###InitializeComponent
+### InitializeComponent
 
 
 InitializeComponent
