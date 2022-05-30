@@ -96,7 +96,7 @@ Get or set whether to display an image on the left side of the item. Set the ima
 ### Text
 
 
-Get or set the text to display within the item. This text can be edited by setting <c>AllowTextEditing</c> to true, or by calling **M:SolidShineUi.SelectableItem.DisplayEditText**.
+Get or set the text to display within the item. This text can be edited by setting <c>AllowTextEditing</c> to true, or by calling **SolidShineUi.SelectableItem.DisplayEditText**.
 
 
 ### TextTrimming

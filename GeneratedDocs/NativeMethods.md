@@ -31,7 +31,7 @@ _cy_: The height of the ellipse used for rounded corners.
 
 
 **Remarks:**
-The region should be deleted once you're done using it. However, if you're using this region in conjunction with **M:SolidShineUi.NativeMethods.SetWindowRgn(System.IntPtr,System.IntPtr,System.Boolean)**,
+The region should be deleted once you're done using it. However, if you're using this region in conjunction with **SolidShineUi.NativeMethods.SetWindowRgn(System.IntPtr,System.IntPtr,System.Boolean)**,
 the region doesn't need to be deleted as Windows will delete it for you when needed.
 
 ### DisableMaximizeAction(System.Windows.Window)
