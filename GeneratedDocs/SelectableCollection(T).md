@@ -1,0 +1,199 @@
+﻿SelectableCollection`1
+======================
+
+```
+SolidShineUi.SelectableCollection`1
+```
+
+Represents a dynamic data collection, which provides notifications as items are added or removed, and which items can be marked as "selected".
+This is ideal for scenarios where you're working with a list or collection of objects, and want the ability to only affect any arbitrary subset of these objects.
+
+
+## Constructors
+
+### SelectableCollection`1
+
+
+Initializes a new SelectableCollection.
+
+### SelectableCollection`1(System.Collections.Generic.IEnumerable{`0})
+
+
+Initializes a new SelectableCollection that contains elements copied from the specified collection.
+
+**Parameter:**
+_collection_: The collection to copy from.
+
+**Exception:**
+_System.ArgumentNullException_: Thrown if the collection is null.
+
+### SelectableCollection`1(System.Collections.Generic.IList{`0})
+
+
+Initializes a new SelectableCollection that contains elements copied from the specified list.
+
+**Parameter:**
+_list_: The list to copy from.
+
+**Exception:**
+_System.ArgumentNullException_: Thrown if the list is null.
+
+## Properties
+
+### CanSelectMultiple
+
+
+Get or set if multiple items can be selected in this SelectableCollection.
+
+
+### SelectedItems
+
+
+A collection of items that are currently selected (if no items are selected, the collection is empty). If <c>CanSelectMultiple</c> is false, this collection will only have 0 or 1 items.
+
+
+## Methods
+
+### Add(`0)
+
+
+Add an item to the end of this collection.
+
+**Parameter:**
+_item_: The item to add to the collection.
+
+### AddToOrReplaceSelection(`0)
+
+
+Add an item to the existing list of selected items. If <c>CanSelectMultiple</c> is false, this item is selected, replacing the previous selection.
+
+**Parameter:**
+_item_: The item to add.
+
+**Remarks:**
+This function is a complement to **SolidShineUi.SelectableCollection`1.AddToSelection(`0)**.
+<c>AddToSelection</c> should be used if preserving the existing selection is more important while <c>CanSelectMultiple</c> is false.
+<c>AddToOrReplaceSelection</c> should be used if selecting the item in the parameter is more important while <c>CanSelectMultiple</c> is false.
+While <c>CanSelectMultiple</c> is true, the two functions are identical.
+
+### AddToSelection(`0)
+
+
+Add an item to the existing list of selected items. If <c>CanSelectMultiple</c> is false, this item is only selected if nothing else is selected. Otherwise, nothing happens.
+
+**Parameter:**
+_item_: The item to add.
+
+**Remarks:**
+This function is a complement to **SolidShineUi.SelectableCollection`1.AddToOrReplaceSelection(`0)**.
+<c>AddToSelection</c> should be used if preserving the existing selection is more important while <c>CanSelectMultiple</c> is false.
+<c>AddToOrReplaceSelection</c> should be used if selecting the item in the parameter is more important while <c>CanSelectMultiple</c> is false.
+While <c>CanSelectMultiple</c> is true, the two functions are identical.
+
+### ClearSelection
+
+
+Clear the list of selected items. No items will be selected.
+
+### Deselect(`0)
+
+
+Remove an item from the list of selected items.
+
+**Parameter:**
+_item_: The item to remove.
+
+### Insert(int, `0)
+
+
+Insert an item into this collection at the specified index.
+
+**Parameters:**
+
+_index_: The zero-based index at which to add the item.
+
+_item_: The item to add to the collection.
+
+
+### IsSelected(`0)
+
+
+Check if an item is currently selected. Only returns true if the item is in this SelectableCollection and is selected; otherwise, this will return false.
+
+**Parameter:**
+_item_: The item to check.
+
+### Remove(`0)
+
+
+Removes the first occurrence of a specific object in the collection.
+
+**Parameter:**
+_item_: The item to remove.
+
+### RemoveAt(int)
+
+
+Remove the item at the specified index of this collection.
+
+**Parameter:**
+_index_: The index of the item to remove.
+
+### RemoveItem(int)
+
+
+Remove the item at the specified index of this collection.
+
+**Parameter:**
+_index_: The index of the item to remove.
+
+### Select(`0)
+
+
+Select an item, replacing the current selection.
+
+**Parameter:**
+_item_: The item to select.
+
+**Remarks:**
+If <c>CanSelectMultiple</c> is true, use **SolidShineUi.SelectableCollection`1.AddToSelection(`0)** to add more items to the selected list,
+or **SolidShineUi.SelectableCollection`1.SelectRange(System.Collections.Generic.IEnumerable{`0})** to select multiple items at once.
+This function will always replace whatever is currently selected.
+
+### SelectAll
+
+
+Select all items in the collection. If <c>CanSelectMultiple</c> is false, only the first item in the collection is selected.
+
+### SelectRange(System.Collections.Generic.IEnumerable{`0})
+
+
+Select a collection of items, replacing the current selection. If <c>CanSelectMultiple</c> is false, only the first item in the collection is selected. If the collection is empty, the selection is not changed.
+
+**Parameter:**
+_items_: The items to select.
+
+**Remarks:**
+This function will always replace whatever is currently selected EXCEPT in the situation that the _items_ parameter is an empty collection.
+If <c>CanSelectMultiple</c> is true, use **SolidShineUi.SelectableCollection`1.AddToSelection(`0)** to add to the existing list of selected items, rather than replacing it.
+
+## Events
+
+### ItemRemoving
+
+
+Raised before an item is removed, to give the ability to cancel removing this item.
+
+
+### ItemAdding
+
+
+Raised before an item is added, to give the ability to cancel adding this item.
+
+
+### SelectionChanged
+
+
+Raised when the selection is changed in any way, including additions, removals, and the selection being cleared.
+
+

@@ -8,6 +8,13 @@ SolidShineUi.TabItem
 A tab that can be added onto a **SolidShineUi.TabControl**. Each tab has a title, icon, and close button by default.
 
 
+## Constructors
+
+### TabItem
+
+
+Create a TabItem.
+
 ## Properties
 
 ### AllowDrop
@@ -125,10 +132,58 @@ This function can be run regardless of the state of the <c>CanClose</c> property
 
 ## Events
 
+### InternalTitleChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalIsDirtyChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalDisplayDirtyStateChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalCanCloseChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalShowIconChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalCanSelectChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalIconChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
 ### IconChanged
 
 
 Raised when the tab's icon is changed.
+
+
+### InternalTabBackgroundChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
 
 
 ### TabBackgroundChanged
@@ -137,10 +192,28 @@ Raised when the tab's icon is changed.
 Raised when the tab's background is changed.
 
 
+### InternalContentChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
 ### ContentChanged
 
 
 Raised when the tab's content property is changed.
+
+
+### InternalPaddingChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalVisibilityChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
 
 
 ### VisibilityChanged
@@ -149,9 +222,33 @@ Raised when the tab's content property is changed.
 Raised when the tab's visibility property is changed.
 
 
+### InternalAllowDropChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalToolTipChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
 ### ToolTipChanged
 
 
 Raised when the tab's ToolTip property is changed.
+
+
+### InternalTabClosing
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalBringIntoViewRequested
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
 
 

@@ -29,10 +29,28 @@ Get or set the brush to use for the background of the checkbox's box when it is 
 Get or set the brush used for the border of the checkbox's box.
 
 
+### BorderDisabledBrush
+
+
+Get or set the brush used for the border of the checkbox's box when it is disabled.
+
+
 ### BorderHighlightBrush
 
 
 Get or set the brush used for the border of the checkbox's box, while the mouse is over the control or it has keyboard focus.
+
+
+### BorderSelectionThickness
+
+
+Get or set the thickness of the border of the check box, while the check box's IsChecked property is true.
+
+
+### BorderThickness
+
+
+Get or set the thickness of the border of the check box.
 
 
 ### CheckBackground
@@ -71,6 +89,12 @@ Gets or sets whether the Click event should be raised when the checkbox is press
 Get or set the color scheme used for this checkbox. For easier color scheme management, bind this to the window or larger control you're using.
 
 
+### CornerRadius
+
+
+Get or set the corner radius of the check box.
+
+
 ### IsChecked
 
 
@@ -96,6 +120,14 @@ Gets or sets whether the checkbox should cycle through three states (rather than
 
 
 ## Methods
+
+### ApplyColorScheme(SolidShineUi.ColorScheme)
+
+
+Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
+
+**Parameter:**
+_cs_: The color scheme to apply.
 
 ### DoClick
 
@@ -124,5 +156,59 @@ _rightClick_: Determine whether this should be treated as a right click (which u
 
 
 An event that raises only when the checkbox itself is clicked.
+
+
+### CheckChanged
+
+
+Raised when the CheckState property is changed, either to Checked, Indeterminate, or Unchecked.
+
+
+### Checked
+
+
+Raised when the CheckState property is changed to Checked.
+
+
+### Unchecked
+
+
+Raised when the CheckState property is changed to Unchecked.
+
+
+### Indeterminate
+
+
+Raised when the CheckState property is changed to Indeterminate.
+
+
+### InternalIsCheckedChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalIsIndeterminateChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### ColorSchemeChanged
+
+
+Raised when the ColorScheme property is changed.
+
+
+### Click
+
+
+Raised when the check box is clicked.
+
+
+### RightClick
+
+
+Raised when the check box is right-clicked.
 
 

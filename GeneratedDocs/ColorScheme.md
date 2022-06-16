@@ -37,6 +37,70 @@ _mainColor_: The main base color for this color scheme.
 
 ## Properties
 
+### AccentBackgroundColor
+
+
+The primary background accent color of a window or pane.
+Accent colors can be used wherever you wish to add more contrasting color to your UI.
+
+
+### AccentBorderColor
+
+
+The accent color used for the borders of elements and windows.
+Accent colors can be used wherever you wish to add more contrasting color to your UI.
+
+
+### AccentHighlightColor
+
+
+The accent color used for when certain elements have focus or have the mouse over them; this is a darker color than the main color, and is generally used for the caption buttons of a window.
+Accent colors can be used wherever you wish to add more contrasting color to your UI.
+
+
+### AccentLightBackgroundColor
+
+
+The accent color used for the background of certain elements. This background color is lighter than the main background color.
+Accent colors can be used wherever you wish to add more contrasting color to your UI.
+
+
+### AccentMainColor
+
+
+This is the main interface accent color, and generally the most vibrant. With High Contrast color schemes, this will be the same as AccentBackgroundColor.
+Accent colors can be used wherever you wish to add more contrasting color to your UI.
+
+
+### AccentSecondaryColor
+
+
+This is the secondary interface accent color, which can be used to differentiate regions of a user interface by color.
+Do not use this with High Contrast color schemes (use **P:SolidShineUi.ColorScheme.IsHighContrast** to check if this color scheme is a high contrast theme.
+Accent colors can be used wherever you wish to add more contrasting color to your UI.
+
+
+### AccentSecondHighlightColor
+
+
+The accent color used for when certain elements have focus or have the mouse over them; this is a lighter color than the main color, and is generally used by many UI elements.
+Accent colors can be used wherever you wish to add more contrasting color to your UI.
+
+
+### AccentSelectionColor
+
+
+The accent color used for when certain elements are being clicked on; this a darker color than the main color, and is generally used for the caption buttons of a window.
+Accent colors can be used wherever you wish to add more contrasting color to your UI.
+
+
+### AccentThirdHighlightColor
+
+
+The accent color used for when certain elements are being clicked on; this is a lighter color than the main color, and is generally used by many UI elements.
+Accent colors can be used wherever you wish to add more contrasting color to your UI.
+
+
 ### BackgroundColor
 
 
@@ -97,6 +161,12 @@ The color to display for items that are disabled or not usable. This color is pr
 This is the main interface color, and generally the most vibrant. Despite the name, this color should not be used too commonly. With High Contrast color schemes, this will be the same as BackgroundColor.
 
 
+### MenusUseAccent
+
+
+Determine if menus should use some accent colors while highlighting items.
+
+
 ### SecondaryColor
 
 
@@ -141,6 +211,32 @@ This color is used for the text in the title bar of windows, as well as for the 
 
 
 ## Methods
+
+### CreateDarkTheme
+
+
+Create a premade dark theme color scheme. Darker gray colors are used.
+
+### CreateDarkTheme(System.Windows.Media.Color)
+
+
+Create a premade dark theme color scheme. Darker gray colors are used, and a custom accent color can be provided to add some more color.
+
+**Parameter:**
+_accentColor_: The accent color to use with the dark theme, to add more color to certain elements.
+
+### CreateLightTheme
+
+
+Create a premade light theme color scheme. Lighter gray colors are used.
+
+### CreateLightTheme(System.Windows.Media.Color)
+
+
+Create a premade light theme color scheme. Lighter gray colors are used, and a custom accent color can be provided to add some more color.
+
+**Parameter:**
+_accentColor_: The accent color to use with the light theme, to add more color to certain elements.
 
 ### GetHighContrastScheme(SolidShineUi.HighContrastOption)
 

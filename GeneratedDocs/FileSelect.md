@@ -257,6 +257,12 @@ Defines the standard filter for displaying all files (as in, no filter is applie
 Raised when the ColorScheme property is changed.
 
 
+### InternalCornerRadiusChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
 ### CornerRadiusChanged
 
 
@@ -267,6 +273,12 @@ Raised when the CornerRadius property is changed.
 
 
 Raised when the list of selected files is changed.
+
+
+### InternalAllowMultipleFilesChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
 
 
 ### AllowMultipleFilesChanged

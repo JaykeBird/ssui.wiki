@@ -113,6 +113,12 @@ Get or set the brush used for the text in the caption area (title bar) when the 
 Get or set the brush used when one of the caption buttons (in the top-right on non-RTL systems) is being clicked.
 
 
+### ShowTitle
+
+
+Get or set if the **P:System.Windows.Window.Title** should be displayed at the top of the window.
+
+
 ### TopLeftElement
 
 

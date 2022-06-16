@@ -8,6 +8,13 @@ SolidShineUi.TabControl
 A control that can house multiple controls under a number of tabs. Each tab has a title, icon, and close button (see **SolidShineUi.TabItem**).
 
 
+## Constructors
+
+### TabControl
+
+
+Create a TabControl.
+
 ## Properties
 
 ### AllowTabDragDrop
@@ -148,5 +155,35 @@ Raised when a tab is closed.
 
 
 Raised when all tabs are closed at once (via <c>Items.Clear()</c>).
+
+
+### InternalShowTabsOnBottomChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalHorizontalTabBarHeightChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalShowTabListMenuChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalTabMinWidthChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalAllowTabDragDropChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
 
 

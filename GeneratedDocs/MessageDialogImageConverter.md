@@ -22,3 +22,23 @@ _image_: The image to display. If "None", then <c>null</c> is returned.
 _color_: The color to use for the image. Use black or white for high-contrast themes.
 
 
+## Fields
+
+### Black
+
+
+Black monochrome icon
+
+
+### Color
+
+
+Multicolored icon
+
+
+### White
+
+
+White monochrome icon
+
+

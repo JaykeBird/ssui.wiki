@@ -162,6 +162,11 @@ _transparentBack_: Set if the button should have no background when not focused 
 
 Perform a click programattically. The button responds the same way as if it was clicked by the user.
 
+### OnClick
+
+
+Defines the actions the button performs when it is clicked.
+
 ### PerformRightClick
 
 
@@ -186,6 +191,12 @@ The key needed set a read-only property.
 
 
 Raised if the button's IsSelected value is changed. This can be used to have the button act as a ToggleButton.
+
+
+### ColorSchemeChanged
+
+
+Raised when the ColorScheme property is changed.
 
 
 ### RightClick

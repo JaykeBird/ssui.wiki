@@ -8,6 +8,13 @@ SolidShineUi.EnumComboBox
 A ComboBox where the items are populated from an Enum.
 
 
+## Constructors
+
+### EnumComboBox
+
+
+Create an EnumComboBox.
+
 ## Properties
 
 ### Enum
@@ -30,6 +37,12 @@ Get or set the selected item of the EnumComboBox. To avoid casting, use the Sele
 Get the selected item of the EnumComboBox, returned as a value of that enum.
 
 ## Events
+
+### InternalEnumChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
 
 ### EnumChanged
 

@@ -23,10 +23,22 @@ Initializes a new instance of the **SolidShineUi.ChromeButtons** class.
 Gets or sets the visibility of the buttons.
 
 
+### HighlightBrush
+
+
+Get or set the brush used when a button is being highlighted.
+
+
 ### MarginButton
 
 
 Gets or sets the margin button.
+
+
+### SelectionBrush
+
+
+Get or set the brush used when a button is being clicked.
 
 
 ## Methods

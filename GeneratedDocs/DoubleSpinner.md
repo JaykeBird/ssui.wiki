@@ -5,8 +5,15 @@
 SolidShineUi.DoubleSpinner
 ```
 
-Interaction logic for DoubleSpinner.xaml
+A control for selecting a number, via typing in a number or using the up and down buttons.
 
+
+## Constructors
+
+### DoubleSpinner
+
+
+Create a DoubleSpinner.
 
 ## Properties
 
@@ -16,10 +23,58 @@ Interaction logic for DoubleSpinner.xaml
 Get or set if the spinner should evaluate arithmetic expressions (such as "2+5") to accept as a value.
 
 
+### BorderBrush
+
+
+Get or set the brush of the border around the control.
+
+
+### BorderDisabledBrush
+
+
+Get or set the brush used for the border around the control, while the control is disabled.
+
+
+### ButtonBackground
+
+
+Get or set the brush used for the background of the buttons of the spinner.
+
+
+### ClickBrush
+
+
+Get or set the brush used when a button is being clicked.
+
+
+### ColorScheme
+
+
+Get or set the color scheme used for this spinner. For easier color scheme management, bind this to the window or larger control you're using.
+
+
+### CornerRadius
+
+
+Get or set the corner radius to use around the corners of this control. Setting the corner radius to a value other than 0 displays rounded corners.
+
+
 ### Decimals
 
 
 Get or set how many decimal places to display. Values entered with a more precise decimal point will be rounded.
+
+
+### DisabledBrush
+
+
+Get or set the brush used for the background of the buttons when the control is disabled.
+
+
+### HighlightBrush
+
+
+Get or set the brush used when a button is highlighted (i.e. has a mouse over it or keyboard focus).
 
 
 ### MaxValue
@@ -60,6 +115,14 @@ Get or set the value of the spinner.
 
 ## Methods
 
+### ApplyColorScheme(SolidShineUi.ColorScheme)
+
+
+Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
+
+**Parameter:**
+_cs_: The color scheme to apply.
+
 ### InitializeComponent
 
 
@@ -69,4 +132,72 @@ InitializeComponent
 
 
 Validate the value and update the UI if neede.
+
+## Events
+
+### PropertyChanged
+
+
+Raised when the Value, Decimals, MinValue, or MaxValue properties are changed. Used internally to trigger revalidating the value.
+
+
+### ValueChanged
+
+
+Raised when the Value property is changed.
+
+
+### ValueValidated
+
+
+Raised when the Value property is validated, and changed to a valid value if needed.
+
+
+### ColorSchemeChanged
+
+
+Raised when the ColorScheme property is changed.
+
+
+### InternalValueChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### InternalRepeatDelayChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### RepeatDelayChanged
+
+
+Raised when the RepeatDelay property is changed.
+
+
+### InternalCornerRadiusChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### CornerRadiusChanged
+
+
+Raised when the CornerRadius property is changed.
+
+
+### InternalShowArrowsChanged
+
+
+Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+
+
+### ShowArrowsChanged
+
+
+Raised when the ShowArrows property is changed.
+
 
