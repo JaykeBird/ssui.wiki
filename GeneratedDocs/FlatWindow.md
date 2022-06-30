@@ -116,7 +116,7 @@ Get or set the brush used when one of the caption buttons (in the top-right on n
 ### ShowTitle
 
 
-Get or set if the **P:System.Windows.Window.Title** should be displayed at the top of the window.
+Get or set if the **System.Windows.Window.Title** should be displayed at the top of the window.
 
 
 ### TopLeftElement
@@ -166,4 +166,12 @@ you'll want to update the CaptionDisplayType to remove the physical buttons.
 
 Calls the native Windows method to disable the Minimize action (via the right-click menu and the like). For **SolidShineUi.FlatWindow**,
 you'll want to update the CaptionDisplayType to remove the physical button.
+
+## Events
+
+### ColorSchemeChanged
+
+
+Raised when the ColorScheme property is changed.
+
 

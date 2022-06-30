@@ -26,7 +26,7 @@ Get or set if tabs can be dragged and dropped.
 ### ColorScheme
 
 
-Get or set the color scheme to apply to the control.
+Get or set the color scheme to apply to the control. The color scheme can quickly apply a whole visual style to your control.
 
 
 ### CurrentTab
@@ -103,6 +103,14 @@ Get or set the minimum width a tab should have in the tab bar. While tabs may be
 
 ## Methods
 
+### ApplyColorScheme(SolidShineUi.ColorScheme)
+
+
+Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
+
+**Parameter:**
+_cs_: The color scheme to apply.
+
 ### CloseTab(SolidShineUi.TabItem)
 
 
@@ -121,15 +129,21 @@ This does not take the _tab_'s CanClose property into account; the tab will be c
 
 ### CloseCurrentTab
 
-Close the currently open tab.
+A WPF command that when executed, will close the currently open tab.
 
 ### CloseSpecificTab
 
-Close a specific tab on this TabControl.
+A WPF command that when executed, will close a specific tab on this TabControl.
 
 ### SwitchToTab
 
-Select and display a specific tab on this TabControl.
+A WPF command that when executed, will select and display a specific tab on this TabControl.
+
+### TabBarScrollCommand
+
+
+A WPF command that when executed, will scroll the tab control's tab bar to the left or right.
+
 
 ## Events
 
@@ -157,33 +171,33 @@ Raised when a tab is closed.
 Raised when all tabs are closed at once (via <c>Items.Clear()</c>).
 
 
-### InternalShowTabsOnBottomChanged
+### ShowTabsOnBottomChanged
 
 
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+Raised when the ShowTabsOnBottom property is changed.
 
 
-### InternalHorizontalTabBarHeightChanged
+### HorizontalTabBarHeightChanged
 
 
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+Raised when the HorizontalTabBarHeight property is changed.
 
 
-### InternalShowTabListMenuChanged
+### ShowTabListMenuChanged
 
 
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+Raised when the ShowTabListMenu property is changed.
 
 
-### InternalTabMinWidthChanged
+### TabMinWidthChanged
 
 
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+Raised when the TabMinWidth property is changed.
 
 
-### InternalAllowTabDragDropChanged
+### AllowTabDragDropChanged
 
 
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+Raised when the AllowTabDragDrop property is changed.
 
 

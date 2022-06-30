@@ -2,7 +2,7 @@
 ======================
 
 ```
-SolidShineUi.SelectableCollection`1.ItemAddingEventHandler
+SolidShineUi.SelectableCollection<T>.ItemAddingEventHandler
 ```
 
 Represents a handler for the ItemAdding event.

@@ -5,10 +5,31 @@
 SolidShineUi.PropertyList.ExperimentalPropertyList
 ```
 
-Interaction logic for PropertyList.xaml
+A control that can display the properties and values of a .NET object, with support for live editing of many of them.
+(Note that there are missing features and potential bugs.)
 
+
+## Constructors
+
+### ExperimentalPropertyList
+
+
+Create a PropertyList.
 
 ## Properties
+
+### ColorScheme
+
+
+Get or set the color scheme to apply to the control. The color scheme can quickly apply a whole visual style to your control.
+
+
+### ObjectDisplayName
+
+
+Get or set the string used to name the object being observed. The PropertyList will try to set this automatically via looking at the Name property,
+or otherwise you can set a custom name to display.
+
 
 ### RegisteredPropertyEditors
 
@@ -16,7 +37,27 @@ Interaction logic for PropertyList.xaml
 Get a list of editors currently registered for each property type.
 
 
+### ShowInheritedProperties
+
+
+Get or set if inherited properties (properties not defined directly in the observed object's type) are visible in the PropertyList.
+
+
+### SortOption
+
+
+Get or set how the list of properties are sorted in this PropertyList.
+
+
 ## Methods
+
+### ApplyColorScheme(SolidShineUi.ColorScheme)
+
+
+Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
+
+**Parameter:**
+_cs_: The color scheme to apply.
 
 ### FilterProperties(string)
 
@@ -25,13 +66,27 @@ Change the text used to filter the list of properties. Applying a filter text wi
 
 **Parameter:**
 _filter_: 
-            The filter text to apply. Use <c>null</c> or an empty string to not apply a filter. Start the string with "@" to only filter by property name (not type).
+            The filter text to apply. Use <c>null</c> or an empty string to not apply a filter. Start the string with "@" to only filter by property name only (not name or type).
             
 
 ### InitializeComponent
 
 
 InitializeComponent
+
+### LoadObject(object)
+
+
+Set the object to observe. All properties of the observed object will be displayed in the ExperimentalPropertyList, alongside the values of these properties.
+
+**Parameter:**
+_o_: The object to load and observe.
+
+**Remarks:**
+
+Note that if the object has a property called "Name", that name will be displayed at the top of the ExperimentalPropertyList control.
+If this object doesn't have a Name property, or you want to set a different name, please use the **SolidShineUi.PropertyList.ExperimentalPropertyList.ObjectDisplayName** property.
+
 
 ### RegisterEditor(System.Type, System.Type)
 
@@ -50,6 +105,11 @@ _System.ArgumentException_: Thrown if the editor type does not inherit the IProp
 
 **Remarks:**
 If a different editor is already registered for a certain type, this will replace that registration and the control will use this editor instead.
+
+### ReloadObject
+
+
+Reload the properties and values from the currently observed object.
 
 ### UnregisterEditor(System.Type)
 

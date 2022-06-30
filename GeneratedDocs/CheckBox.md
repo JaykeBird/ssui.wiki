@@ -134,6 +134,18 @@ _cs_: The color scheme to apply.
 
 Perform a click programattically. The checkbox responds the same way as if it was clicked by the user.
 
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when a property of an object has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
 ### PerformClick(bool)
 
 
@@ -149,6 +161,14 @@ Sets up the button to be clicked. This must be run before PerformClick.
 
 **Parameter:**
 _rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
+
+## Fields
+
+### CheckBoxClickCommand
+
+
+The command that activates when the box of the checkbox itself has been clicked.
+
 
 ## Events
 
@@ -180,18 +200,6 @@ Raised when the CheckState property is changed to Unchecked.
 
 
 Raised when the CheckState property is changed to Indeterminate.
-
-
-### InternalIsCheckedChanged
-
-
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
-
-
-### InternalIsIndeterminateChanged
-
-
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
 
 
 ### ColorSchemeChanged

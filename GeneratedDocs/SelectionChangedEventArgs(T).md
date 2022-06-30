@@ -1,8 +1,8 @@
-﻿SelectionChangedEventArgs`1
-===========================
+﻿SelectionChangedEventArgs<T>
+============================
 
 ```
-SolidShineUi.SelectionChangedEventArgs`1
+SolidShineUi.SelectionChangedEventArgs<T>
 ```
 
 Event arguments for when the current selection of a SelectableCollection is changed.
@@ -10,7 +10,7 @@ Event arguments for when the current selection of a SelectableCollection is chan
 
 ## Constructors
 
-### SelectionChangedEventArgs`1(System.Collections.Generic.IList{`0}, System.Collections.Generic.IList{`0})
+### SelectionChangedEventArgs<T>(System.Collections.Generic.IList{T}, System.Collections.Generic.IList{T})
 
 
 Create a SelectionChangedEventArgs.

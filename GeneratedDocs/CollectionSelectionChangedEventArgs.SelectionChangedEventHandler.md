@@ -2,7 +2,7 @@
 ============================
 
 ```
-SolidShineUi.SelectableCollection`1.SelectionChangedEventHandler
+SolidShineUi.CollectionSelectionChangedEventArgs.SelectionChangedEventHandler
 ```
 
 Represents a handler for the SelectionChanged event.

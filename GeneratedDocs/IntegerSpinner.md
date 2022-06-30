@@ -153,40 +153,16 @@ Raised when the Value property is validated, and changed to a valid value if nee
 Raised when the ColorScheme property is changed.
 
 
-### InternalValueChanged
-
-
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
-
-
-### InternalRepeatDelayChanged
-
-
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
-
-
 ### RepeatDelayChanged
 
 
 Raised when the RepeatDelay property is changed.
 
 
-### InternalCornerRadiusChanged
-
-
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
-
-
 ### CornerRadiusChanged
 
 
 Raised when the CornerRadius property is changed.
-
-
-### InternalShowArrowsChanged
-
-
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
 
 
 ### ShowArrowsChanged

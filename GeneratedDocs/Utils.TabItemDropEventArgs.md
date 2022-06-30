@@ -1,0 +1,46 @@
+﻿TabItemDropEventArgs
+====================
+
+```
+SolidShineUi.Utils.TabItemDropEventArgs
+```
+
+Event arguments for a TabItem being dropped onto a TabControl. Primarily used internally.
+
+
+## Constructors
+
+### TabItemDropEventArgs(SolidShineUi.TabItem, SolidShineUi.TabItem, bool)
+
+
+Create a TabItemDropEventArgs.
+
+**Parameters:**
+
+_sourceTabItem_: The tab item that triggered the event.
+
+_droppedTabItem_: The tab item to be dropped.
+
+_before_: Determine whether to drop the _droppedTabItem_ before or after the _sourceTabItem_.
+
+
+## Properties
+
+### Before
+
+
+Get whether the dropped TabItem should be put before or after the source TabItem.
+
+
+### DroppedTabItem
+
+
+Get the TabItem that is being dropped.
+
+
+### SourceTabItem
+
+
+Get the TabItem that triggered the TabItemDrop event.
+
+

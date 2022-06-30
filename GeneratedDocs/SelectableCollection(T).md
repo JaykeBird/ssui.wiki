@@ -1,8 +1,8 @@
-﻿SelectableCollection`1
-======================
+﻿SelectableCollection<T>
+=======================
 
 ```
-SolidShineUi.SelectableCollection`1
+SolidShineUi.SelectableCollection<T>
 ```
 
 Represents a dynamic data collection, which provides notifications as items are added or removed, and which items can be marked as "selected".
@@ -11,12 +11,12 @@ This is ideal for scenarios where you're working with a list or collection of ob
 
 ## Constructors
 
-### SelectableCollection`1
+### SelectableCollection<T>
 
 
 Initializes a new SelectableCollection.
 
-### SelectableCollection`1(System.Collections.Generic.IEnumerable{`0})
+### SelectableCollection<T>(System.Collections.Generic.IEnumerable{T})
 
 
 Initializes a new SelectableCollection that contains elements copied from the specified collection.
@@ -27,7 +27,7 @@ _collection_: The collection to copy from.
 **Exception:**
 _System.ArgumentNullException_: Thrown if the collection is null.
 
-### SelectableCollection`1(System.Collections.Generic.IList{`0})
+### SelectableCollection<T>(System.Collections.Generic.IList{T})
 
 
 Initializes a new SelectableCollection that contains elements copied from the specified list.
@@ -54,7 +54,7 @@ A collection of items that are currently selected (if no items are selected, the
 
 ## Methods
 
-### Add(`0)
+### Add(T)
 
 
 Add an item to the end of this collection.
@@ -62,7 +62,7 @@ Add an item to the end of this collection.
 **Parameter:**
 _item_: The item to add to the collection.
 
-### AddToOrReplaceSelection(`0)
+### AddToOrReplaceSelection(T)
 
 
 Add an item to the existing list of selected items. If <c>CanSelectMultiple</c> is false, this item is selected, replacing the previous selection.
@@ -76,7 +76,7 @@ This function is a complement to **SolidShineUi.SelectableCollection`1.AddToSele
 <c>AddToOrReplaceSelection</c> should be used if selecting the item in the parameter is more important while <c>CanSelectMultiple</c> is false.
 While <c>CanSelectMultiple</c> is true, the two functions are identical.
 
-### AddToSelection(`0)
+### AddToSelection(T)
 
 
 Add an item to the existing list of selected items. If <c>CanSelectMultiple</c> is false, this item is only selected if nothing else is selected. Otherwise, nothing happens.
@@ -95,7 +95,7 @@ While <c>CanSelectMultiple</c> is true, the two functions are identical.
 
 Clear the list of selected items. No items will be selected.
 
-### Deselect(`0)
+### Deselect(T)
 
 
 Remove an item from the list of selected items.
@@ -103,7 +103,7 @@ Remove an item from the list of selected items.
 **Parameter:**
 _item_: The item to remove.
 
-### Insert(int, `0)
+### Insert(int, T)
 
 
 Insert an item into this collection at the specified index.
@@ -115,7 +115,7 @@ _index_: The zero-based index at which to add the item.
 _item_: The item to add to the collection.
 
 
-### IsSelected(`0)
+### IsSelected(T)
 
 
 Check if an item is currently selected. Only returns true if the item is in this SelectableCollection and is selected; otherwise, this will return false.
@@ -123,7 +123,7 @@ Check if an item is currently selected. Only returns true if the item is in this
 **Parameter:**
 _item_: The item to check.
 
-### Remove(`0)
+### Remove(T)
 
 
 Removes the first occurrence of a specific object in the collection.
@@ -147,7 +147,7 @@ Remove the item at the specified index of this collection.
 **Parameter:**
 _index_: The index of the item to remove.
 
-### Select(`0)
+### Select(T)
 
 
 Select an item, replacing the current selection.
@@ -165,7 +165,7 @@ This function will always replace whatever is currently selected.
 
 Select all items in the collection. If <c>CanSelectMultiple</c> is false, only the first item in the collection is selected.
 
-### SelectRange(System.Collections.Generic.IEnumerable{`0})
+### SelectRange(System.Collections.Generic.IEnumerable{T})
 
 
 Select a collection of items, replacing the current selection. If <c>CanSelectMultiple</c> is false, only the first item in the collection is selected. If the collection is empty, the selection is not changed.

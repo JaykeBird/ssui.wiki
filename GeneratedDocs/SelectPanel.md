@@ -96,6 +96,12 @@ Get or set the appearance of the horizontal scroll bar for this control.
 Get or set the list of items in this SelectPanel. This Items property can be used to add items, remove items, and also select items via the Select method.
 
 
+### ItemsSource
+
+
+Gets or sets a collection used to generate the content of this SelectPanel.
+
+
 ### MultiSelect
 
 
@@ -161,6 +167,11 @@ Move the currently selected items down by one in the list.
 
 Move the currently selected items up by one in the list.
 
+### RemoveSelectedItems
+
+
+Remove the currently selected items from the list.
+
 ### SelectAll
 
 
@@ -175,6 +186,12 @@ This field is not meant to be public. This will be hidden in a future release. P
 
 
 ## Events
+
+### ColorSchemeChanged
+
+
+Raised when the ColorScheme property is changed.
+
 
 ### SelectionChanged
 

@@ -1,8 +1,8 @@
-﻿ItemRemovingEventArgs`1
-=======================
+﻿ItemRemovingEventArgs<T>
+========================
 
 ```
-SolidShineUi.ItemRemovingEventArgs`1
+SolidShineUi.ItemRemovingEventArgs<T>
 ```
 
 Event arguments for an ItemRemoving event. This is used for when an item is about to be removed.
@@ -10,7 +10,7 @@ Event arguments for an ItemRemoving event. This is used for when an item is abou
 
 ## Constructors
 
-### ItemRemovingEventArgs`1(`0)
+### ItemRemovingEventArgs<T>(T)
 
 
 Create an ItemRemovingEventArgs.

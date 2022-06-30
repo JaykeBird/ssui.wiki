@@ -100,3 +100,17 @@ _ks_: The keyboard shortcut to unregister.
 This overload of this method looks for a specific keyboard shortcut instance that is currently in the registry.
 To remove based upon the keys being pressed, use the other overload instead (**SolidShineUi.KeyboardShortcuts.KeyRegistry.UnregisterKeyShortcut(SolidShineUi.KeyboardShortcuts.KeyboardCombination,System.Windows.Input.Key)**).
 
+## Events
+
+### ShortcutRegistered
+
+
+Raised when a shortcut is added (registered) to this KeyRegistry.
+
+
+### ShortcutUnregistered
+
+
+Raised when a shortcut is removed (unregistered) from this KeyRegistry.
+
+

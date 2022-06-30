@@ -225,23 +225,23 @@ If there is no file at the specified path, it is not selected.
 
 ### BrowseForFile
 
-When executed, displays the Browse for Files dialog so a user can select one (or more) files.
+A WPF command that when executed, displays the Browse for Files dialog so a user can select one (or more) files.
 
 ### ClearSelectedFiles
 
-When executed, clears all files from the SelectedFiles list. Only executable if there is one or more files currently selected.
+A WPF command that when executed, clears all files from the SelectedFiles list. Only executable if there is one or more files currently selected.
 
 ### CopyFilenames
 
-When executed, copies a list of the selected files to the clipboard. Only executable if there is one or more files currently selected.
+A WPF command that when executed, copies a list of the selected files to the clipboard. Only executable if there is one or more files currently selected.
 
 ### OpenContainingFolders
 
-When executed, opens the containing folders of each selected file. Only executable if there is one or more files currently selected.
+A WPF command that when executed, opens the containing folders of each selected file. Only executable if there is one or more files currently selected.
 
 ### RemoveSelectedFile
 
-When executed, removes the specific file passed in through the command parameter. Only executable if the file is present in the list of selected files.
+A WPF command that when executed, removes the specific file passed in through the command parameter. Only executable if the file is present in the list of selected files.
 
 ### ALL_FILES_FILTER
 
@@ -257,12 +257,6 @@ Defines the standard filter for displaying all files (as in, no filter is applie
 Raised when the ColorScheme property is changed.
 
 
-### InternalCornerRadiusChanged
-
-
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
-
-
 ### CornerRadiusChanged
 
 
@@ -273,12 +267,6 @@ Raised when the CornerRadius property is changed.
 
 
 Raised when the list of selected files is changed.
-
-
-### InternalAllowMultipleFilesChanged
-
-
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
 
 
 ### AllowMultipleFilesChanged

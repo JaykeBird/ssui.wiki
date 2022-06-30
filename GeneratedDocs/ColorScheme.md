@@ -76,7 +76,7 @@ Accent colors can be used wherever you wish to add more contrasting color to you
 
 
 This is the secondary interface accent color, which can be used to differentiate regions of a user interface by color.
-Do not use this with High Contrast color schemes (use **P:SolidShineUi.ColorScheme.IsHighContrast** to check if this color scheme is a high contrast theme.
+Do not use this with High Contrast color schemes (use **SolidShineUi.ColorScheme.IsHighContrast** to check if this color scheme is a high contrast theme.
 Accent colors can be used wherever you wish to add more contrasting color to your UI.
 
 
@@ -171,7 +171,7 @@ Determine if menus should use some accent colors while highlighting items.
 
 
 This is the secondary interface color, which can be used to differentiate regions of a user interface by color.
-Do not use this with High Contrast color schemes (use **P:SolidShineUi.ColorScheme.IsHighContrast** to check if this color scheme is a high contrast theme.
+Do not use this with High Contrast color schemes (use **SolidShineUi.ColorScheme.IsHighContrast** to check if this color scheme is a high contrast theme.
 
 
 ### SecondHighlightColor

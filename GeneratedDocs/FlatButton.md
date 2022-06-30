@@ -69,7 +69,7 @@ Get or set the brush used for the background of the control while the mouse is c
 ### ColorScheme
 
 
-Get or set the color scheme to use with the button.
+Get or set the color scheme to apply to this button. The color scheme can quickly apply a whole visual style to your control.
 
 
 ### CornerRadius
@@ -88,6 +88,12 @@ Get or set the brush used for the background of the control when the control is 
 
 
 Get or set the brush used for the background of the control while the mouse is over it, or it has keyboard focus.
+
+
+### IsDefault
+
+
+Get or set if this button is the default button in the dialog or window it is located in. May not currently function correctly.
 
 
 ### IsDefaulted
@@ -167,17 +173,13 @@ Perform a click programattically. The button responds the same way as if it was 
 
 Defines the actions the button performs when it is clicked.
 
-### PerformRightClick
-
-
-If the button is prepared by PerformPress, perform the Click actions, including raising the Click event.
-
-### PressRightClick
-
-
-Sets up the button to be clicked. This must be run before PerformClick.
-
 ## Fields
+
+### IsMouseDownProperty
+
+
+Get if there is a mouse button currently being pressed, while the mouse cursor is over this control.
+
 
 ### IsDefaultedPropertyKey
 

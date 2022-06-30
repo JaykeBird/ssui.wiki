@@ -5,15 +5,30 @@
 SolidShineUi.Utils.TabDisplayItem
 ```
 
-Interaction logic for TabDisplayItem.xaml
+A visual rendering of a **SolidShineUi.TabItem**, to display in a **SolidShineUi.TabControl**.
 
+
+## Constructors
+
+### TabDisplayItem
+
+
+Create a TabDisplayItem.
+
+### TabDisplayItem(SolidShineUi.TabItem)
+
+
+Create a TabDisplayItem.
+
+**Parameter:**
+_tab_: The base TabItem that this TabDisplayItem represents.
 
 ## Properties
 
 ### AllowDataDragDrop
 
 
-Get or set if the tab can be dragged and dropped.
+Get or set if data can be dropped onto this TabDisplayItem.
 
 
 ### AllowDragDrop
@@ -22,13 +37,63 @@ Get or set if the tab can be dragged and dropped.
 Get or set if the tab can be dragged and dropped.
 
 
+### BorderBrush
+
+
+Get or set the brush for the border of this control.
+
+
+### BorderHighlightBrush
+
+
+Get or set the brush for the border while this TabDisplayItem is highlighted (i.e. the mouse is over it, or it had keyboard focus).
+
+
 ### ColorScheme
 
 
 Get or set the color scheme to apply to the window.
 
 
+### HighlightBrush
+
+
+Get or set the brush for the background while this TabDisplayItem is highlighted (i.e. the mouse is over it, or it has keyboard focus).
+
+
+### ParentTabControl
+
+
+Get or set the parent TabControl item that holds this tab item.
+
+
+### ShowTabsOnBottom
+
+
+Get or set if the parent tab control has its ShowTabsOnBottom property set.
+
+
+### TabBackground
+
+
+Get or set the brush used for the custom background of this tab. Taken from **SolidShineUi.TabItem.TabBackground**.
+
+
+### TabItem
+
+
+The TabItem that this TabDisplayItem is representing. It is not advisable to change this property after the control is loaded; instead, just create a new TabDisplayItem.
+
+
 ## Methods
+
+### ApplyColorScheme(SolidShineUi.ColorScheme)
+
+
+Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
+
+**Parameter:**
+_cs_: The color scheme to apply.
 
 ### InitializeComponent
 
@@ -37,33 +102,27 @@ InitializeComponent
 
 ## Events
 
-### InternalTabBackgroundChanged
+### RequestClose
 
 
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+Raised when the Close button is clicked, and this tab wants to be closed.
 
 
-### InternalIsSelectedChanged
+### RightClick
 
 
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+Raised when the control is right-clicked.
 
 
-### InternalTabItemChanged
+### Click
 
 
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+Raised when the control is clicked.
 
 
-### InternalShowTabsOnBottomChanged
+### TabItemDrop
 
 
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
-
-
-### InternalParentChanged
-
-
-Internal event for handling a property changed. Please view the event that is not prefixed as "Internal".
+Raised when a TabItem is dropped onto this TabDisplayItem. Used as part of the TabControl's drag-and-drop system.
 
 

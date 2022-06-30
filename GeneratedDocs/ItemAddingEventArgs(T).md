@@ -1,8 +1,8 @@
-﻿ItemAddingEventArgs`1
-=====================
+﻿ItemAddingEventArgs<T>
+======================
 
 ```
-SolidShineUi.ItemAddingEventArgs`1
+SolidShineUi.ItemAddingEventArgs<T>
 ```
 
 Event arguments for an ItemAdding event. This is used for when an item is about to be added.
@@ -10,7 +10,7 @@ Event arguments for an ItemAdding event. This is used for when an item is about 
 
 ## Constructors
 
-### ItemAddingEventArgs`1(`0)
+### ItemAddingEventArgs<T>(T)
 
 
 Create an ItemAddingEventArgs.

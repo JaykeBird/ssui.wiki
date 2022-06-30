@@ -10,6 +10,11 @@ A dialog for the user to be able to select a color, either from a preset list, o
 
 ## Constructors
 
+### ColorPickerDialog
+
+
+Create a ColorPickerDialog. Please use the constructor with the ColorScheme argument.
+
 ### ColorPickerDialog(SolidShineUi.ColorScheme, System.Windows.Media.Color)
 
 
