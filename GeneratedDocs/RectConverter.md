@@ -1,4 +1,6 @@
-﻿RectConverter
+[Return to home](Home) | [View raw text](GeneratedDocs/RectConverter.md)
+ 
+RectConverter
 =============
 
 ```

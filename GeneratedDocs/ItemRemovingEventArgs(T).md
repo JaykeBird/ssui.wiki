@@ -1,4 +1,6 @@
-﻿ItemRemovingEventArgs<T>
+[Return to home](Home) | [View raw text](GeneratedDocs/ItemRemovingEventArgs(T).md)
+ 
+ItemRemovingEventArgs<T>
 ========================
 
 ```

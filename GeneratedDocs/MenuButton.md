@@ -1,4 +1,6 @@
-﻿MenuButton
+[Return to home](Home) | [View raw text](GeneratedDocs/MenuButton.md)
+ 
+MenuButton
 ==========
 
 ```

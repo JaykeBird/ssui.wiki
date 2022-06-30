@@ -1,4 +1,6 @@
-﻿LinkTextBlock
+[Return to home](Home) | [View raw text](GeneratedDocs/LinkTextBlock.md)
+ 
+LinkTextBlock
 =============
 
 ```

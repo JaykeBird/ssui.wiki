@@ -1,4 +1,6 @@
-﻿RoutedEventKeyAction
+[Return to home](Home) | [View raw text](GeneratedDocs/KeyboardShortcuts.RoutedEventKeyAction.md)
+ 
+RoutedEventKeyAction
 ====================
 
 ```

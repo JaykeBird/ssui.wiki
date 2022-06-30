@@ -1,4 +1,6 @@
-﻿ImageTextListItem
+[Return to home](Home) | [View raw text](GeneratedDocs/Utils.ImageTextListItem.md)
+ 
+ImageTextListItem
 =================
 
 ```

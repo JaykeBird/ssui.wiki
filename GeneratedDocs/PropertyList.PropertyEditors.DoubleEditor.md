@@ -1,4 +1,6 @@
-﻿DoubleEditor
+[Return to home](Home) | [View raw text](GeneratedDocs/PropertyList.PropertyEditors.DoubleEditor.md)
+ 
+DoubleEditor
 ============
 
 ```

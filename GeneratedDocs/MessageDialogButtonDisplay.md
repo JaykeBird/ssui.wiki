@@ -1,4 +1,6 @@
-﻿MessageDialogButtonDisplay
+[Return to home](Home) | [View raw text](GeneratedDocs/MessageDialogButtonDisplay.md)
+ 
+MessageDialogButtonDisplay
 ==========================
 
 ```

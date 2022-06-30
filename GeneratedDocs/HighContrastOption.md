@@ -1,4 +1,6 @@
-﻿HighContrastOption
+[Return to home](Home) | [View raw text](GeneratedDocs/HighContrastOption.md)
+ 
+HighContrastOption
 ==================
 
 ```

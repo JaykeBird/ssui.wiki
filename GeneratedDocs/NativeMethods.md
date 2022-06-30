@@ -1,4 +1,6 @@
-﻿NativeMethods
+[Return to home](Home) | [View raw text](GeneratedDocs/NativeMethods.md)
+ 
+NativeMethods
 =============
 
 ```

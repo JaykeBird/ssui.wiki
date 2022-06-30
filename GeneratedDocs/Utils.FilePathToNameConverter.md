@@ -1,4 +1,6 @@
-﻿FilePathToNameConverter
+[Return to home](Home) | [View raw text](GeneratedDocs/Utils.FilePathToNameConverter.md)
+ 
+FilePathToNameConverter
 =======================
 
 ```

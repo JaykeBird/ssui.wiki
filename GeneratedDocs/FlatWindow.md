@@ -1,4 +1,6 @@
-﻿FlatWindow
+[Return to home](Home) | [View raw text](GeneratedDocs/FlatWindow.md)
+ 
+FlatWindow
 ==========
 
 ```

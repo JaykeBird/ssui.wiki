@@ -1,4 +1,6 @@
-﻿WildcardMatch
+[Return to home](Home) | [View raw text](GeneratedDocs/WildcardMatch.md)
+ 
+WildcardMatch
 =============
 
 ```

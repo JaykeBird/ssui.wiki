@@ -1,4 +1,6 @@
-﻿BindableHighContrast
+[Return to home](Home) | [View raw text](GeneratedDocs/BindableHighContrast.md)
+ 
+BindableHighContrast
 ====================
 
 ```

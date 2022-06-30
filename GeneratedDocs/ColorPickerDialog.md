@@ -1,4 +1,6 @@
-﻿ColorPickerDialog
+[Return to home](Home) | [View raw text](GeneratedDocs/ColorPickerDialog.md)
+ 
+ColorPickerDialog
 =================
 
 ```

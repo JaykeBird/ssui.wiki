@@ -1,4 +1,6 @@
-﻿ActionKeyAction
+[Return to home](Home) | [View raw text](GeneratedDocs/KeyboardShortcuts.ActionKeyAction.md)
+ 
+ActionKeyAction
 ===============
 
 ```

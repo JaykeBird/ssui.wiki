@@ -1,4 +1,6 @@
-﻿BooleanEditor
+[Return to home](Home) | [View raw text](GeneratedDocs/PropertyList.PropertyEditors.BooleanEditor.md)
+ 
+BooleanEditor
 =============
 
 ```

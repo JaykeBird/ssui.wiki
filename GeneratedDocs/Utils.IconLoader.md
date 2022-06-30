@@ -1,4 +1,6 @@
-﻿IconLoader
+[Return to home](Home) | [View raw text](GeneratedDocs/Utils.IconLoader.md)
+ 
+IconLoader
 ==========
 
 ```

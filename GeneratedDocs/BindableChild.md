@@ -1,4 +1,6 @@
-﻿BindableChild
+[Return to home](Home) | [View raw text](GeneratedDocs/BindableChild.md)
+ 
+BindableChild
 =============
 
 ```

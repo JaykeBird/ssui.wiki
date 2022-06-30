@@ -1,4 +1,6 @@
-﻿SelectionChangedEventArgs<T>
+[Return to home](Home) | [View raw text](GeneratedDocs/SelectionChangedEventArgs(T).md)
+ 
+SelectionChangedEventArgs<T>
 ============================
 
 ```

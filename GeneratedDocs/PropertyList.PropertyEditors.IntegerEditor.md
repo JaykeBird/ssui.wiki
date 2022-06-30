@@ -1,4 +1,6 @@
-﻿IntegerEditor
+[Return to home](Home) | [View raw text](GeneratedDocs/PropertyList.PropertyEditors.IntegerEditor.md)
+ 
+IntegerEditor
 =============
 
 ```

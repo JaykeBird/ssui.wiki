@@ -1,4 +1,6 @@
-﻿TabItemClosingEventArgs
+[Return to home](Home) | [View raw text](GeneratedDocs/TabItemClosingEventArgs.md)
+ 
+TabItemClosingEventArgs
 =======================
 
 ```

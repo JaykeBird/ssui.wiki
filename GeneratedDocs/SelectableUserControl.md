@@ -1,4 +1,6 @@
-﻿SelectableUserControl
+[Return to home](Home) | [View raw text](GeneratedDocs/SelectableUserControl.md)
+ 
+SelectableUserControl
 =====================
 
 ```

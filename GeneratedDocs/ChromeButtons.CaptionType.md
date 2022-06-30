@@ -1,4 +1,6 @@
-﻿CaptionType
+[Return to home](Home) | [View raw text](GeneratedDocs/ChromeButtons.CaptionType.md)
+ 
+CaptionType
 ===========
 
 ```

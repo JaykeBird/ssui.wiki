@@ -1,4 +1,6 @@
-﻿MessageDialogImage
+[Return to home](Home) | [View raw text](GeneratedDocs/MessageDialogImage.md)
+ 
+MessageDialogImage
 ==================
 
 ```

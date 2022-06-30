@@ -1,4 +1,6 @@
-﻿LimitableStringCollection
+[Return to home](Home) | [View raw text](GeneratedDocs/Utils.LimitableStringCollection.md)
+ 
+LimitableStringCollection
 =========================
 
 ```

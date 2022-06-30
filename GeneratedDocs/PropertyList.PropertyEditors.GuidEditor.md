@@ -1,4 +1,6 @@
-﻿GuidEditor
+[Return to home](Home) | [View raw text](GeneratedDocs/PropertyList.PropertyEditors.GuidEditor.md)
+ 
+GuidEditor
 ==========
 
 ```

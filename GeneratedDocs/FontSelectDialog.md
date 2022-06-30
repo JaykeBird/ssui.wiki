@@ -1,4 +1,6 @@
-﻿FontSelectDialog
+[Return to home](Home) | [View raw text](GeneratedDocs/FontSelectDialog.md)
+ 
+FontSelectDialog
 ================
 
 ```

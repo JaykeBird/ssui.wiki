@@ -1,4 +1,6 @@
-﻿AutoCompleteBehavior
+[Return to home](Home) | [View raw text](GeneratedDocs/AutoCompleteBehavior.md)
+ 
+AutoCompleteBehavior
 ====================
 
 ```

@@ -1,4 +1,6 @@
-﻿ColorScheme
+[Return to home](Home) | [View raw text](GeneratedDocs/ColorScheme.md)
+ 
+ColorScheme
 ===========
 
 ```

@@ -1,4 +1,6 @@
-﻿BrushEditor
+[Return to home](Home) | [View raw text](GeneratedDocs/PropertyList.PropertyEditors.BrushEditor.md)
+ 
+BrushEditor
 ===========
 
 ```

@@ -1,4 +1,6 @@
-﻿MenuItemExtensions
+[Return to home](Home) | [View raw text](GeneratedDocs/MenuItemExtensions.md)
+ 
+MenuItemExtensions
 ==================
 
 ```

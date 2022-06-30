@@ -1,4 +1,6 @@
-﻿MessageDialogImageConverter
+[Return to home](Home) | [View raw text](GeneratedDocs/MessageDialogImageConverter.md)
+ 
+MessageDialogImageConverter
 ===========================
 
 ```

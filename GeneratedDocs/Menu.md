@@ -1,4 +1,6 @@
-﻿Menu
+[Return to home](Home) | [View raw text](GeneratedDocs/Menu.md)
+ 
+Menu
 ====
 
 ```

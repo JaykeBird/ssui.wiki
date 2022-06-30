@@ -1,4 +1,6 @@
-﻿ColorsHelper
+[Return to home](Home) | [View raw text](GeneratedDocs/ColorsHelper.md)
+ 
+ColorsHelper
 ============
 
 ```

@@ -1,4 +1,6 @@
-﻿ItemAddingEventArgs<T>
+[Return to home](Home) | [View raw text](GeneratedDocs/ItemAddingEventArgs(T).md)
+ 
+ItemAddingEventArgs<T>
 ======================
 
 ```

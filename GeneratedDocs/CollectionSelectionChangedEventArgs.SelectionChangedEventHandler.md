@@ -1,4 +1,6 @@
-﻿SelectionChangedEventHandler
+[Return to home](Home) | [View raw text](GeneratedDocs/CollectionSelectionChangedEventArgs.SelectionChangedEventHandler.md)
+ 
+SelectionChangedEventHandler
 ============================
 
 ```

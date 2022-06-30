@@ -1,4 +1,6 @@
-﻿CommandKeyAction
+[Return to home](Home) | [View raw text](GeneratedDocs/KeyboardShortcuts.CommandKeyAction.md)
+ 
+CommandKeyAction
 ================
 
 ```

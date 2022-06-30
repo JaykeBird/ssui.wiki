@@ -1,4 +1,6 @@
-﻿IntegerSpinner
+[Return to home](Home) | [View raw text](GeneratedDocs/IntegerSpinner.md)
+ 
+IntegerSpinner
 ==============
 
 ```

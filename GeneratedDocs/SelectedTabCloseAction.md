@@ -1,4 +1,6 @@
-﻿SelectedTabCloseAction
+[Return to home](Home) | [View raw text](GeneratedDocs/SelectedTabCloseAction.md)
+ 
+SelectedTabCloseAction
 ======================
 
 ```

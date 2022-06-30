@@ -1,4 +1,6 @@
-﻿ColorPaletteFileReader
+[Return to home](Home) | [View raw text](GeneratedDocs/ColorPaletteFileReader.md)
+ 
+ColorPaletteFileReader
 ======================
 
 ```

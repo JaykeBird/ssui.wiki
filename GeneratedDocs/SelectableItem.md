@@ -1,4 +1,6 @@
-﻿SelectableItem
+[Return to home](Home) | [View raw text](GeneratedDocs/SelectableItem.md)
+ 
+SelectableItem
 ==============
 
 ```

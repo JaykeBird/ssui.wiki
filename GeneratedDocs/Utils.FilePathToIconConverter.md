@@ -1,4 +1,6 @@
-﻿FilePathToIconConverter
+[Return to home](Home) | [View raw text](GeneratedDocs/Utils.FilePathToIconConverter.md)
+ 
+FilePathToIconConverter
 =======================
 
 ```

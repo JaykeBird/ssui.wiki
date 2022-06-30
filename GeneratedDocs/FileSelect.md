@@ -1,4 +1,6 @@
-﻿FileSelect
+[Return to home](Home) | [View raw text](GeneratedDocs/FileSelect.md)
+ 
+FileSelect
 ==========
 
 ```

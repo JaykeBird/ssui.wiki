@@ -1,4 +1,6 @@
-﻿SelectableCollectionView<T>
+[Return to home](Home) | [View raw text](GeneratedDocs/SelectableCollectionView(T).md)
+ 
+SelectableCollectionView<T>
 ===========================
 
 ```

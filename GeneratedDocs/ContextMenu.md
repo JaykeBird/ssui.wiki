@@ -1,4 +1,6 @@
-﻿ContextMenu
+[Return to home](Home) | [View raw text](GeneratedDocs/ContextMenu.md)
+ 
+ContextMenu
 ===========
 
 ```

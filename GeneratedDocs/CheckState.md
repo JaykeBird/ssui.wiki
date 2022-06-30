@@ -1,4 +1,6 @@
-﻿CheckState
+[Return to home](Home) | [View raw text](GeneratedDocs/CheckState.md)
+ 
+CheckState
 ==========
 
 ```

@@ -1,4 +1,6 @@
-﻿SelectPanel
+[Return to home](Home) | [View raw text](GeneratedDocs/SelectPanel.md)
+ 
+SelectPanel
 ===========
 
 ```

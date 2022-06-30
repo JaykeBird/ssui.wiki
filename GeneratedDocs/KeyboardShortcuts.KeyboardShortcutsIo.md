@@ -1,4 +1,6 @@
-﻿KeyboardShortcutsIo
+[Return to home](Home) | [View raw text](GeneratedDocs/KeyboardShortcuts.KeyboardShortcutsIo.md)
+ 
+KeyboardShortcutsIo
 ===================
 
 ```

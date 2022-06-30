@@ -1,4 +1,6 @@
-﻿ChromeButtons
+[Return to home](Home) | [View raw text](GeneratedDocs/ChromeButtons.md)
+ 
+ChromeButtons
 =============
 
 ```

@@ -1,4 +1,6 @@
-﻿SubKeyRegistry
+[Return to home](Home) | [View raw text](GeneratedDocs/KeyboardShortcuts.SubKeyRegistry.md)
+ 
+SubKeyRegistry
 ==============
 
 ```

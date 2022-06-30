@@ -1,4 +1,6 @@
-﻿MessageDialogImageColor
+[Return to home](Home) | [View raw text](GeneratedDocs/MessageDialogImageConverter.MessageDialogImageColor.md)
+ 
+MessageDialogImageColor
 =======================
 
 ```

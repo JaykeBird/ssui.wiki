@@ -1,4 +1,6 @@
-﻿StringInputDialog
+[Return to home](Home) | [View raw text](GeneratedDocs/StringInputDialog.md)
+ 
+StringInputDialog
 =================
 
 ```

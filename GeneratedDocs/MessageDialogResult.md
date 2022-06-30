@@ -1,4 +1,6 @@
-﻿MessageDialogResult
+[Return to home](Home) | [View raw text](GeneratedDocs/MessageDialogResult.md)
+ 
+MessageDialogResult
 ===================
 
 ```

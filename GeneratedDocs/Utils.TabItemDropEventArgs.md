@@ -1,4 +1,6 @@
-﻿TabItemDropEventArgs
+[Return to home](Home) | [View raw text](GeneratedDocs/Utils.TabItemDropEventArgs.md)
+ 
+TabItemDropEventArgs
 ====================
 
 ```

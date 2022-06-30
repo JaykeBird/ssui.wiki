@@ -1,4 +1,6 @@
-﻿DoubleSpinner
+[Return to home](Home) | [View raw text](GeneratedDocs/DoubleSpinner.md)
+ 
+DoubleSpinner
 =============
 
 ```

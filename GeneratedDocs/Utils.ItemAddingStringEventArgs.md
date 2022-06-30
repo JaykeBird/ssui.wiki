@@ -1,4 +1,6 @@
-﻿ItemAddingStringEventArgs
+[Return to home](Home) | [View raw text](GeneratedDocs/Utils.ItemAddingStringEventArgs.md)
+ 
+ItemAddingStringEventArgs
 =========================
 
 ```

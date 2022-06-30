@@ -1,4 +1,6 @@
-﻿BindableChildConverter
+[Return to home](Home) | [View raw text](GeneratedDocs/BindableChildConverter.md)
+ 
+BindableChildConverter
 ======================
 
 ```
