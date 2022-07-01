@@ -99,7 +99,9 @@ This page contains a list of all classes in the Solid Shine UI library. Select a
 ## SolidShineUi.PropertyList namespace
 
 * [ExperimentalPropertyList](PropertyList.ExperimentalPropertyList) 
-* [PropertyEditorItem](PropertyList.PropertyEditorItem)
+* [IPropertyEditor](PropertyList.IPropertyEditor)
+* [PropertyEditorItem](PropertyList.PropertyEditorItem) 
+* [PropertyEditorValueChangedEventArgs](PropertyList.PropertyEditorValueChangedEventArgs) 
 * [PropertySortOption](PropertyList.PropertySortOption) 
 
 ## SolidShineUi.PropertyList.PropertyEditors namespace
