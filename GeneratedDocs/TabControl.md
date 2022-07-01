@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/TabControl.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/TabControl.md)
  
 TabControl
 ==========
@@ -126,6 +126,15 @@ _tab_: The tab to close.
 If _tab_ is not in this TabControl, or if the tab closing is cancelled via the TabClosing event, then nothing will happen.
 This does not take the _tab_'s CanClose property into account; the tab will be closed regardless.
 
+
+### SetupTabDisplay(SolidShineUi.Utils.TabDisplayItem)
+
+
+Set up a new TabDisplayItem that was added to this TabControl.
+This will set up the necessary event handlers and other properties to allow the TabDisplayItem to interact with the TabControl.
+
+**Parameter:**
+_tdi_: The TabDisplayItem to set up.
 
 ## Fields
 

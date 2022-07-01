@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/Utils.TabDisplayItem.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/Utils.TabDisplayItem.md)
  
 TabDisplayItem
 ==============
@@ -51,6 +51,12 @@ Get or set the brush for the border of this control.
 Get or set the brush for the border while this TabDisplayItem is highlighted (i.e. the mouse is over it, or it had keyboard focus).
 
 
+### CanSelect
+
+
+Get or set if the tab can be selected.
+
+
 ### ColorScheme
 
 
@@ -61,6 +67,18 @@ Get or set the color scheme to apply to the window.
 
 
 Get or set the brush for the background while this TabDisplayItem is highlighted (i.e. the mouse is over it, or it has keyboard focus).
+
+
+### IsDirty
+
+
+Get or set if this tab is dirty. This can be used to visually indicate, for example, unsaved changes in the tab's contents.
+
+
+### IsSelected
+
+
+Get or set if this tab is selected. A selected tab will have visual differences to show that it is selected.
 
 
 ### ParentTabControl

@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/SelectableCollection(T).ItemAddingEventHandler.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/SelectableCollection(T).ItemAddingEventHandler.md)
  
 ItemAddingEventHandler
 ======================

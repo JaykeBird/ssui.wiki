@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/SelectableItem.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/SelectableItem.md)
  
 SelectableItem
 ==============
@@ -71,10 +71,47 @@ Get or set the width to afford to the image. By default, the width is set to 16,
 Get or set the left indent to apply to the item's content. This can be used to make an improvised tree view.
 
 
+### RightFontFamily
+
+
+Get or set the FontFamily to use for the text on the right side of the control.
+
+
+### RightFontSize
+
+
+Get or set the font size to use for the text on the right side of the control.
+
+
+### RightFontStretch
+
+
+Get or set the font stretch to use for the text on the right side of the control.
+
+
+### RightFontStyle
+
+
+Get or set the FontStyle to use for the text on the right side of the control.
+
+
+### RightFontWeight
+
+
+Get or set the font weight to use for the text on the right side of the control.
+
+
 ### RightText
 
 
 Get or set the text to display on the far-right side of the item. This text cannot be edited directly by the user.
+
+
+### RightTextWidth
+
+
+Get or set the width of the right text section of the control.
+This can be used to limit the width of the right text section, or make it as wide as needed for the right text to fit fully.
 
 
 ### SelectOnFocusTextEdit
@@ -101,6 +138,13 @@ Get or set whether to display an image on the left side of the item. Set the ima
 Get or set the text to display within the item. This text can be edited by setting <c>AllowTextEditing</c> to true, or by calling **SolidShineUi.SelectableItem.DisplayEditText**.
 
 
+### TextColumnWidth
+
+
+Get or set the width of the main text section of the control.
+This can be used to limit the width of the main text section, or make it as wide as needed for the full text to fit.
+
+
 ### TextTrimming
 
 
@@ -114,6 +158,14 @@ Get or set if the text should have an underline effect when the mouse is over th
 
 
 ## Methods
+
+### ApplyColorScheme(SolidShineUi.ColorScheme)
+
+
+Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
+
+**Parameter:**
+_cs_: The color scheme to apply.
 
 ### CancelEdit
 

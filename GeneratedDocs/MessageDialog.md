@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/MessageDialog.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/MessageDialog.md)
  
 MessageDialog
 =============
@@ -9,6 +9,21 @@ SolidShineUi.MessageDialog
 
 A dialog to display a message to the user, and potentially allowing them to select from a few options via selecting the appropriate button. Similar to the generic WPF MessageBox.
 
+
+## Constructors
+
+### MessageDialog
+
+
+Create a new MessageDialog.
+
+### MessageDialog(SolidShineUi.ColorScheme)
+
+
+Create a new MessageDialog, with the ColorScheme property preset.
+
+**Parameter:**
+_cs_: The ColorScheme to use for this MessageDialog.
 
 ## Properties
 
@@ -63,6 +78,22 @@ Get or set the text to display for the message.
 Get or set the text to display in the OK button. If empty, the button will not be displayed (unless the other buttons are also not displayed, in which case this one will be).
 
 ## Methods
+
+### ApplyColorScheme(SolidShineUi.ColorScheme)
+
+
+Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
+
+**Parameter:**
+_cs_: The color scheme to apply.
+
+### ApplyColorScheme(SolidShineUi.HighContrastOption)
+
+
+Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
+
+**Parameter:**
+_hco_: The high-contast color scheme to apply.
 
 ### InitializeComponent
 

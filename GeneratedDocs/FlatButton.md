@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/FlatButton.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/FlatButton.md)
  
 FlatButton
 ==========
@@ -170,10 +170,30 @@ _transparentBack_: Set if the button should have no background when not focused 
 
 Perform a click programattically. The button responds the same way as if it was clicked by the user.
 
+### GetIsMouseDown(System.Windows.DependencyObject)
+
+
+Get the IsMouseDown property for a FlatButton.
+
+**Parameter:**
+_obj_: The Flatbutton to get the property value from.
+
 ### OnClick
 
 
 Defines the actions the button performs when it is clicked.
+
+### SetIsMouseDown(System.Windows.DependencyObject, bool)
+
+
+Set the IsMouseDown property for a FlatButton.
+
+**Parameters:**
+
+_obj_: The FlatButton to apply the property change to.
+
+_value_: The new value to set for the property.
+
 
 ## Fields
 
@@ -181,12 +201,6 @@ Defines the actions the button performs when it is clicked.
 
 
 Get if there is a mouse button currently being pressed, while the mouse cursor is over this control.
-
-
-### IsDefaultedPropertyKey
-
-
-The key needed set a read-only property.
 
 
 ## Events

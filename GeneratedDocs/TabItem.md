@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/TabItem.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/TabItem.md)
  
 TabItem
 =======
@@ -132,7 +132,95 @@ Close this tab (and remove it from the TabControl), if it is currently in a TabC
 This function can be run regardless of the state of the <c>CanClose</c> property.
 
 
+### RaiseDragEvent(string, System.Windows.DragEventArgs)
+
+
+Instructs the TabItem to raise a particular drag-and-drop event, used internally to support drag-and-drop in TabControls.
+
+**Parameters:**
+
+_ev_: The name of the event to raise.
+
+_e_: The DragEventArgs to include with the event.
+
+
+**Remarks:**
+
+Due to how the WPF architecture is set up, routed events are not possible within the TabItem class, and thus regular .NET events are used instead.
+This method allows visual representations of a TabItem (such as TabDisplayItem) to handle drag and drop events and hand them off to the TabItem.
+Although the TabItem and TabDisplayItem in Solid Shine UI don't support being a drag source by themselves (excepting to drag and drop tabs within
+a TabControl), the GiveFeedback and QueryContinueDrag events are present as well, in case it is needed by classes that inherit TabItem.
+See **SolidShineUi.TabItem.RaiseGiveFeedbackEvent(System.Windows.GiveFeedbackEventArgs,System.Boolean)** and **SolidShineUi.TabItem.RaiseQueryContinueDragEvent(System.Windows.QueryContinueDragEventArgs,System.Boolean)**
+for methods for raising those events.
+
+
+### RaiseGiveFeedbackEvent(System.Windows.GiveFeedbackEventArgs, bool)
+
+
+Invoke the GiveFeedback event for drag-and-drop.
+
+**Parameters:**
+
+_e_: The GiveFeedbackEventArgs to pass to the event.
+
+_preview_: Determine if the PreviewGiveFeedback event should be raised, rather than GiveFeedback.
+
+
+**Remarks:**
+See the remarks for **SolidShineUi.TabItem.RaiseDragEvent(System.String,System.Windows.DragEventArgs)** for more information.
+
+### RaiseQueryContinueDragEvent(System.Windows.QueryContinueDragEventArgs, bool)
+
+
+Invoke the QueryContinueDrag event for drag-and-drop.
+
+**Parameters:**
+
+_e_: The QueryContinueDragEventArgs to pass to the event.
+
+_preview_: Determine if the PreviewQueryContinueDrag event should be raised, rather than QueryContinueDrag.
+
+
+**Remarks:**
+See the remarks for **SolidShineUi.TabItem.RaiseDragEvent(System.String,System.Windows.DragEventArgs)** for more information.
+
 ## Events
+
+### TitleChanged
+
+
+Raised when the Title property is changed.
+
+
+### IsDirtyChanged
+
+
+Raised when the IsDirty property is changed.
+
+
+### DisplayDirtyStateChanged
+
+
+Raised when the DisplayDirtyState property is changed.
+
+
+### CanCloseChanged
+
+
+Raised when the CanClosed property is changed.
+
+
+### ShowIconChanged
+
+
+Raised when the ShowIcon property is changed.
+
+
+### CanSelectChanged
+
+
+Raised when the CanSelect property is changed.
+
 
 ### IconChanged
 
@@ -152,10 +240,96 @@ Raised when the tab's background is changed.
 Raised when the tab's content property is changed.
 
 
+### PaddingChanged
+
+
+Raised when the Padding property is changed.
+
+
 ### VisibilityChanged
 
 
 Raised when the tab's visibility property is changed.
+
+
+### AllowDropChanged
+
+
+Raised when the AllowDrop property is changed.
+
+
+### DragEnter
+
+
+Raised when data is dragged into the TabItem.
+
+
+### DragOver
+
+
+Raised when data is dragged within this TabItem. This event is raised continuously while the data is over the tab.
+
+
+### DragLeave
+
+
+Raised when data is dragged out of this TabItem, and is not dropped.
+
+
+### Drop
+
+
+Raised when data is dropped within this TabItem.
+
+
+### GiveFeedback
+
+
+Raised while a drag-and-drop action is occurring, allowing feedback to be provided to the user and the drop target.
+
+
+### QueryContinueDrag
+
+
+Raised while a drag-and-drop action is occurring, allowing the drag-and-drop to be cancelled in certain situations.
+
+
+### PreviewDragEnter
+
+
+Raised when data is dragged into this TabItem. This is a tunneling version of the **E:SolidShineUi.TabItem.DragEnter** event.
+
+
+### PreviewDragOver
+
+
+Raised when data is dragged within this TabItem. This is a tunneling version of the **E:SolidShineUi.TabItem.DragOver** event.
+
+
+### PreviewDragLeave
+
+
+Raised when data is dragged out of this TabItem, without being dropped. This is a tunneling version of the **E:SolidShineUi.TabItem.DragLeave** event.
+
+
+### PreviewDrop
+
+
+Raised when data is dropped within this TabItem. This is a tunneling version of the **E:SolidShineUi.TabItem.Drop** event.
+
+
+### PreviewGiveFeedback
+
+
+Raised while a drag-and-drop action is occurring, allowing feedback to be provided to the user and the drop target.
+This is a tunneling version of the **E:SolidShineUi.TabItem.GiveFeedback** event.
+
+
+### PreviewQueryContinueDrag
+
+
+Raised while a drag-and-drop action is occurring, allowing the drag-and-drop to be cancelled in certain situations.
+This is a tunneling version of the **E:SolidShineUi.TabItem.QueryContinueDrag** event.
 
 
 ### ToolTipChanged

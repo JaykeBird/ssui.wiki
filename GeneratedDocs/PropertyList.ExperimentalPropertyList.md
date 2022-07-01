@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/PropertyList.ExperimentalPropertyList.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/PropertyList.ExperimentalPropertyList.md)
  
 ExperimentalPropertyList
 ========================
@@ -39,10 +39,28 @@ or otherwise you can set a custom name to display.
 Get a list of editors currently registered for each property type.
 
 
+### ShowFilterBox
+
+
+Get or set if the Filter textbox should be visible at the top of the PropertyList control.
+
+
 ### ShowInheritedProperties
 
 
 Get or set if inherited properties (properties not defined directly in the observed object's type) are visible in the PropertyList.
+
+
+### ShowReloadButton
+
+
+Get or set if the Reload button should be visible at the top of the PropertyList control.
+
+
+### ShowViewMenu
+
+
+Get or set if the View and Sort menu button should be visible at the top of the PropertyList control.
 
 
 ### SortOption
@@ -120,4 +138,12 @@ Unregister the editor for a certain type.
 
 **Parameter:**
 _type_: The property type to unregister the editor of. (For example, enter in <c>typeof(string)</c>, not <c>typeof(StringEditor)</c>).
+
+## Events
+
+### ColorSchemeChanged
+
+
+Raised when the ColorScheme property is changed.
+
 

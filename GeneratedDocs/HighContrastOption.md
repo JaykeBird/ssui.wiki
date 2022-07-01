@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/HighContrastOption.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/HighContrastOption.md)
  
 HighContrastOption
 ==================

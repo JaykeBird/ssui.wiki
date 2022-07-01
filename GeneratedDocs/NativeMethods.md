@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/NativeMethods.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/NativeMethods.md)
  
 NativeMethods
 =============
@@ -87,6 +87,18 @@ _hdc_: The handle of the display context.
 _nXPos_: The X position of the pixel.
 
 _nYPos_: The Y position of the pixel.
+
+
+### GetPixelColor(int, int)
+
+
+Get the color of a particular pixel on the screen.
+
+**Parameters:**
+
+_x_: The X coordinate of the pixel.
+
+_y_: The Y coordinate of the pixel.
 
 
 ### GetSmallIcon(string)

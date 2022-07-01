@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/Utils.FilePathToNameConverter.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/Utils.FilePathToNameConverter.md)
  
 FilePathToNameConverter
 =======================
@@ -11,6 +11,11 @@ Convert a fully-qualified path to a file into just displaying the filename, for 
 
 
 ## Methods
+
+### Convert(object, System.Type, object, System.Globalization.CultureInfo)
+
+
+Convert a file's full path to only display the filename.
 
 ### ConvertBack(object, System.Type, object, System.Globalization.CultureInfo)
 

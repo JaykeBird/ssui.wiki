@@ -1,4 +1,4 @@
-[Return to home](Home) | [View raw text](GeneratedDocs/SelectPanel.md)
+[Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/SelectPanel.md)
  
 SelectPanel
 ===========
@@ -71,7 +71,8 @@ Any corners with a higher number will be rounded.
 ### Count
 
 
-Gets the number of items in this NewSelectPanel.
+Gets the number of items in this SelectPanel.
+Note that this function will be removed in a future version. Please instead use <c>Items.Count</c>.
 
 
 ### DisabledBrush
@@ -90,6 +91,12 @@ Get or set the brush used when an item in this control is highlighted (i.e. has 
 
 
 Get or set the appearance of the horizontal scroll bar for this control.
+
+
+### Item(System.Int32)
+
+
+Get an item at a specified index in this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items[]</c>.
 
 
 ### Items
@@ -120,6 +127,7 @@ Get or set the brush used when an item in this control is selected.
 
 
 Gets the number of items that are currently selected.
+Note that this function will be removed in a future version. Please instead use <c>Items.SelectedItems.Count</c>.
 
 
 ### UseLighterBorder
@@ -137,6 +145,22 @@ Get or set the appearance of the vertical scroll bar for this control.
 
 ## Methods
 
+### AddItem(SolidShineUi.SelectableUserControl)
+
+
+Add an item to this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.Add</c>.
+
+**Parameter:**
+_item_: Item to be added.
+
+### AddItems(System.Collections.Generic.IEnumerable{SolidShineUi.SelectableUserControl})
+
+
+Add a collection of items to this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.Add</c>.
+
+**Parameter:**
+_items_: The items to be added.
+
 ### ApplyColorScheme(SolidShineUi.ColorScheme, bool)
 
 
@@ -149,35 +173,154 @@ _cs_: The color scheme to apply.
 _useLighterBorder_: Set if a lighter border color should be used.
 
 
+### Clear
+
+
+Clear all items in this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.Clear</c>.
+
 ### DeselectAll
 
 
-Deselect all items in this NewSelectPanel.
+Deselect all items in this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.ClearSelection</c>.
+
+### Get(int)
+
+
+Get an item at a specified index in this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items[]</c>.
+
+**Parameter:**
+_index_: The index of the item to be removed.
+
+### GetItemsAsType``1
+
+
+Get all items in the SelectPanel that match the specified type. Note that this function will be removed in a future version. Please instead use <c>Items.OfType</c> (Linq).
 
 ### GetSelectedItemsOfType``1
 
 
 Get a collection of items that have been selected, returned as a certain type (that inherits from SelectableUserControl).
+Note that this function will be removed in a future version. Please instead use <c>Items.SelectedItems.OfType</c> (Linq).
+
+### IndexOf(SolidShineUi.SelectableUserControl)
+
+
+Get the index of an item in this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.IndexOf</c>.
+
+**Parameter:**
+_item_: The item to get the index of.
+
+### InsertItem(int, SolidShineUi.SelectableUserControl)
+
+
+Insert an item into this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.Insert</c>.
+
+**Parameters:**
+
+_index_: The index to insert the item at.
+
+_item_: The item to insert.
+
+
+### InsertItems(int, System.Collections.Generic.IEnumerable{SolidShineUi.SelectableUserControl})
+
+
+Insert a collection of items into this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.Insert</c>.
+
+**Parameters:**
+
+_index_: The index to insert the items at.
+
+_items_: The items to insert.
+
+
+### MoveItemDown(int)
+
+
+Move an item in the SelectPanel down by one position in the list.
+
+**Parameter:**
+_index_: The index of the item to move.
+
+**Exception:**
+_System.ArgumentOutOfRangeException_: Thrown if the index passed in is beyond the number of items in the collection.
+
+**Remarks:**
+
+If the index passed in is the last index in the collection, then nothing is moved, as it's already at the bottom of the list.
+This function does not operate if the ItemsSource is set to a different collection.
+
+
+### MoveItemUp(int)
+
+
+Move an item in the SelectPanel up by one position in the list.
+
+**Parameter:**
+_index_: The index of the item to move.
+
+**Exception:**
+_System.ArgumentOutOfRangeException_: Thrown if the index passed in is beyond the number of items in the collection.
+
+**Remarks:**
+
+If the index passed in is 0, then nothing is moved, as it's already at the top of the list.
+This function does not operate if the ItemsSource is set to a different collection.
+
 
 ### MoveSelectedItemsDown
 
 
 Move the currently selected items down by one in the list.
 
+**Remarks:**
+
+This function does not operate if the ItemsSource is set to a different collection.
+
+
 ### MoveSelectedItemsUp
 
 
 Move the currently selected items up by one in the list.
+
+### RemoveAt(int)
+
+
+Remove an item at a specified index from this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.RemoveAt</c>.
+
+**Parameter:**
+_index_: The index of the item to be removed.
+
+### RemoveItem(SolidShineUi.SelectableUserControl)
+
+
+Remove an item from this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.Remove</c>.
+
+**Parameter:**
+_item_: The item to be removed.
+
+### RemoveItems(System.Collections.Generic.IEnumerable{SolidShineUi.SelectableUserControl})
+
+
+Remove multiple items from this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.Remove</c>.
+
+**Parameter:**
+_items_: The items to be removed.
 
 ### RemoveSelectedItems
 
 
 Remove the currently selected items from the list.
 
+**Remarks:**
+
+Note: unlike many other functions, this one is not being removed in a near future version.
+
+
 ### SelectAll
 
 
-Select all items in this NewSelectPanel.
+Select all items in this SelectPanel. Note that this function will be removed in a future version. Please instead use <c>Items.SelectAll</c>.
 
 ## Fields
 
