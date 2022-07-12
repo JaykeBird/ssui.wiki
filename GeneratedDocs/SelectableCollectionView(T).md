@@ -33,11 +33,6 @@ _System.ArgumentException_: Thrown if collection is not a generic IList of type 
 
 ## Properties
 
-### IsReadOnly
-
-
-Get if this collection is read-only.
-
 
 ### Item(System.Int32)
 
@@ -73,17 +68,6 @@ Returns if this collection currently contains the specified item.
 
 **Parameter:**
 _item_: The item to check.
-
-### CopyTo(T[], int)
-
-
-Copy this collection into an array.
-
-**Parameters:**
-
-_array_: The array to copy into.
-
-_arrayIndex_: The index in the array to start copying in at.
 
 
 ### Deselect(T)
