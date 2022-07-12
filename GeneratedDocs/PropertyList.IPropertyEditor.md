@@ -31,6 +31,12 @@ Get whether this editor control actually has the capability to edit the value of
 Get or set if the property being loaded can actually be edited (writeable).
 
 
+### ParentPropertyList
+
+
+Set the parent PropertyList control for this IPropertyEditor. This allows the IPropertyEditor to connect to the PropertyList directly, to get info or set certain values.
+
+
 ### ValidTypes
 
 

@@ -10,10 +10,54 @@ SolidShineUi.PropertyList.PropertyEditors.EnumerableEditor
 An editor for viewing and editing lists
 
 
+## Constructors
+
+### EnumerableEditor
+
+
+Create an EnumerableEditor.
+
+## Properties
+
+### ColorScheme
+
+
+
+### EditorAllowsModifying
+
+
+
+### IsPropertyWritable
+
+
+
+### ParentPropertyList
+
+
+
+### ValidTypes
+
+
+
 ## Methods
+
+### GetFrameworkElement
+
+
+### GetValue
+
 
 ### InitializeComponent
 
 
 InitializeComponent
+
+### LoadValue(object, System.Type)
+
+
+## Events
+
+### ValueChanged
+
+
 

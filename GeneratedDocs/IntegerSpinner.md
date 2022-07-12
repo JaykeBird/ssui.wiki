@@ -134,7 +134,7 @@ Validate the value and update the UI if needed.
 ### PropertyChanged
 
 
-Raised when the Value, Decimals, MinValue, or MaxValue properties are changed. Used internally to trigger revalidating the value.
+Raised when the Value, MinValue, or MaxValue properties are changed. Used internally to trigger revalidating the value.
 
 
 ### ValueChanged

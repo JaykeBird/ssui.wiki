@@ -79,6 +79,24 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 **Parameter:**
 _cs_: The color scheme to apply.
 
+### Clear
+
+
+Unload the currently observed object, so that nothing is observed.
+
+**Remarks:**
+
+This clears out the UI and resets internal properties; however, this does not need to be run before loading in another object.
+
+
+### CreateEditorForType(System.Type)
+
+
+Create a new IPropertyEditor object appropriate for the passed-in type. This is based upon what types are registered in this PropertyList control.
+
+**Parameter:**
+_propType_: The type for which to get a IPropertyEditor for.
+
 ### FilterProperties(string)
 
 
@@ -138,6 +156,14 @@ Unregister the editor for a certain type.
 
 **Parameter:**
 _type_: The property type to unregister the editor of. (For example, enter in <c>typeof(string)</c>, not <c>typeof(StringEditor)</c>).
+
+## Fields
+
+### NO_NAME
+
+
+The string "No name", used for objects that don't have a Name property to get a name from.
+
 
 ## Events
 

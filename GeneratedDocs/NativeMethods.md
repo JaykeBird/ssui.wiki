@@ -67,6 +67,9 @@ Get an 32x32 image that is associated with a file.
 **Parameter:**
 _path_: The file to get the icon for.
 
+**Exception:**
+_System.ArgumentNullException_: Thrown if the icon cannot be created (such as there being no existing file in the given path)
+
 ### GetLargeIconHandle(string)
 
 
@@ -108,6 +111,9 @@ Get an 16x16 image that is associated with a file.
 
 **Parameter:**
 _path_: The file to get the icon for.
+
+**Exception:**
+_System.ArgumentNullException_: Thrown if the icon cannot be created (such as there being no existing file in the given path)
 
 ### GetSmallIconHandle(string)
 

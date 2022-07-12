@@ -20,7 +20,30 @@ Create a SelectableCollectionView, that represents a view of the specified list.
 **Parameter:**
 _collection_: The collection that is represented in this view.
 
+### SelectableCollectionView<T>(System.Collections.IList)
+
+
+Create a SelectableCollectionView, that represents a view of the specified list.
+
+**Parameter:**
+_collection_: The collection that is represented in this view.
+
+**Exception:**
+_System.ArgumentException_: Thrown if collection is not a generic IList of type <typeparamref name="T" /> (<c>IList&lt;<typeparamref name="T" />&gt;</c>).
+
 ## Properties
+
+### IsReadOnly
+
+
+Get if this collection is read-only.
+
+
+### Item(System.Int32)
+
+
+Get the item at the specified index in the underlying list.
+
 
 ### SelectedItems
 
@@ -43,6 +66,26 @@ _item_: The item to select.
 
 Clear the list of selected items. Nothing will be selected.
 
+### Contains(T)
+
+
+Returns if this collection currently contains the specified item.
+
+**Parameter:**
+_item_: The item to check.
+
+### CopyTo(T[], int)
+
+
+Copy this collection into an array.
+
+**Parameters:**
+
+_array_: The array to copy into.
+
+_arrayIndex_: The index in the array to start copying in at.
+
+
 ### Deselect(T)
 
 
@@ -51,6 +94,14 @@ Remove an item from the list of selected items.
 **Parameter:**
 _item_: The item to remove.
 
+### IndexOf(T)
+
+
+Get the index of an item in this collection, or -1 if the index is unknown.
+
+**Parameter:**
+_item_: The index of the item.
+
 ### IsSelected(T)
 
 
@@ -58,6 +109,14 @@ Check if an item is currently in the list of selected items.
 
 **Parameter:**
 _item_: The item to check.
+
+### Remove(T)
+
+
+Remove an item from this collection.
+
+**Parameter:**
+_item_: The item to remove.
 
 ### Select(T)
 
