@@ -26,6 +26,12 @@ Initializes a new instance of the **SolidShineUi.ChromeButtons** class.
 Gets or sets the visibility of the caption buttons, specifically which buttons should be visible.
 
 
+**Remarks:**
+
+Note that this does not disable these functions from being possible with a window, it only hides the buttons in the top corner.
+Please use **SolidShineUi.FlatWindow.DisableMaximizeAction** and **SolidShineUi.FlatWindow.DisableMinimizeAction** to disable actions in a window.
+
+
 ### HighlightBrush
 
 

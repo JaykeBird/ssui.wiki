@@ -25,6 +25,11 @@ Create a DoubleSpinner.
 Get or set if the spinner should evaluate arithmetic expressions (such as "2+5") to accept as a value.
 
 
+**Remarks:**
+
+See the **SolidShineUi.ArithmeticParser** class for more info about how expressions are parsed.
+
+
 ### BorderBrush
 
 

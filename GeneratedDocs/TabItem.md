@@ -25,10 +25,21 @@ Create a TabItem.
 Get or set if this tab can be used as a target in drag-and-drop operations.
 
 
+**Remarks:**
+
+Note that this only sets if this tab can recieve data dropped onto it in the tab bar. The elements inside the tab can set their own AllowDrop property if you want to drop items inside the tab's contents.
+This property does not need to be set to allow tab drag-and-drop on the TabControl (for rearranging tabs). Tab drag-and-drop is controlled via the **SolidShineUi.TabControl.AllowTabDragDrop** property.
+
+
 ### CanClose
 
 
 Get or set if this tab can be closed via the UI (i.e. the close button).
+
+
+**Remarks:**
+
+This property does not prevent this tab being closed via other means, such as **SolidShineUi.TabItem.Close** or **SolidShineUi.SelectableCollection`1.Remove(`0)**.
 
 
 ### CanSelect
@@ -129,7 +140,7 @@ Close this tab (and remove it from the TabControl), if it is currently in a TabC
 
 **Remarks:**
 
-This function can be run regardless of the state of the <c>CanClose</c> property.
+This function can be run regardless of the state of the ```CanClose``` property.
 
 
 ### RaiseDragEvent(string, System.Windows.DragEventArgs)

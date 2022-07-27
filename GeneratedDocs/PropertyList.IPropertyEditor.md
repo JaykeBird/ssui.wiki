@@ -19,6 +19,11 @@ Classes that implement this interface should inherit from **System.Windows.Contr
 Set the ColorScheme, to set the visual appearance of the control.
 
 
+**Remarks:**
+
+This is a setter-only property in the interface as a getter is never needed. Implementers can implement a getter for this property if needed.
+
+
 ### EditorAllowsModifying
 
 
@@ -53,7 +58,7 @@ Get the FrameworkElement for this IPropertyEditor control.
 **Remarks:**
 
 This is present due to how the WPF architecture was designed, and limitations with C# itself.
-Please simply return <c>this</c> in your code when implementing this interface.
+Please simply return ```this``` in your code when implementing this interface.
 
 
 ### GetValue

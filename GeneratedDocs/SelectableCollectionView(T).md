@@ -29,10 +29,9 @@ Create a SelectableCollectionView, that represents a view of the specified list.
 _collection_: The collection that is represented in this view.
 
 **Exception:**
-_System.ArgumentException_: Thrown if collection is not a generic IList of type <typeparamref name="T" /> (<c>IList&lt;<typeparamref name="T" />&gt;</c>).
+_System.ArgumentException_: Thrown if collection is not a generic IList of type <typeparamref name="T" /> (```IList&lt;<typeparamref name="T" />&gt;```).
 
 ## Properties
-
 
 ### Item(System.Int32)
 
@@ -68,7 +67,6 @@ Returns if this collection currently contains the specified item.
 
 **Parameter:**
 _item_: The item to check.
-
 
 ### Deselect(T)
 

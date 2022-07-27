@@ -7,7 +7,7 @@ FlatButton
 SolidShineUi.FlatButton
 ```
 
-A button with a custom, flat style and additional funcionality. Use <c>SelectOnClick</c> to have the button act like a toggle button.
+A button with a custom, flat style and additional funcionality. Use ```SelectOnClick``` to have the button act like a toggle button.
 
 
 ## Constructors
@@ -47,13 +47,13 @@ Get or set the brush used for the border while the control has the mouse over it
 
 
 Get or set the brush used for the border while the control is selected
-(i.e. the <c>IsSelected</c> property is true).
+(i.e. the ```IsSelected``` property is true).
 
 
 ### BorderSelectionThickness
 
 
-Get or set the thickness of the border around the button, while the button is in a selected (<c>IsSelected</c>) state.
+Get or set the thickness of the border around the button, while the button is in a selected (```IsSelected```) state.
 
 
 ### BorderThickness
@@ -107,20 +107,35 @@ Specifies whether or not this button is the button that would be invoked when En
 ### IsSelected
 
 
-Gets or sets whether this button is selected. This property (combined with <c>SelectOnClick</c>) allows the button to function like a ToggleButton.
+Gets or sets whether this button is selected. This property (combined with ```SelectOnClick```) allows the button to function like a ToggleButton.
+
+
+**Remarks:**
+
+A selected button will have a slightly different visual appearance to differentiate it as being selected. This will include, by default, the border being a bit thicker.
+This can be changed via the **SolidShineUi.FlatButton.BorderSelectionThickness** property. You can also directly edit the brushes used via the **SolidShineUi.FlatButton.SelectedBrush** and
+**SolidShineUi.FlatButton.BorderSelectedBrush** properties.
 
 
 ### SelectedBrush
 
 
 Get or set the brush used for the background of this button while it is selected
-(i.e. the <c>IsSelected</c> property is true).
+(i.e. the ```IsSelected``` property is true).
 
 
 ### SelectOnClick
 
 
 Gets or sets whether the button should change its IsSelected property when a click is performed. With this enabled, this allows the button to take on the functionality of a ToggleButton.
+
+
+**Remarks:**
+
+While SelectOnClick is true, the button will toggle between **SolidShineUi.FlatButton.IsSelected** being true and false (similar to a ToggleButton). A selected button will, by default, have some visual
+differences to help make it look distinct from unselected buttons. The button's Click event will still be raised while this property is set to ```true```, but the event occurs after the
+IsSelected property has already changed. While you could use the Click event to check when the button's IsSelected property is changed, it is better to use the IsSelectedChanged event,
+in case of situations where IsSelected is changed via methods other than clicking, such as programmatically or via WPF binding.
 
 
 ### TransparentBack
@@ -146,10 +161,10 @@ Apply a color scheme to this control, and set some other optional appearance set
 
 _cs_: The color scheme to apply
 
-_transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the <c>TransparentBack</c> property.
+_transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the ```TransparentBack``` property.
 
 _useAccentColors_: Set if accent colors should be used for this button, rather than the main color scheme colors.
-            This can also be achieved with the <c>UseAccentColors</c> property.
+            This can also be achieved with the ```UseAccentColors``` property.
             
 
 
@@ -162,7 +177,7 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 
 _hco_: The high-contrast color scheme to apply.
 
-_transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the <c>TransparentBack</c> property.
+_transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the ```TransparentBack``` property.
 
 
 ### DoClick

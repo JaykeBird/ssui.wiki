@@ -33,6 +33,19 @@ _inline_: The object to be displayed as the initial content.
 Get or set if the LinkTextBlock should automatically create a link based upon the Text property. See remarks for more details.
 
 
+**Remarks:**
+
+When AutoSetLinkFromText is set to ```true```, the LinkTextBlock attempts to open a file or URL based upon the value of the Text property when the user clicks on the control.
+For example, if this property is set to ```true``` and the Text property is set to ```"https://microsoft.com"```, the LinkTextBlock will open "https://microsoft.com" when the control is clicked,
+even if a Click event handler is not attached. Note that for web links, the scheme/protocol should be present (i.e. "http", "https", "ftp", etc.).
+
+
+Note that the Click event will still fire even if this property is set to ```true```.
+
+
+If an error occurs while attempting to open the link, nothing happens. If a debugger is attached, the LinkTextBlock attempts to log a message to the debugger.
+
+
 ### DisabledBrush
 
 

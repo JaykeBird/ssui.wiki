@@ -93,6 +93,11 @@ Get or set the parent TabControl item that holds this tab item.
 Get or set if the parent tab control has its ShowTabsOnBottom property set.
 
 
+**Remarks:**
+
+This setting is used as there are some visual differences, depending upon if the tab list is on the top or bottom of the tab control.
+
+
 ### TabBackground
 
 

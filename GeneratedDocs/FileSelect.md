@@ -7,7 +7,7 @@ FileSelect
 SolidShineUi.FileSelect
 ```
 
-A control that provides a responsive and customizable UI for users to select files on their computer, similar to the "<c>input type="file"</c>" element in HTML.
+A control that provides a responsive and customizable UI for users to select files on their computer, similar to the "```input type="file"```" element in HTML.
 
 
 ## Constructors
@@ -23,6 +23,11 @@ Create a new FileSelect control.
 
 
 Get or set if multiple files can be selected with the FileSelect. If false, only one file can be selected.
+
+
+**Remarks:**
+
+If you want to set a specific max number of files that can be selected, set this to "true" and then set the max value via the ```SelectedFiles.Capacity``` property.
 
 
 ### Background
@@ -107,13 +112,18 @@ If false, then only a count is displayed (i.e. "3 file(s) selected").
 ### FileFilter
 
 
-Get or set the file filter used when selecting files. Use semicolons (;) to separate multiple extensions/filters (i.e. <c>*.docx;*.xlsx;*.pptx</c>). Supports * and ? wildcards like Windows.
+Get or set the file filter used when selecting files. Use semicolons (;) to separate multiple extensions/filters (i.e. ```*.docx;*.xlsx;*.pptx```). Supports * and ? wildcards like Windows.
+
+
+**Remarks:**
+
+If the filter is changed after files have been selected, the existing selected files are not re-run against the new filter. This only applies to files added in afterwards.
 
 
 ### HorizontalScrollBarVisibility
 
 
-Get or set the appearance of the horizontal scroll bar when displaying the list of filenames. Does nothing if <c>DisplayFilenames</c> is set to false.
+Get or set the appearance of the horizontal scroll bar when displaying the list of filenames. Does nothing if ```DisplayFilenames``` is set to false.
 
 
 ### NoFilesSelectedMessage
@@ -125,7 +135,7 @@ Get or set the message displayed when no files have been selected. The default v
 ### SelectedFiles
 
 
-Get the list of files selected in this FileSelect. You can add or remove items from the collection, or set the collection's max size via the <c>Capacity</c> property.
+Get the list of files selected in this FileSelect. You can add or remove items from the collection, or set the collection's max size via the ```Capacity``` property.
 
 
 ### ShowIcon
@@ -137,7 +147,7 @@ Get or set if the file icons are shown for selected files.
 ### VerticalScrollBarVisibility
 
 
-Get or set the appearance of the vertical scroll bar when displaying the list of filenames. Does nothing if <c>DisplayFilenames</c> is set to false.
+Get or set the appearance of the vertical scroll bar when displaying the list of filenames. Does nothing if ```DisplayFilenames``` is set to false.
 
 
 ## Methods
@@ -177,7 +187,7 @@ Check if a file matches against a collection of filters.
 
 _file_: The file path to check.
 
-_filters_: The filters to check against. If using the FileFilter property, split the string via the <c>Split</c> function, splitting with the ";" delimiter.
+_filters_: The filters to check against. If using the FileFilter property, split the string via the ```Split``` function, splitting with the ";" delimiter.
 
 
 ### OpenContainingFoldersOfSelectedFiles

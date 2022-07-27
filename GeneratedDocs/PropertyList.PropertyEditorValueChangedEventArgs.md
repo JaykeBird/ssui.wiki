@@ -32,7 +32,7 @@ _propertyInfo_: The PropertyInfo representing the property being changed.
 
 
 Get or set if the change to the property's value has failed. In cases where an exception occurred while attempting to set the value or something else unexpected happened and
-the new value could not be set, then set this value to <c>true</c> and then set the **SolidShineUi.PropertyList.PropertyEditorValueChangedEventArgs.FailedChangePropertyValue** to what the updated value actually is.
+the new value could not be set, then set this value to ```true``` and then set the **SolidShineUi.PropertyList.PropertyEditorValueChangedEventArgs.FailedChangePropertyValue** to what the updated value actually is.
 
 
 ### FailedChangePropertyValue

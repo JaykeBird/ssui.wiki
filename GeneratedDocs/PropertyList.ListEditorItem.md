@@ -43,6 +43,11 @@ Get or set the editor control to use to allow editing the value of this property
 Get or set the controls that visible for this ListEditorItem.
 
 
+**Remarks:**
+
+"None" should be used for a basic IEnumerable type, "RemoveOnly" should be used for an ICollection type, and "All" should be used for an IList type.
+
+
 ## Methods
 
 ### ApplyColorScheme(SolidShineUi.ColorScheme)
@@ -84,5 +89,23 @@ Raised when the VisibleControls property is changed.
 
 
 Raised when the value of this property is changed, by use of a **SolidShineUi.PropertyList.ListEditorItem.PropertyEditorControl**.
+
+
+### RequestRemove
+
+
+Raised when the Remove button is clicked, indicating the user wants to remove this item from the list.
+
+
+### RequestMoveUp
+
+
+Raised when the Move Up button is clicked, indicating the user wants to move this item up in the list.
+
+
+### RequestMoveDown
+
+
+Raised when the Move Down button is clicked, indicating the user wants to move this item down in the list.
 
 

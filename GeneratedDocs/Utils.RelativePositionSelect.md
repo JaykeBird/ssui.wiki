@@ -53,7 +53,7 @@ Get or set the brush used for the background of the RelativePositionSelect's box
 
 
 Get or set the list of snap points that are displayed along the horizontal (X) axis of the control.
-<c>0.0</c> represents the far left of the control, and <c>1.0</c> represents the far right of the control.
+```0.0``` represents the far left of the control, and ```1.0``` represents the far right of the control.
 
 
 ### KeyboardFocusHighlight
@@ -72,14 +72,14 @@ Get or set the amount the selector is moved each time an arrow key is pressed (w
 
 
 Get or set the selected value on the vertical (Y) axis.
-This is how far from the top of the control that the selector is, on a relative scale from <c>0.0</c> to <c>1.0</c>.
+This is how far from the top of the control that the selector is, on a relative scale from ```0.0``` to ```1.0```.
 
 
 ### SelectedWidth
 
 
 Get or set the selected value on the horizontal (X) axis.
-This is how far from the left edge of the control that the selector is, on a relative scale from <c>0.0</c> to <c>1.0</c>.
+This is how far from the left edge of the control that the selector is, on a relative scale from ```0.0``` to ```1.0```.
 
 
 ### SelectorBrush
@@ -123,7 +123,7 @@ Get or set if the selector should snap to the snap lines within the control.
 
 
 Get or set the list of snap points that are displayed along the vertical (Y) axis of the control.
-<c>0.0</c> represents the far top of the control, and <c>1.0</c> represents the far bottom of the control.
+```0.0``` represents the far top of the control, and ```1.0``` represents the far bottom of the control.
 
 
 ## Methods

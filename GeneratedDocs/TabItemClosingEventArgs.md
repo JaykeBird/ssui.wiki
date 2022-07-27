@@ -25,7 +25,7 @@ _t_: The tab item being closed.
 ### Cancel
 
 
-Get or set if this operation should be cancelled. If <c>true</c>, this tab will not be closed and removed from the TabControl.
+Get or set if this operation should be cancelled. If ```true```, this tab will not be closed and removed from the TabControl.
 
 
 ### TabItem

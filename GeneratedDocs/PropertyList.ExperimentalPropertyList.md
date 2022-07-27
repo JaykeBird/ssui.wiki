@@ -39,6 +39,11 @@ or otherwise you can set a custom name to display.
 Get a list of editors currently registered for each property type.
 
 
+**Remarks:**
+
+The key of the dictionary is a property type. The corresponding value is the type of the editor that will handle viewing and editing that type.
+
+
 ### ShowFilterBox
 
 
@@ -104,8 +109,13 @@ Change the text used to filter the list of properties. Applying a filter text wi
 
 **Parameter:**
 _filter_: 
-            The filter text to apply. Use <c>null</c> or an empty string to not apply a filter. Start the string with "@" to only filter by property name only (not name or type).
+            The filter text to apply. Use ```null``` or an empty string to not apply a filter. Start the string with "@" to only filter by property name only (not name or type).
             
+
+### GetCurrentlyLoadedObject
+
+
+Get the object that is currently being observed in this PropertyList.
 
 ### InitializeComponent
 
@@ -155,7 +165,7 @@ Reload the properties and values from the currently observed object.
 Unregister the editor for a certain type.
 
 **Parameter:**
-_type_: The property type to unregister the editor of. (For example, enter in <c>typeof(string)</c>, not <c>typeof(StringEditor)</c>).
+_type_: The property type to unregister the editor of. (For example, enter in ```typeof(string)```, not ```typeof(StringEditor)```).
 
 ## Fields
 

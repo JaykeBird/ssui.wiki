@@ -25,7 +25,7 @@ _item_: The item about to be added.
 ### Cancel
 
 
-Get or set whether the addition of this item should be cancelled. By default, this is set to <c>false</c>, as in "do not cancel".
+Get or set whether the addition of this item should be cancelled. By default, this is set to ```false```, as in "do not cancel".
 
 
 ### Item

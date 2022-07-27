@@ -227,7 +227,7 @@ Get the color that is the invert of this color. The A (alpha) value of the color
 ### GetX11Color(string)
 
 
-Get a color from the X11 Color table (<c>System.Windows.Media.Colors</c>) with a particular name.
+Get a color from the X11 Color table (```System.Windows.Media.Colors```) with a particular name.
 
 **Parameter:**
 _colorName_: The name of the color to get.
@@ -236,7 +236,7 @@ _colorName_: The name of the color to get.
 _System.ArgumentException_: Thrown if there is no X11 color with that name.
 
 **Remarks:**
-Make sure to enter the name as it appears in the class <c>System.Windows.Media.Colors</c>, with no spaces or alternate spellings.
+Make sure to enter the name as it appears in the class ```System.Windows.Media.Colors```, with no spaces or alternate spellings.
 
 ### ToBrush(System.Windows.Media.Color)
 

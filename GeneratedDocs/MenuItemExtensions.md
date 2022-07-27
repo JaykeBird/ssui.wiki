@@ -25,7 +25,7 @@ _eh_: The event handler to use.
 
 
 **Remarks:**
-When done listening to this event or when deconstructing or cleaning up the UI, call <c>DetachEnabledHandler</c> to detach this event handler.
+When done listening to this event or when deconstructing or cleaning up the UI, call ```DetachEnabledHandler``` to detach this event handler.
 
 ### DetachEnabledHandler(System.Windows.Controls.MenuItem, System.Windows.DependencyPropertyChangedEventHandler)
 

@@ -34,7 +34,7 @@ Get or set the color scheme to apply to the control. The color scheme can quickl
 ### CurrentTab
 
 
-Get the tab currently selected. Use <c>Items.Select()</c> to select another tab.
+Get the tab currently selected. Use ```Items.Select()``` to select another tab.
 
 
 ### HorizontalTabBarHeight
@@ -70,7 +70,7 @@ Get if the scroll buttons are currently visible in the tab bar.
 ### SelectedTab
 
 
-Get the tab currently selected. Use <c>Items.Select()</c> to select another tab.
+Get the tab currently selected. Use ```Items.Select()``` to select another tab.
 
 
 ### SelectedTabClosedAction
@@ -179,7 +179,7 @@ Raised when a tab is closed.
 ### TabsCleared
 
 
-Raised when all tabs are closed at once (via <c>Items.Clear()</c>).
+Raised when all tabs are closed at once (via ```Items.Clear()```).
 
 
 ### ShowTabsOnBottomChanged

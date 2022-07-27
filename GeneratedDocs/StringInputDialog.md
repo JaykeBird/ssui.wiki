@@ -49,6 +49,10 @@ _cs_: The color scheme to use for the window.
 Get or set the description text to display above the text box. This text should describe what the user should enter into the text box.
 
 
+**Remarks:**
+Try to keep the description to about a sentence long.
+Ideally, the overall design of the program should make it apparent what the user should enter into the text box without reading the description.
+
 ### DialogResult
 
 

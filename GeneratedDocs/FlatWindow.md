@@ -22,7 +22,7 @@ Create a new FlatWindow.
 ### Background
 
 
-Get or set the background brush to use for the caption area (title bar). Use <c>ContentBackground</c> for the content area of the window.
+Get or set the background brush to use for the caption area (title bar). Use ```ContentBackground``` for the content area of the window.
 
 
 ### BorderBrush
@@ -49,6 +49,9 @@ Get or set the brush used for the icons of the caption buttons (in the top-right
 Gets or sets the visibility of the caption buttons (close, maximize, minimize). The actions may still be available via other methods even if the buttons are hidden.
 
 
+**Remarks:**
+Use the ```DisableMinimizeAction``` and ```DisableMaximizeAction``` methods to further prevent the user from being able to minimize or maximize the window. The standard ```ResizeMode``` property works as well.
+
 ### CaptionHeight
 
 
@@ -58,7 +61,7 @@ Get or set the height of the caption (title bar) area of the window. Default is 
 ### CaptionTextBrush
 
 
-Get or set the brush used for the text in the caption area (title bar). This has no effect if <c>ShowTitle</c> is false.
+Get or set the brush used for the text in the caption area (title bar). This has no effect if ```ShowTitle``` is false.
 
 
 ### ColorScheme
@@ -76,13 +79,25 @@ Get or set the brush used for the background of the content area of the window (
 ### ExcludeTopLeftElementFromChrome
 
 
-Get or set if the top-left element should be considered part of the window chrome or not. Set to <c>true</c> to exclude it from the window chrome.
+Get or set if the top-left element should be considered part of the window chrome or not. Set to ```true``` to exclude it from the window chrome.
+
+
+**Remarks:**
+
+This changes the IsHitTestVisibleInChrome property for the top-left element. If set to true, the element can be interacted with.
+If set to false, the element cannot be interacted with, and clicking, dragging, etc. acts as if you're clicking on the window's title bar.
 
 
 ### ExcludeTopRightElementFromChrome
 
 
-Get or set if the top-right element should be considered part of the window chrome or not. Set to <c>true</c> to exclude it from the window chrome.
+Get or set if the top-right element should be considered part of the window chrome or not. Set to ```true``` to exclude it from the window chrome.
+
+
+**Remarks:**
+
+This changes the IsHitTestVisibleInChrome property for the top-right element. If set to true, the element can be interacted with.
+If set to false, the element cannot be interacted with, and clicking, dragging, etc. acts as if you're clicking on the window's title bar.
 
 
 ### HighContrastMode
@@ -106,7 +121,7 @@ Get or set the brush used for the caption area (title bar) when the window isn't
 ### InactiveTextBrush
 
 
-Get or set the brush used for the text in the caption area (title bar) when the window isn't focused/active. This has no effect if <c>ShowTitle</c> is false.
+Get or set the brush used for the text in the caption area (title bar) when the window isn't focused/active. This has no effect if ```ShowTitle``` is false.
 
 
 ### SelectionBrush
