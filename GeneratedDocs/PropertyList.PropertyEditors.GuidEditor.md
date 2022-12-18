@@ -7,13 +7,59 @@ GuidEditor
 SolidShineUi.PropertyList.PropertyEditors.GuidEditor
 ```
 
-Interaction logic for FontFamilyEditor.xaml
+A property editor for editing **System.Guid** editors.
+
+See [IPropertyEditor](PropertyList.IPropertyEditor) for proper documentation.
+
+
+## Constructors
+
+### GuidEditor
+
+
+Create a GuidEditor.
+
+## Properties
+
+### ColorScheme
+
+
+
+### EditorAllowsModifying
+
+
+
+### IsPropertyWritable
+
+
+
+### ParentPropertyList
+
+
+
+### ValidTypes
+
 
 
 ## Methods
+
+### GetFrameworkElement
+
+
+### GetValue
+
 
 ### InitializeComponent
 
 
 InitializeComponent
+
+### LoadValue(object, System.Type)
+
+
+## Events
+
+### ValueChanged
+
+
 

@@ -50,8 +50,9 @@ Get or set the description text to display above the text box. This text should 
 
 
 **Remarks:**
-Try to keep the description to about a sentence long.
+Try to keep the description to about a sentence long. If you do have a lengthier description, you may need to resize the window to make it fit properly.
 Ideally, the overall design of the program should make it apparent what the user should enter into the text box without reading the description.
+However, the description is helpful to remind the user what is being asked of them here, and also to potentially clarify the types of values that are valid or invalid.
 
 ### DialogResult
 

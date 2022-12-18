@@ -7,7 +7,7 @@ IntegerSpinner
 SolidShineUi.IntegerSpinner
 ```
 
-Interaction logic for IntegerSpinner.xaml
+A control for selecting a number, via typing in a number, an arithmetic expression, or using the up and down buttons. Only integer values are allowed.
 
 
 ## Constructors
@@ -28,6 +28,7 @@ Get or set if the spinner should evaluate arithmetic expressions (such as "2+5")
 **Remarks:**
 
 See the **SolidShineUi.ArithmeticParser** class for more info about how expressions are parsed.
+Note that AcceptExpressions is ignored (and expressions not accepted) while **SolidShineUi.IntegerSpinner.DisplayAsHex** is set to true.
 
 
 ### BorderBrush
@@ -70,6 +71,19 @@ Get or set the corner radius to use around the corners of this control. Setting 
 
 
 Get or set the brush used for the background of the buttons when the control is disabled.
+
+
+### DisplayAsHex
+
+
+Get or set whether to show the value as a hexadecimal or decimal value. Note that while DisplayAsHex is set to true, **SolidShineUi.IntegerSpinner.AcceptExpressions** is ignored.
+
+
+**Remarks:**
+
+Certain situations, particularly involving computer representations of data or memory, may benefit more with displaying numbers as hexadecimals rather than decimals.
+With hexadecimals, the letters A-F are allowed along with 0-9, and the number "15" in decimal turns into "F" in hexadecimal. Please view online resources like
+Wikipedia for more details.
 
 
 ### HighlightBrush
@@ -129,10 +143,66 @@ _cs_: The color scheme to apply.
 
 InitializeComponent
 
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
 ### ValidateValue
 
 
 Validate the value and update the UI if needed.
+
+## Fields
+
+### ColorSchemeProperty
+
+
+A dependency property object backing the related ColorScheme property. See **SolidShineUi.IntegerSpinner.ColorScheme** for more details.
+
+
+### ValueProperty
+
+
+A dependency property object backing a related property. See the related property for more details.
+
+
+### StepProperty
+
+
+A dependency property object backing a related property. See the related property for more details.
+
+
+### MinValueProperty
+
+
+A dependency property object backing a related property. See the related property for more details.
+
+
+### MaxValueProperty
+
+
+A dependency property object backing a related property. See the related property for more details.
+
+
+### AcceptExpressionsProperty
+
+
+A dependency property object backing a related property. See the related property for more details.
+
+
+### ShowArrowsProperty
+
+
+A dependency property object backing a related property. See the related property for more details.
+
 
 ## Events
 
@@ -176,5 +246,11 @@ Raised when the CornerRadius property is changed.
 
 
 Raised when the ShowArrows property is changed.
+
+
+### DisplayAsHexChanged
+
+
+Raised when the DisplayAsHex property is changed.
 
 

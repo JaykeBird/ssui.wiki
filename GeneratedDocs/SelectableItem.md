@@ -7,7 +7,8 @@ SelectableItem
 SolidShineUi.SelectableItem
 ```
 
-Interaction logic for SelectableItem.xaml
+A standard selectable control that can be used with a SelectPanel. This has a number of customization options out of the box,
+including being able to set left-aligned and right-aligned text, an image, and also indent the contents to mimic the appearance of a tree view.
 
 
 ## Constructors
@@ -26,7 +27,7 @@ Create a SelectableItem to use with a SelectPanel, with certain properties prese
 
 _text_: The text to display in the item.
 
-_image_: The image to display in the item. (If the image is wider than 16 pixels, you may need to update the ```ImageWidth``` property.) Set to ```null``` to not show an image.
+_image_: The image to display in the item. (If the image is wider than 16 pixels, you may need to update the <c>ImageWidth</c> property.) Set to <c>null</c> to not show an image.
 
 _indent_: The left indent to apply to the item's content. The indent can be used to make an improvised tree view.
 

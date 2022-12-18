@@ -85,6 +85,18 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 **Parameter:**
 _hco_: The high-contrast color scheme to apply.
 
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
 ## Events
 
 ### ColorSchemeChanged

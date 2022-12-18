@@ -29,7 +29,7 @@ Create a SelectableCollectionView, that represents a view of the specified list.
 _collection_: The collection that is represented in this view.
 
 **Exception:**
-_System.ArgumentException_: Thrown if collection is not a generic IList of type <typeparamref name="T" /> (```IList&lt;<typeparamref name="T" />&gt;```).
+_System.ArgumentException_: Thrown if collection is not a generic IList of type <typeparamref name="T" /> (<c>IList&lt;<typeparamref name="T" />&gt;</c>).
 
 ## Properties
 

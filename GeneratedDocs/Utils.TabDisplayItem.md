@@ -125,6 +125,68 @@ _cs_: The color scheme to apply.
 
 InitializeComponent
 
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
+## Fields
+
+### TabBackgroundProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### CanSelectProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### IsDirtyProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### IsSelectedProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### TabItemProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### ShowTabsOnBottomProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### ParentTabControlProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### ColorSchemeProperty
+
+
+A dependency property object backing the related ColorScheme property. See **SolidShineUi.Utils.TabDisplayItem.ColorScheme** for more details.
+
+
 ## Events
 
 ### RequestClose

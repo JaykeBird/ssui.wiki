@@ -7,13 +7,59 @@ PointEditor
 SolidShineUi.PropertyList.PropertyEditors.PointEditor
 ```
 
-Interaction logic for SizeEditor.xaml
+A property editor for editing **System.Windows.Point** objects.
+
+See [IPropertyEditor](PropertyList.IPropertyEditor) for proper documentation.
+
+
+## Constructors
+
+### PointEditor
+
+
+Create a PointEditor.
+
+## Properties
+
+### ColorScheme
+
+
+
+### EditorAllowsModifying
+
+
+
+### IsPropertyWritable
+
+
+
+### ParentPropertyList
+
+
+
+### ValidTypes
+
 
 
 ## Methods
+
+### GetFrameworkElement
+
+
+### GetValue
+
 
 ### InitializeComponent
 
 
 InitializeComponent
+
+### LoadValue(object, System.Type)
+
+
+## Events
+
+### ValueChanged
+
+
 

@@ -148,15 +148,20 @@ A preselected color, good to use for a color scheme. Has hex string FFBE00.
 
 ### Blend(System.Windows.Media.Color, System.Windows.Media.Color, double)
 
-Blends the specified colors together.
+Get a color by blending one color onto another color by a specified amount.
 **Parameters:**
 
-_color_: Color to blend onto the background color.
+_color_: The color to blend onto the background color.
 
-_backColor_: Color to blend the other color onto.
+_backColor_: The color that is the background or base (that is being blended onto).
 
-_amount_: How much of _color_ to keep,
-            “on top of” _backColor_. Must be between 0 and 1.
+_amount_: How much of _color_ to blend onto _backColor_.
+            Must be between 0 and 1: 0 leaves only the back color (new color blended in 0%), 0.5 is a perfect blend between the two colors, and 1 leaves only the new color (blended in 100%).
+
+
+**Remarks:**
+
+The alpha value of the new color will be 255 (opaque). No gamma correction is applied.
 
 
 ### CreateFromArgb(byte, byte, byte, byte)
@@ -185,6 +190,12 @@ _hex_: The hex string. Should have 3, 6, or 8 characters (i.e. "FFF", "FF00FF", 
 
 **Exception:**
 _System.FormatException_: Thrown if the string is not a hex string, or incorrectly formatted (including if the string is not of the length 3, 6, or 8).
+
+**Remarks:**
+
+Note that the expected format for the strings are RGB for 3-character and 6-character strings, and ARGB (with A first) for 8-character strings.
+RGBA strings will be read incorrectly, so verify the format that another location displays/exports hex strings if you're experiencing unexpected results.
+
 
 ### CreateFromHSV(double, double, double)
 
@@ -217,7 +228,7 @@ _b_: The blue value of the color.
 ### GetHexString(System.Windows.Media.Color)
 
 
-Get a hex triplet string for this color. Does not include the hash symbol.
+Get a hex triplet string for this color. Does not include the hash symbol, nor the alpha value.
 
 ### GetInversion(System.Windows.Media.Color)
 
@@ -241,7 +252,7 @@ Make sure to enter the name as it appears in the class ```System.Windows.Media.C
 ### ToBrush(System.Windows.Media.Color)
 
 
-Get a SolidColorBrush for this color.
+Get a new SolidColorBrush with this color.
 
 ### ToHexString(System.Windows.Media.Color)
 

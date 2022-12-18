@@ -57,7 +57,7 @@ Calls the native Windows method to disable the Minimize and Maximize actions (vi
 Get a handle to the display context, either for a certain window or for the entire screen. This can be used to directly draw or get visual info for that particular context.
 
 **Parameter:**
-_hwnd_: The pointer to the item you want the display context for. Use ```IntPtr.Zero``` for the entire screen, or a window handle for that window.
+_hwnd_: The pointer to the item you want the display context for. Use <c>IntPtr.Zero</c> for the entire screen, or a window handle for that window.
 
 ### GetLargeIcon(string)
 

@@ -195,6 +195,98 @@ _preview_: Determine if the PreviewQueryContinueDrag event should be raised, rat
 **Remarks:**
 See the remarks for **SolidShineUi.TabItem.RaiseDragEvent(System.String,System.Windows.DragEventArgs)** for more information.
 
+## Fields
+
+### TitleProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### IsDirtyProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### DisplayDirtyStateProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### CanCloseProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### ShowIconProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### CanSelectProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### IconProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### TabBackgroundProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### ContentProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### PaddingProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### VisibilityProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### TabContextMenuProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### AllowDropProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### ToolTipProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### ExtraTabElementProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
 ## Events
 
 ### TitleChanged
@@ -308,39 +400,39 @@ Raised while a drag-and-drop action is occurring, allowing the drag-and-drop to 
 ### PreviewDragEnter
 
 
-Raised when data is dragged into this TabItem. This is a tunneling version of the **E:SolidShineUi.TabItem.DragEnter** event.
+Raised when data is dragged into this TabItem. This is a tunneling version of the **SolidShineUi.TabItem.DragEnter** event.
 
 
 ### PreviewDragOver
 
 
-Raised when data is dragged within this TabItem. This is a tunneling version of the **E:SolidShineUi.TabItem.DragOver** event.
+Raised when data is dragged within this TabItem. This is a tunneling version of the **SolidShineUi.TabItem.DragOver** event.
 
 
 ### PreviewDragLeave
 
 
-Raised when data is dragged out of this TabItem, without being dropped. This is a tunneling version of the **E:SolidShineUi.TabItem.DragLeave** event.
+Raised when data is dragged out of this TabItem, without being dropped. This is a tunneling version of the **SolidShineUi.TabItem.DragLeave** event.
 
 
 ### PreviewDrop
 
 
-Raised when data is dropped within this TabItem. This is a tunneling version of the **E:SolidShineUi.TabItem.Drop** event.
+Raised when data is dropped within this TabItem. This is a tunneling version of the **SolidShineUi.TabItem.Drop** event.
 
 
 ### PreviewGiveFeedback
 
 
 Raised while a drag-and-drop action is occurring, allowing feedback to be provided to the user and the drop target.
-This is a tunneling version of the **E:SolidShineUi.TabItem.GiveFeedback** event.
+This is a tunneling version of the **SolidShineUi.TabItem.GiveFeedback** event.
 
 
 ### PreviewQueryContinueDrag
 
 
 Raised while a drag-and-drop action is occurring, allowing the drag-and-drop to be cancelled in certain situations.
-This is a tunneling version of the **E:SolidShineUi.TabItem.QueryContinueDrag** event.
+This is a tunneling version of the **SolidShineUi.TabItem.QueryContinueDrag** event.
 
 
 ### ToolTipChanged

@@ -12,12 +12,14 @@ The event arguments for the PropertyEditorValueChanged event, which takes place 
 
 ## Constructors
 
-### PropertyEditorValueChangedEventArgs(object, string, System.Reflection.PropertyInfo)
+### PropertyEditorValueChangedEventArgs(object, object, string, System.Reflection.PropertyInfo)
 
 
 Create a PropertyEditorValueChangedEventArgs.
 
 **Parameters:**
+
+_oldValue_: The old value of the property being changed.
 
 _newValue_: The new value of the property being changed.
 
@@ -45,6 +47,12 @@ Get or set what the value of the property is after a failure to change the prope
 
 
 Get the new value to apply to this property.
+
+
+### OldValue
+
+
+Get the old value of the property. Note that this may not always be set.
 
 
 ### PropertyInfo

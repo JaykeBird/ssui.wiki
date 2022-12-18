@@ -75,6 +75,18 @@ Get or set the selected value on the vertical (Y) axis.
 This is how far from the top of the control that the selector is, on a relative scale from ```0.0``` to ```1.0```.
 
 
+### SelectedPoint
+
+
+Get or set the selected point, on both the X and Y axes.
+This is how far the selector is from the top-left corner of the control, on a relative scale from ```0.0``` to ```1.0``` in both axes.
+
+
+**Remarks:**
+
+When setting this property, the event SelectedPositionChanged will fire twice: once after the width (X) is changed, and once after the height (Y) is changed.
+
+
 ### SelectedWidth
 
 
@@ -140,6 +152,78 @@ _cs_: The color scheme to apply.
 
 
 InitializeComponent
+
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
+### OnKeyboardFocusHighlightBrushChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when a property of an object has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
+### OnSnapLineBrushChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when a property of an object has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
+### UpdateKeyboardFocusHighlightBrush
+
+
+An internal method to use for updating the brush when this control has keyboard focus.
+
+### UpdateSnapLineBrush
+
+
+Updates the visuals of the snap lines in the control to match the SnapLineBrush property.
+
+## Fields
+
+### ColorSchemeProperty
+
+
+A dependency property object backing the related ColorScheme property. See **SolidShineUi.Utils.RelativePositionSelect.ColorScheme** for more details.
+
+
+### SnapToSnapLinesProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### SnapDistanceProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### KeyMoveStepProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
 
 ## Events
 

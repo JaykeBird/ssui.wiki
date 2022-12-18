@@ -109,7 +109,7 @@ Change the text used to filter the list of properties. Applying a filter text wi
 
 **Parameter:**
 _filter_: 
-            The filter text to apply. Use ```null``` or an empty string to not apply a filter. Start the string with "@" to only filter by property name only (not name or type).
+            The filter text to apply. Use <c>null</c> or an empty string to not apply a filter. Start the string with "@" to only filter by property name only (not name or type).
             
 
 ### GetCurrentlyLoadedObject
@@ -134,6 +134,18 @@ _o_: The object to load and observe.
 
 Note that if the object has a property called "Name", that name will be displayed at the top of the ExperimentalPropertyList control.
 If this object doesn't have a Name property, or you want to set a different name, please use the **SolidShineUi.PropertyList.ExperimentalPropertyList.ObjectDisplayName** property.
+
+
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
 
 
 ### RegisterEditor(System.Type, System.Type)
@@ -165,7 +177,7 @@ Reload the properties and values from the currently observed object.
 Unregister the editor for a certain type.
 
 **Parameter:**
-_type_: The property type to unregister the editor of. (For example, enter in ```typeof(string)```, not ```typeof(StringEditor)```).
+_type_: The property type to unregister the editor of. (For example, enter in <c>typeof(string)</c>, not <c>typeof(StringEditor)</c>).
 
 ## Fields
 

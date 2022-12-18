@@ -184,6 +184,18 @@ you'll want to update the CaptionDisplayType to remove the physical buttons.
 Calls the native Windows method to disable the Minimize action (via the right-click menu and the like). For **SolidShineUi.FlatWindow**,
 you'll want to update the CaptionDisplayType to remove the physical button.
 
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
 ## Events
 
 ### ColorSchemeChanged

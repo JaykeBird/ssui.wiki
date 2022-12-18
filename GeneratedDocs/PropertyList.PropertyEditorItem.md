@@ -56,6 +56,12 @@ Get or set the name of the property being shown.
 Get or set the type of the property being shown.
 
 
+### PropertyTypeText
+
+
+Get or set the type of the property being shown, in a more user-friendly textual format.
+
+
 ### PropertyValue
 
 

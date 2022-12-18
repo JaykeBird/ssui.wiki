@@ -9,6 +9,8 @@ SolidShineUi.PropertyList.PropertyEditors.ListEditor
 
 An editor for viewing and editing lists
 
+See [IPropertyEditor](PropertyList.IPropertyEditor) for proper documentation.
+
 
 ## Constructors
 
@@ -54,6 +56,11 @@ InitializeComponent
 
 ### LoadValue(object, System.Type)
 
+
+### OpenListDialog
+
+
+Open the ListEditorDialog, with the contents being the list of this property.
 
 ## Events
 

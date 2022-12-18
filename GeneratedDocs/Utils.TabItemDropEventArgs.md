@@ -31,13 +31,19 @@ _before_: Determine whether to drop the _droppedTabItem_ before or after the _so
 ### Before
 
 
-Get whether the dropped TabItem should be put before or after the source TabItem.
+Get whether the dropped TabItem should be put before or after the source TabItem. (Please use **SolidShineUi.Utils.TabItemDropEventArgs.PlaceBefore** instead, as this property will be removed in the future.)
 
 
 ### DroppedTabItem
 
 
 Get the TabItem that is being dropped.
+
+
+### PlaceBefore
+
+
+Get whether the dropped TabItem should be put before or after the source TabItem.
 
 
 ### SourceTabItem

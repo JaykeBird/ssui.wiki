@@ -33,7 +33,7 @@ Load an icon from SolidShineUi's internal icon list.
 
 _iconName_: The name of the icon.
 
-_colorVariation_: The color variation to use: ```"Color"```, ```"Black"```, or ```"White"```.
+_colorVariation_: The color variation to use: <c>"Color"</c>, <c>"Black"</c>, or <c>"White"</c>.
 
 
 ## Fields

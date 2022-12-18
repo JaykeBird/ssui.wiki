@@ -7,13 +7,59 @@ IntegerEditor
 SolidShineUi.PropertyList.PropertyEditors.IntegerEditor
 ```
 
-Interaction logic for IntegerEditor.xaml
+A property editor for **System.Int32**, **System.Int16**, and **System.Byte** types.
+
+See [IPropertyEditor](PropertyList.IPropertyEditor) for proper documentation.
+
+
+## Constructors
+
+### IntegerEditor
+
+
+Create an IntegerEditor.
+
+## Properties
+
+### ColorScheme
+
+
+
+### EditorAllowsModifying
+
+
+
+### IsPropertyWritable
+
+
+
+### ParentPropertyList
+
+
+
+### ValidTypes
+
 
 
 ## Methods
+
+### GetFrameworkElement
+
+
+### GetValue
+
 
 ### InitializeComponent
 
 
 InitializeComponent
+
+### LoadValue(object, System.Type)
+
+
+## Events
+
+### ValueChanged
+
+
 

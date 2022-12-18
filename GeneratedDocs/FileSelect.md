@@ -120,6 +120,17 @@ Get or set the file filter used when selecting files. Use semicolons (;) to sepa
 If the filter is changed after files have been selected, the existing selected files are not re-run against the new filter. This only applies to files added in afterwards.
 
 
+### FileListPadding
+
+
+Get or set the padding to put around the file list portion of the control (the portion that actually has the files listed).
+
+
+**Remarks:**
+
+This can be used to add some space between the Browse button and the list of files, in situations where the two in contact may lead to undesirable results.
+
+
 ### HorizontalScrollBarVisibility
 
 
@@ -187,7 +198,19 @@ Check if a file matches against a collection of filters.
 
 _file_: The file path to check.
 
-_filters_: The filters to check against. If using the FileFilter property, split the string via the ```Split``` function, splitting with the ";" delimiter.
+_filters_: The filters to check against. If using the FileFilter property, split the string via the <c>Split</c> function, splitting with the ";" delimiter.
+
+
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
 
 
 ### OpenContainingFoldersOfSelectedFiles
@@ -234,6 +257,12 @@ _file_: The full path to the file.
 If there is no file at the specified path, it is not selected.
 
 ## Fields
+
+### ColorSchemeProperty
+
+
+A dependency property object backing the related ColorScheme property. See **SolidShineUi.FileSelect.ColorScheme** for more details.
+
 
 ### BrowseForFile
 

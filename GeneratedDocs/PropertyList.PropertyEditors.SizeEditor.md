@@ -7,13 +7,59 @@ SizeEditor
 SolidShineUi.PropertyList.PropertyEditors.SizeEditor
 ```
 
-Interaction logic for SizeEditor.xaml
+A property editor for editing **System.Windows.Size** objects.
+
+See [IPropertyEditor](PropertyList.IPropertyEditor) for proper documentation.
+
+
+## Constructors
+
+### SizeEditor
+
+
+Create a SizeEditor.
+
+## Properties
+
+### ColorScheme
+
+
+
+### EditorAllowsModifying
+
+
+
+### IsPropertyWritable
+
+
+
+### ParentPropertyList
+
+
+
+### ValidTypes
+
 
 
 ## Methods
+
+### GetFrameworkElement
+
+
+### GetValue
+
 
 ### InitializeComponent
 
 
 InitializeComponent
+
+### LoadValue(object, System.Type)
+
+
+## Events
+
+### ValueChanged
+
+
 

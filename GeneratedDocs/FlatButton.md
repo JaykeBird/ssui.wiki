@@ -161,10 +161,10 @@ Apply a color scheme to this control, and set some other optional appearance set
 
 _cs_: The color scheme to apply
 
-_transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the ```TransparentBack``` property.
+_transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the <c>TransparentBack</c> property.
 
 _useAccentColors_: Set if accent colors should be used for this button, rather than the main color scheme colors.
-            This can also be achieved with the ```UseAccentColors``` property.
+            This can also be achieved with the <c>UseAccentColors</c> property.
             
 
 
@@ -177,7 +177,7 @@ Apply a color scheme to this control. The color scheme can quickly apply a whole
 
 _hco_: The high-contrast color scheme to apply.
 
-_transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the ```TransparentBack``` property.
+_transparentBack_: Set if the button should have no background when not focused or highlighted. This can also be achieved with the <c>TransparentBack</c> property.
 
 
 ### DoClick
@@ -197,6 +197,54 @@ _obj_: The Flatbutton to get the property value from.
 
 
 Defines the actions the button performs when it is clicked.
+
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
+### OnIsSelectedChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when a property of an object has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
+### OnTransparentBackChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when a property of an object has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
+### OnUseAccentColorsChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when a property of an object has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
 
 ### SetIsMouseDown(System.Windows.DependencyObject, bool)
 

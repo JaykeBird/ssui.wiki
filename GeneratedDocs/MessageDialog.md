@@ -100,6 +100,18 @@ _hco_: The high-contast color scheme to apply.
 
 InitializeComponent
 
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
 ### ShowDialog
 
 
@@ -114,11 +126,11 @@ Display this message dialog.
 
 _message_: The message to display.
 
-_colorScheme_: The color scheme to use with the dialog. Use ```null``` if already set via property.
+_colorScheme_: The color scheme to use with the dialog. Use <c>null</c> if already set via property.
 
-_owner_: The owner window of this dialog. Use ```null``` if already set via property.
+_owner_: The owner window of this dialog. Use <c>null</c> if already set via property.
 
-_title_: The window title for this dialog. Use ```null``` if already set via property.
+_title_: The window title for this dialog. Use <c>null</c> if already set via property.
 
 _buttonDisplay_: Determine how many buttons should be displayed at the bottom of the dialog, either [OK], [OK] and [Cancel], or [OK] [Discard] and [Cancel].
 
@@ -126,11 +138,11 @@ _image_: The image to display with this dialog.
 
 _defaultButton_: The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK)
 
-_customOkButtonText_: The text to use in the OK button. Use ```null``` if already set via property.
+_customOkButtonText_: The text to use in the OK button. Use <c>null</c> if already set via property.
 
-_customCancelButtonText_: The text to use in the Cancel button. Use ```null``` if already set via property.
+_customCancelButtonText_: The text to use in the Cancel button. Use <c>null</c> if already set via property.
 
-_customDiscardButtonText_: The text to use in the Discard button. Use ```null``` if already set via property.
+_customDiscardButtonText_: The text to use in the Discard button. Use <c>null</c> if already set via property.
 
 _extraButton1Text_: The text to use in the first extra button. If this is set to a null or empty string, this button will not be displayed.
 
@@ -150,11 +162,11 @@ Display this message dialog. This is an obsolete method, please use one of the o
 
 _message_: The message to display.
 
-_colorScheme_: The color scheme to use with the dialog. Use ```null``` if already set via property.
+_colorScheme_: The color scheme to use with the dialog. Use <c>null</c> if already set via property.
 
-_owner_: The owner window of this dialog. Use ```null``` if already set via property.
+_owner_: The owner window of this dialog. Use <c>null</c> if already set via property.
 
-_title_: The window title for this dialog. Use ```null``` if already set via property.
+_title_: The window title for this dialog. Use <c>null</c> if already set via property.
 
 _showTwoBottomButtons_: Determine if one or two buttons should be shown (either [OK], or [OK] and [Cancel]). If false, only OK button is displayed.
 
@@ -162,9 +174,9 @@ _image_: The image to display with this dialog.
 
 _defaultButton_: The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK)
 
-_customOkButtonText_: The text to use in the OK button. Use ```null``` if already set via property.
+_customOkButtonText_: The text to use in the OK button. Use <c>null</c> if already set via property.
 
-_customCancelButtonText_: The text to use in the Cancel button. Use ```null``` if already set via property.
+_customCancelButtonText_: The text to use in the Cancel button. Use <c>null</c> if already set via property.
 
 _extraButton1Text_: The text to use in the first extra button. If this is set to a null or empty string, this button will not be displayed.
 

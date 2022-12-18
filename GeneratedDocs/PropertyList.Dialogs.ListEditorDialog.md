@@ -77,3 +77,17 @@ _enumerableType_: The type of items being contained in this IEnumerable.
 _editor_: The editor type for the type of the items in the IEnumerable, if there is any
 
 
+## Fields
+
+### baseType
+
+the type of the items contained in the list (i.e. a ```List&lt;string&gt;``` has a baseType ```string```)
+
+### editorType
+
+the type of the IPropertyEditor, if there is one, to use with this list
+
+### parentList
+
+the parent PropertyList control
+

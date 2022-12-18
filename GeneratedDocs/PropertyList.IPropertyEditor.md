@@ -21,7 +21,7 @@ Set the ColorScheme, to set the visual appearance of the control.
 
 **Remarks:**
 
-This is a setter-only property in the interface as a getter is never needed. Implementers can implement a getter for this property if needed.
+This is a setter-only property in the interface as a getter is never needed. Implementers can add a getter for this property if needed.
 
 
 ### EditorAllowsModifying
@@ -75,7 +75,7 @@ Load in the value of a property.
 
 _value_: The value to load.
 
-_type_: The type of the value being loaded.
+_type_: The type of the property; this may not exactly match the type of the value itself, but the value's type will always implement this type.
 
 
 ## Events

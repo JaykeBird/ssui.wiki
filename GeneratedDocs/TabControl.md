@@ -25,6 +25,11 @@ Create a TabControl.
 Get or set if tabs can be dragged and dropped.
 
 
+**Remarks:**
+
+Note that dragging and dropping tabs between TabControls is not currently supported.
+
+
 ### ColorScheme
 
 
@@ -40,7 +45,7 @@ Get the tab currently selected. Use ```Items.Select()``` to select another tab.
 ### HorizontalTabBarHeight
 
 
-Get or set if the tab bar should be shown at the bottom of the control, rather than the top.
+Get or set the height of the horizontal tab bar. The default value is 24.
 
 
 ### Items
@@ -79,6 +84,22 @@ Get the tab currently selected. Use ```Items.Select()``` to select another tab.
 Get or set the action to take when the currently selected tab is closed.
 
 
+**Remarks:**
+
+Clearing the selection (via ```Items.ClearSelection``` or other methods) will trigger this action as well, meaning the TabControl will attempt to select another tab if
+this action is not ```SelectNothing```. If you need to clear the selection, you'll need to set this property to ```SelectNothing``` first, clear the selection, and then reset
+this to whatever value you had previously (by default, the value is ```SelectTabToLeft```).
+
+
+When a tab that isn't currently the selected tab is closed, that is not affected with this property.
+
+
+### SelectedTabContent
+
+
+Get the currently shown content in the main part of the control. This is the content of the currently selected tab.
+
+
 ### SelectFirstTabOnLoad
 
 
@@ -88,7 +109,7 @@ Get or set if the first tab should be selected right away when the control is lo
 ### ShowTabListMenu
 
 
-Get or set if a tab list menu should be shown on the far-right edge of the control's tab bar, listing all the open tabs. This mimics a similar menu in Visual Studio.
+Get or set if a tab list menu should be shown on the far-right edge of the control's tab bar, listing all the open tabs. This mimics a similar menu found in Visual Studio.
 
 
 ### ShowTabsOnBottom
@@ -124,8 +145,28 @@ _tab_: The tab to close.
 **Remarks:**
 
 If _tab_ is not in this TabControl, or if the tab closing is cancelled via the TabClosing event, then nothing will happen.
-This does not take the _tab_'s CanClose property into account; the tab will be closed regardless.
+This does not take the _tab_'s ```CanClose``` property into account; the tab will be closed regardless.
 
+
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
+### PrepareCloseTab(SolidShineUi.TabItem)
+
+
+Set up the process to close a tab. This function does not actually close the tab.
+
+**Parameter:**
+_tab_: The tab to close.
 
 ### SetupTabDisplay(SolidShineUi.Utils.TabDisplayItem)
 
@@ -138,6 +179,18 @@ _tdi_: The TabDisplayItem to set up.
 
 ## Fields
 
+### SelectedTabProperty
+
+
+A dependency property object backing a related property. See the related property for more details.
+
+
+### SelectedTabContentProperty
+
+
+A dependency property object backing a related property. See the related property for more details.
+
+
 ### CloseCurrentTab
 
 A WPF command that when executed, will close the currently open tab.
@@ -149,6 +202,12 @@ A WPF command that when executed, will close a specific tab on this TabControl.
 ### SwitchToTab
 
 A WPF command that when executed, will select and display a specific tab on this TabControl.
+
+### ColorSchemeProperty
+
+
+A dependency property object backing the related ColorScheme property. See **SolidShineUi.TabControl.ColorScheme** for more details.
+
 
 ### TabBarScrollCommand
 

@@ -7,13 +7,59 @@ BooleanEditor
 SolidShineUi.PropertyList.PropertyEditors.BooleanEditor
 ```
 
-Interaction logic for BooleanEditor.xaml
+A property editor for editing **System.Boolean** objects.
+
+See [IPropertyEditor](PropertyList.IPropertyEditor) for proper documentation.
+
+
+## Constructors
+
+### BooleanEditor
+
+
+Create a new BooleanEditor.
+
+## Properties
+
+### ColorScheme
+
+
+
+### EditorAllowsModifying
+
+
+
+### IsPropertyWritable
+
+
+
+### ParentPropertyList
+
+
+
+### ValidTypes
+
 
 
 ## Methods
+
+### GetFrameworkElement
+
+
+### GetValue
+
 
 ### InitializeComponent
 
 
 InitializeComponent
+
+### LoadValue(object, System.Type)
+
+
+## Events
+
+### ValueChanged
+
+
 

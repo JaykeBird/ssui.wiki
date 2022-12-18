@@ -291,6 +291,18 @@ This function does not operate if the ItemsSource is set to a different collecti
 
 Move the currently selected items up by one in the list.
 
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
+
 ### RemoveAt(int)
 
 

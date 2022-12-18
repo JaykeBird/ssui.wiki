@@ -139,7 +139,7 @@ Perform a click programattically. The checkbox responds the same way as if it wa
 ### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
 
 
-Perform an action when a property of an object has changed. Primarily used internally.
+Perform an action when the ColorScheme property has changed. Primarily used internally.
 
 **Parameters:**
 
@@ -170,6 +170,24 @@ _rightClick_: Determine whether this should be treated as a right click (which u
 
 
 The command that activates when the box of the checkbox itself has been clicked.
+
+
+### ColorSchemeProperty
+
+
+A dependency property object backing the related ColorScheme property. See **SolidShineUi.CheckBox.ColorScheme** for more details.
+
+
+### TriStateClickProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
+
+
+### OnlyAllowCheckBoxClickProperty
+
+
+A dependency property object backing the related property. See the property itself for more details.
 
 
 ## Events

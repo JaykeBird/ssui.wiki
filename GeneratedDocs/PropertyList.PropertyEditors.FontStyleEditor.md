@@ -7,13 +7,58 @@ FontStyleEditor
 SolidShineUi.PropertyList.PropertyEditors.FontStyleEditor
 ```
 
-Interaction logic for FontStyleEditor.xaml
+A property editor for **System.Windows.FontStyle** objects.
+
+See [IPropertyEditor](PropertyList.IPropertyEditor) for proper documentation.
+
+## Constructors
+
+### FontStyleEditor
+
+
+Create a FontStyleEditor.
+
+## Properties
+
+### ColorScheme
+
+
+
+### EditorAllowsModifying
+
+
+
+### IsPropertyWritable
+
+
+
+### ParentPropertyList
+
+
+
+### ValidTypes
+
 
 
 ## Methods
+
+### GetFrameworkElement
+
+
+### GetValue
+
 
 ### InitializeComponent
 
 
 InitializeComponent
+
+### LoadValue(object, System.Type)
+
+
+## Events
+
+### ValueChanged
+
+
 

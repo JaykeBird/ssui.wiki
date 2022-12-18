@@ -7,7 +7,7 @@ DoubleSpinner
 SolidShineUi.DoubleSpinner
 ```
 
-A control for selecting a number, via typing in a number or using the up and down buttons.
+A control for selecting a number, via typing in a number, an arithmetic expression, or using the up and down buttons.
 
 
 ## Constructors
@@ -134,6 +134,18 @@ _cs_: The color scheme to apply.
 
 
 InitializeComponent
+
+### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
+
+
+Perform an action when the ColorScheme property has changed. Primarily used internally.
+
+**Parameters:**
+
+_d_: The object containing the property that changed.
+
+_e_: Event arguments about the property change.
+
 
 ### ValidateValue
 
