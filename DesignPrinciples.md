@@ -1,11 +1,9 @@
 SSUI Design Principles
 ======================
 
-Thus document outlines the design principles for SSUI's controls. This should be the guiding document when wanting to create new controls for the project, as well as wanting to make visual modifications to existing controls.
+This document outlines the design principles for SSUI's controls. This should be the guiding document when wanting to create new controls for the project, as well as wanting to make visual modifications to existing controls. This combines a previously-internal design document with additional previously-unwritten rules and practices. Thus far, this is my most comprehensive document about how to design and develop for SSUI.
 
-This document combines a previously-internal design document with additional previously-unwritten rules and practices. Thus far, this is my most comprehensive document about how to design and develop for SSUI.
-
-Please reach out to me if you have any questions.
+Please reach out to me (JaykeBird) if you have any questions.
 
 ## Terminology / Goals ##
 
