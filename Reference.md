@@ -2,6 +2,8 @@
 
 This page contains a list of all classes in the Solid Shine UI library. Select an item below to learn more about that particular class.
 
+(Note that all of these class files are auto-generated; hand-typed pages and documents will be available from the [Home](Home) page.)
+
 ## SolidShineUi namespace
 
 * [ArithmeticParser](ArithmeticParser)

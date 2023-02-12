@@ -5,6 +5,7 @@ Note that for right now, there's still more work to be done, but a lot of docume
 ## Articles / Introductions
 
 [Adding Keyboard Shortcut support to an app](KeyboardSupport)
+[Customizing the FlatWindow](CustomizingFlatWindow)
 
 ## Reference
 
