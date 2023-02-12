@@ -1,3 +1,6 @@
+Customizing the FlatWindow's Appearance
+=======================================
+
 The [FlatWindow](FlatWindow) class is Solid Shine UI's replacement for the standard WPF window. While you can still use all other aspects of Solid Shine UI while not using the FlatWindow, the FlatWindow integrates well with the other controls and can help with providing a consistent UI. FlatWindow also adds some customization features to allow you to modify how the title bar is rendered.
 
 This page will focus on the properties that are available for FlatWindow and how to use them to customize aspects of the window and title bar.
