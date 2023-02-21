@@ -48,7 +48,7 @@ SolidShineUi.FlatWindow --> SolidShineUi.Utils.MultilineStringInputDialog
  - `IComponentConnector`
  - [
 `FlatWindow`
-](./GeneratedDocs/FlatWindow)
+](FlatWindow)
 
 ### Constructors
 #### MultilineStringInputDialog [1/3]
@@ -65,7 +65,7 @@ public MultilineStringInputDialog(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to use for the window. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to use for the window. |
 
 ##### Summary
 Create a StringInputDialog with a color scheme.
@@ -77,7 +77,7 @@ public MultilineStringInputDialog(ColorScheme cs, string title, string desc, str
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to use for the window. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to use for the window. |
 | `string` | title | The title of the window. |
 | `string` | desc | The description to give to the user. |
 | `string` | value | The value to place in the text box. By default, the text box is empty. |

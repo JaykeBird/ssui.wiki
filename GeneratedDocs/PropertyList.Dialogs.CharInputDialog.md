@@ -49,7 +49,7 @@ SolidShineUi.FlatWindow --> SolidShineUi.PropertyList.Dialogs.CharInputDialog
  - `IComponentConnector`
  - [
 `FlatWindow`
-](./GeneratedDocs/FlatWindow)
+](FlatWindow)
 
 ### Constructors
 #### CharInputDialog [1/4]
@@ -66,7 +66,7 @@ public CharInputDialog(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to use for the window. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to use for the window. |
 
 ##### Summary
 Create a CharInputDialog with a color scheme.
@@ -78,7 +78,7 @@ public CharInputDialog(ColorScheme cs, char value)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to use for the window. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to use for the window. |
 | `char` | value | The value to preload into this dialog. The user is able to change the value though. |
 
 ##### Summary
@@ -91,7 +91,7 @@ public CharInputDialog(ColorScheme cs, Rune value)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to use for the window. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to use for the window. |
 | `Rune` | value | The value to preload into this dialog. The user is able to change the value though. |
 
 ##### Summary

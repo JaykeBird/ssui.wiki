@@ -25,7 +25,7 @@ SolidShineUi.SelectableUserControl --> SolidShineUi.SelectableItem
 | --- | --- | --- |
 | `bool` | [`AllowTextEditing`](#allowtextediting)<br>Get or set whether the user should be allowed to edit the text in the Text property. If enabled, a text box will appear when the user clicks on the text. | `get, set` |
 | `bool` | [`AutoShowImageOnSourceSet`](#autoshowimageonsourceset)<br>Get or set whether the `ShowImage` property should be updated when the `ImageSource` property is set. Default is true. | `get, set` |
-| [`CheckState`](./GeneratedDocs/CheckState) | [`CheckboxState`](#checkboxstate)<br>Get or set the state of the checkbox. The checkbox is only shown if [SelectableItem](SelectableItem).[ShowCheckbox](#showcheckbox) is set to true. | `get, set` |
+| [`CheckState`](CheckState) | [`CheckboxState`](#checkboxstate)<br>Get or set the state of the checkbox. The checkbox is only shown if [SelectableItem](SelectableItem).[ShowCheckbox](#showcheckbox) is set to true. | `get, set` |
 | `ImageSource` | [`ImageSource`](#imagesource)<br>Get or set the source for the image to show on the left side of the item. If set, the item automatically displays the image (unless `AutoShowImageOnSourceSet` is set to false). | `get, set` |
 | `double` | [`ImageWidth`](#imagewidth)<br>Get or set the width to afford to the image. By default, the width is set to 16, but larger images will require the width to be set higher. | `get, set` |
 | `double` | [`Indent`](#indent)<br>Get or set the left indent to apply to the item's content. This can be used to make an improvised tree view. | `get, set` |
@@ -50,7 +50,7 @@ SolidShineUi.SelectableUserControl --> SolidShineUi.SelectableItem
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
 | `void` | [`CancelEdit`](#canceledit)()<br>Cancel the user's edit to the text and exits the text editing view (if in the view). This can be called at any time. |
 | `void` | [`ConfirmEdit`](#confirmedit)()<br>Confirm the user's edit to the text, as changed via the text editing view. Also exits the text editing view. This can only be called when in the text editing view. |
 | `void` | [`DisplayEditText`](#displayedittext)()<br>Display the text editing view to the user. This is the same as the user clicking on the text while `AllowTextEditing` is set to true. |
@@ -66,7 +66,7 @@ SolidShineUi.SelectableUserControl --> SolidShineUi.SelectableItem
  - `IComponentConnector`
  - [
 `SelectableUserControl`
-](./GeneratedDocs/SelectableUserControl)
+](SelectableUserControl)
 
 ### Constructors
 #### SelectableItem [1/3]
@@ -110,7 +110,7 @@ public override void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.

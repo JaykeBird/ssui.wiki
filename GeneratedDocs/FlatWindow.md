@@ -32,7 +32,7 @@ System.Windows.Window --> SolidShineUi.FlatWindow
 | `CaptionType` | [`CaptionDisplayType`](#captiondisplaytype)<br>Gets or sets the visibility of the caption buttons (close, maximize, minimize). The actions may still be available via other methods even if the buttons are hidden. | `get, set` |
 | `int` | [`CaptionHeight`](#captionheight)<br>Get or set the height of the caption (title bar) area of the window. Default is 29. | `get, set` |
 | `Brush` | [`CaptionTextBrush`](#captiontextbrush)<br>Get or set the brush used for the text in the caption area (title bar). This has no effect if `ShowTitle` is false. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to the window. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to the window. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
 | `Brush` | [`ContentBackground`](#contentbackground)<br>Get or set the brush used for the background of the content area of the window (where most content and controls are displayed). | `get, set` |
 | `bool` | [`ExcludeTopLeftElementFromChrome`](#excludetopleftelementfromchrome)<br>Get or set if the top-left element should be considered part of the window chrome or not. Set to `true` to exclude it from the window chrome. | `get, set` |
 | `bool` | [`ExcludeTopRightElementFromChrome`](#excludetoprightelementfromchrome)<br>Get or set if the top-right element should be considered part of the window chrome or not. Set to `true` to exclude it from the window chrome. | `get, set` |
@@ -114,7 +114,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -126,7 +126,7 @@ public void ApplyColorScheme(HighContrastOption hco)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`HighContrastOption`](./GeneratedDocs/HighContrastOption) | hco | The high-contrast color scheme to apply. |
+| [`HighContrastOption`](HighContrastOption) | hco | The high-contrast color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.

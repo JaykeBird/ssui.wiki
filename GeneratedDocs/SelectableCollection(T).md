@@ -62,7 +62,7 @@ Represents a dynamic data collection, which provides notifications as items are 
 | `T` | The type of elements in the collection. |  |
 
 ### Inheritance
- - [`ISelectableCollectionSource`](./GeneratedDocs/ISelectableCollectionSourceT)&lt;`T`&gt;
+ - [`ISelectableCollectionSource`](ISelectableCollectionSourceT)&lt;`T`&gt;
  - `ObservableCollection`&lt;`T`&gt;
 
 ### Constructors
@@ -271,7 +271,7 @@ where T :
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`ItemRemovingEventArgs`](./GeneratedDocs/ItemRemovingEventArgsT)&lt;`T`&gt; | e |   |
+| [`ItemRemovingEventArgs`](ItemRemovingEventArgsT)&lt;`T`&gt; | e |   |
 
 #### ItemAddingEventHandler
 ```csharp
@@ -282,6 +282,6 @@ where T :
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`ItemAddingEventArgs`](./GeneratedDocs/ItemAddingEventArgsT)&lt;`T`&gt; | e |   |
+| [`ItemAddingEventArgs`](ItemAddingEventArgsT)&lt;`T`&gt; | e |   |
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

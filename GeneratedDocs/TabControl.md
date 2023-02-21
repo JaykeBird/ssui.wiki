@@ -3,7 +3,7 @@
 # TabControl `class`
 
 ## Description
-A control that can house multiple controls under a number of tabs. Each tab has a title, icon, and close button (see [TabItem](./GeneratedDocs/TabItem) ).
+A control that can house multiple controls under a number of tabs. Each tab has a title, icon, and close button (see [TabItem](TabItem) ).
 
 ## Diagram
 ```mermaid
@@ -25,16 +25,16 @@ System.Windows.Controls.Control --> SolidShineUi.TabControl
 | Type | Name | Methods |
 | --- | --- | --- |
 | `bool` | [`AllowTabDragDrop`](#allowtabdragdrop)<br>Get or set if tabs can be dragged and dropped. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to the control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
-| [`TabItem`](./GeneratedDocs/TabItem) | [`CurrentTab`](#currenttab)<br>Get the tab currently selected. Use `Items.Select()` to select another tab. | `get` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to the control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
+| [`TabItem`](TabItem) | [`CurrentTab`](#currenttab)<br>Get the tab currently selected. Use `Items.Select()` to select another tab. | `get` |
 | `double` | [`HorizontalTabBarHeight`](#horizontaltabbarheight)<br>Get or set the height of the horizontal tab bar. The default value is 24. | `get, set` |
-| [`SelectableCollection`](./GeneratedDocs/SelectableCollectionT)&lt;[`TabItem`](./GeneratedDocs/TabItem)&gt; | [`Items`](#items)<br>Get or set the list of tabs in this TabControl. This Items property can be used to add tabs, remove tabs, and also select tabs via the Select method. | `get` |
+| [`SelectableCollection`](SelectableCollectionT)&lt;[`TabItem`](TabItem)&gt; | [`Items`](#items)<br>Get or set the list of tabs in this TabControl. This Items property can be used to add tabs, remove tabs, and also select tabs via the Select method. | `get` |
 | `UIElement` | [`LeftTabBarElement`](#lefttabbarelement)<br>Get or set the element to display on the left side of the tab bar. | `get, set` |
 | `UIElement` | [`RightTabBarElement`](#righttabbarelement)<br>Get or set the element to display on the right side of the tab bar (to the left of the Tab List Menu). | `get, set` |
 | `bool` | [`ScrollButtonsVisible`](#scrollbuttonsvisible)<br>Get if the scroll buttons are currently visible in the tab bar. | `get` |
 | `bool` | [`SelectFirstTabOnLoad`](#selectfirsttabonload)<br>Get or set if the first tab should be selected right away when the control is loaded. This property has no effect after the control is loaded. | `get, set` |
-| [`TabItem`](./GeneratedDocs/TabItem) | [`SelectedTab`](#selectedtab)<br>Get the tab currently selected. Use `Items.Select()` to select another tab. | `get` |
-| [`SelectedTabCloseAction`](./GeneratedDocs/SelectedTabCloseAction) | [`SelectedTabClosedAction`](#selectedtabclosedaction)<br>Get or set the action to take when the currently selected tab is closed. | `get, set` |
+| [`TabItem`](TabItem) | [`SelectedTab`](#selectedtab)<br>Get the tab currently selected. Use `Items.Select()` to select another tab. | `get` |
+| [`SelectedTabCloseAction`](SelectedTabCloseAction) | [`SelectedTabClosedAction`](#selectedtabclosedaction)<br>Get or set the action to take when the currently selected tab is closed. | `get, set` |
 | `UIElement` | [`SelectedTabContent`](#selectedtabcontent)<br>Get the currently shown content in the main part of the control. This is the content of the currently selected tab. | `get` |
 | `bool` | [`ShowTabListMenu`](#showtablistmenu)<br>Get or set if a tab list menu should be shown on the far-right edge of the control's tab bar, listing all the open tabs. This mimics a similar menu found in Visual Studio. | `get, set` |
 | `bool` | [`ShowTabsOnBottom`](#showtabsonbottom)<br>Get or set if the tab bar should be shown at the bottom of the control, rather than the top. | `get, set` |
@@ -44,13 +44,13 @@ System.Windows.Controls.Control --> SolidShineUi.TabControl
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
-| `void` | [`CloseTab`](#closetab)([`TabItem`](./GeneratedDocs/TabItem) tab)<br>Close a specific tab in this TabControl. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`CloseTab`](#closetab)([`TabItem`](TabItem) tab)<br>Close a specific tab in this TabControl. |
 
 #### Protected internal  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`SetupTabDisplay`](#setuptabdisplay)([`TabDisplayItem`](./GeneratedDocs/Utils.TabDisplayItem) tdi)<br>Set up a new TabDisplayItem that was added to this TabControl.<br>            This will set up the necessary event handlers and other properties to allow the TabDisplayItem to interact with the TabControl. |
+| `void` | [`SetupTabDisplay`](#setuptabdisplay)([`TabDisplayItem`](Utils.TabDisplayItem) tdi)<br>Set up a new TabDisplayItem that was added to this TabControl.<br>            This will set up the necessary event handlers and other properties to allow the TabDisplayItem to interact with the TabControl. |
 
 #### Public Static methods
 | Returns | Name |
@@ -59,7 +59,7 @@ System.Windows.Controls.Control --> SolidShineUi.TabControl
 
 ## Details
 ### Summary
-A control that can house multiple controls under a number of tabs. Each tab has a title, icon, and close button (see [TabItem](./GeneratedDocs/TabItem) ).
+A control that can house multiple controls under a number of tabs. Each tab has a title, icon, and close button (see [TabItem](TabItem) ).
 
 ### Inheritance
  - `Control`
@@ -80,7 +80,7 @@ public void CloseTab(TabItem tab)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`TabItem`](./GeneratedDocs/TabItem) | tab | The tab to close. |
+| [`TabItem`](TabItem) | tab | The tab to close. |
 
 ##### Summary
 Close a specific tab in this TabControl.
@@ -109,7 +109,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -121,7 +121,7 @@ protected internal void SetupTabDisplay(TabDisplayItem tdi)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`TabDisplayItem`](./GeneratedDocs/Utils.TabDisplayItem) | tdi | The TabDisplayItem to set up. |
+| [`TabDisplayItem`](Utils.TabDisplayItem) | tdi | The TabDisplayItem to set up. |
 
 ##### Summary
 Set up a new TabDisplayItem that was added to this TabControl.
@@ -351,7 +351,7 @@ public delegate void TabItemChangeEventHandler(object sender, TabItemChangeEvent
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`TabItemChangeEventArgs`](./GeneratedDocs/TabItemChangeEventArgs) | e |   |
+| [`TabItemChangeEventArgs`](TabItemChangeEventArgs) | e |   |
 
 #### TabItemClosingEventHandler
 ```csharp
@@ -361,6 +361,6 @@ public delegate void TabItemClosingEventHandler(object sender, TabItemClosingEve
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`TabItemClosingEventArgs`](./GeneratedDocs/TabItemClosingEventArgs) | e |   |
+| [`TabItemClosingEventArgs`](TabItemClosingEventArgs) | e |   |
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

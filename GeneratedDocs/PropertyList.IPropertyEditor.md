@@ -28,10 +28,10 @@ System.Windows.IFrameworkInputElement --> SolidShineUi.PropertyList.IPropertyEdi
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Set the ColorScheme, to set the visual appearance of the control. | `set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Set the ColorScheme, to set the visual appearance of the control. | `set` |
 | `bool` | [`EditorAllowsModifying`](#editorallowsmodifying)<br>Get whether this editor control actually has the capability to edit the value of a property, not just viewing it. | `get` |
 | `bool` | [`IsPropertyWritable`](#ispropertywritable)<br>Get or set if the property being loaded can actually be edited (writeable). | `get, set` |
-| [`ExperimentalPropertyList`](./GeneratedDocs/PropertyList.-ExperimentalPropertyList) | [`ParentPropertyList`](#parentPropertyList.)<br>Set the parent PropertyList control for this IPropertyEditor. This allows the IPropertyEditor to connect to the PropertyList directly, to get info or set certain values. | `set` |
+| [`ExperimentalPropertyList`](PropertyList.-ExperimentalPropertyList) | [`ParentPropertyList`](#parentPropertyList.)<br>Set the parent PropertyList control for this IPropertyEditor. This allows the IPropertyEditor to connect to the PropertyList directly, to get info or set certain values. | `set` |
 | `List`&lt;`Type`&gt; | [`ValidTypes`](#validtypes)<br>Get a list of all valid types that this editor supports editing. | `get` |
 
 ### Methods

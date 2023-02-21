@@ -58,7 +58,7 @@ SolidShineUi.FlatWindow --> SolidShineUi.ColorPickerDialog
  - `IComponentConnector`
  - [
 `FlatWindow`
-](./GeneratedDocs/FlatWindow)
+](FlatWindow)
 
 ### Constructors
 #### ColorPickerDialog [1/3]
@@ -75,7 +75,7 @@ public ColorPickerDialog(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The ColorScheme to use with this dialog. |
+| [`ColorScheme`](ColorScheme) | cs | The ColorScheme to use with this dialog. |
 
 ##### Summary
 Create a ColorPickerDialog.
@@ -87,7 +87,7 @@ public ColorPickerDialog(ColorScheme cs, Color color)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The ColorScheme to use with this dialog. |
+| [`ColorScheme`](ColorScheme) | cs | The ColorScheme to use with this dialog. |
 | `Color` | color | The Color to preset as the selected color (i.e. as an existing or default value). |
 
 ##### Summary

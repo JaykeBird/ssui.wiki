@@ -20,8 +20,8 @@ A helper class to save or load keyboard shortcuts into files.
 #### Public Static methods
 | Returns | Name |
 | --- | --- |
-| `List`&lt;[`KeyboardShortcut`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcut)&gt; | [`LoadFromFile`](#loadfromfile)(`string` file, [`KeyActionList`](./GeneratedDocs/KeyboardShortcuts.KeyActionList) list)<br>Load a list of keyboard shortcuts from a file. The list of available actions is also needed to map the shortcuts to these actions. |
-| `Task`&lt;`string`&gt; | [`WriteToFile`](#writetofile)([`KeyRegistry`](./GeneratedDocs/KeyboardShortcuts.KeyRegistry) registry, `string` file)<br>Write a list of keyboard shortcuts to a file. |
+| `List`&lt;[`KeyboardShortcut`](KeyboardShortcuts.KeyboardShortcut)&gt; | [`LoadFromFile`](#loadfromfile)(`string` file, [`KeyActionList`](KeyboardShortcuts.KeyActionList) list)<br>Load a list of keyboard shortcuts from a file. The list of available actions is also needed to map the shortcuts to these actions. |
+| `Task`&lt;`string`&gt; | [`WriteToFile`](#writetofile)([`KeyRegistry`](KeyboardShortcuts.KeyRegistry) registry, `string` file)<br>Write a list of keyboard shortcuts to a file. |
 
 ## Details
 ### Summary
@@ -36,7 +36,7 @@ public static List<KeyboardShortcut> LoadFromFile(string file, KeyActionList lis
 | Type | Name | Description |
 | --- | --- | --- |
 | `string` | file | The file to load from. |
-| [`KeyActionList`](./GeneratedDocs/KeyboardShortcuts.KeyActionList) | list | A list of actions available to be accessed via keyboard shortcuts. |
+| [`KeyActionList`](KeyboardShortcuts.KeyActionList) | list | A list of actions available to be accessed via keyboard shortcuts. |
 
 ##### Summary
 Load a list of keyboard shortcuts from a file. The list of available actions is also needed to map the shortcuts to these actions.
@@ -59,7 +59,7 @@ public static async Task<string> WriteToFile(KeyRegistry registry, string file)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`KeyRegistry`](./GeneratedDocs/KeyboardShortcuts.KeyRegistry) | registry | They keyboard shortcut registry to read from. |
+| [`KeyRegistry`](KeyboardShortcuts.KeyRegistry) | registry | They keyboard shortcut registry to read from. |
 | `string` | file | The file to write to. |
 
 ##### Summary

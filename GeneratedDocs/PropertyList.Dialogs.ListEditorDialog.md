@@ -49,7 +49,7 @@ SolidShineUi.FlatWindow --> SolidShineUi.PropertyList.Dialogs.ListEditorDialog
  - `IComponentConnector`
  - [
 `FlatWindow`
-](./GeneratedDocs/FlatWindow)
+](FlatWindow)
 
 ### Constructors
 #### ListEditorDialog

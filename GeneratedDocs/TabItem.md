@@ -3,7 +3,7 @@
 # TabItem `class`
 
 ## Description
-A tab that can be added onto a [TabControl](./GeneratedDocs/TabControl) . Each tab has a title, icon, and close button by default.
+A tab that can be added onto a [TabControl](TabControl) . Each tab has a title, icon, and close button by default.
 
 ## Diagram
 ```mermaid
@@ -36,7 +36,7 @@ System.Windows.DependencyObject --> SolidShineUi.TabItem
 | `Thickness` | [`Padding`](#padding)<br>Get or set the padding (or space) applied around the tab's title and icon. (This does not set the padding for the content.) | `get, set` |
 | `bool` | [`ShowIcon`](#showicon)<br>Get or set if an icon is shown for this tab. The icon section of the tab will be visible if this is true, even if there is no icon set. | `get, set` |
 | `Brush` | [`TabBackground`](#tabbackground)<br>Get or set the brush displayed in the background of the tab. This will override the color of the TabControl itself, but transparency does allow the standard color to show through. | `get, set` |
-| [`ContextMenu`](./GeneratedDocs/ContextMenu) | [`TabContextMenu`](#tabcontextmenu)<br>Get or set the menu that appears when you right-click on the tab in the TabControl. | `get, set` |
+| [`ContextMenu`](ContextMenu) | [`TabContextMenu`](#tabcontextmenu)<br>Get or set the menu that appears when you right-click on the tab in the TabControl. | `get, set` |
 | `string` | [`Title`](#title)<br>Get or set the title of this tab. | `get, set` |
 | `object` | [`ToolTip`](#tooltip)<br>Get or set the ToolTip to display when the mouse is hovering over this tab. | `get, set` |
 | `Visibility` | [`Visibility`](#visibility)<br>Get or set if this tab is visually displayed in the UI. | `get, set` |
@@ -57,7 +57,7 @@ System.Windows.DependencyObject --> SolidShineUi.TabItem
 
 ## Details
 ### Summary
-A tab that can be added onto a [TabControl](./GeneratedDocs/TabControl) . Each tab has a title, icon, and close button by default.
+A tab that can be added onto a [TabControl](TabControl) . Each tab has a title, icon, and close button by default.
 
 ### Inheritance
  - `DependencyObject`
@@ -170,7 +170,7 @@ public bool CanClose { get; set; }
 Get or set if this tab can be closed via the UI (i.e. the close button).
 
 ##### Remarks
-This property does not prevent this tab being closed via other means, such as [TabItem](TabItem).[Close](#close) or [SelectableCollection&lt;T&gt;](./GeneratedDocs/SelectableCollectionT).Remove(`0) .
+This property does not prevent this tab being closed via other means, such as [TabItem](TabItem).[Close](#close) or [SelectableCollection&lt;T&gt;](SelectableCollectionT).Remove(`0) .
 
 #### ShowIcon
 ```csharp
@@ -237,7 +237,7 @@ Get or set if this tab can be used as a target in drag-and-drop operations.
 
 ##### Remarks
 Note that this only sets if this tab can recieve data dropped onto it in the tab bar. The elements inside the tab can set their own AllowDrop property if you want to drop items inside the tab's contents.
-             This property does not need to be set to allow tab drag-and-drop on the TabControl (for rearranging tabs). Tab drag-and-drop is controlled via the [TabControl](./GeneratedDocs/TabControl).[AllowTabDragDrop](#allowtabdragdrop) property.
+             This property does not need to be set to allow tab drag-and-drop on the TabControl (for rearranging tabs). Tab drag-and-drop is controlled via the [TabControl](TabControl).[AllowTabDragDrop](#allowtabdragdrop) property.
 
 #### ToolTip
 ```csharp

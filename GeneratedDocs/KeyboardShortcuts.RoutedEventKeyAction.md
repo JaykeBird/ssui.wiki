@@ -36,7 +36,7 @@ SolidShineUi.KeyboardShortcuts.IKeyAction --> SolidShineUi.KeyboardShortcuts.Rou
 | Returns | Name |
 | --- | --- |
 | [`RoutedEventKeyAction`](KeyboardShortcuts.RoutedEventKeyAction) | [`CreateFromMenuItem`](#createfrommenuitem)(`MenuItem` mi)<br>Generate a RoutedEventKeyAction using the Click event of a MenuItem. If the MenuItem doesn't have the Click event handled, an exception is thrown. |
-| [`KeyActionList`](./GeneratedDocs/KeyboardShortcuts.KeyActionList) | [`CreateListFromMenu`](#createlistfrommenu)([`Menu`](./GeneratedDocs/Menu) m)<br>Create a list of key actions from all the menu items in a particular menu. Each menu item with a name and Click event handler will be added to this list. |
+| [`KeyActionList`](KeyboardShortcuts.KeyActionList) | [`CreateListFromMenu`](#createlistfrommenu)([`Menu`](Menu) m)<br>Create a list of key actions from all the menu items in a particular menu. Each menu item with a name and Click event handler will be added to this list. |
 
 ## Details
 ### Summary
@@ -45,7 +45,7 @@ A key action that executes a routed event when activated.
 ### Inheritance
  - [
 `IKeyAction`
-](./GeneratedDocs/KeyboardShortcuts.IKeyAction)
+](KeyboardShortcuts.IKeyAction)
 
 ### Constructors
 #### RoutedEventKeyAction
@@ -77,7 +77,7 @@ public static KeyActionList CreateListFromMenu(Menu m)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`Menu`](./GeneratedDocs/Menu) | m | The menu to load from. |
+| [`Menu`](Menu) | m | The menu to load from. |
 
 ##### Summary
 Create a list of key actions from all the menu items in a particular menu. Each menu item with a name and Click event handler will be added to this list.

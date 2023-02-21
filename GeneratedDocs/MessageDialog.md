@@ -26,13 +26,13 @@ SolidShineUi.FlatWindow --> SolidShineUi.MessageDialog
 | `string` | [`CancelButtonText`](#cancelbuttontext)<br>Get or set the text to display in the Cancel button. If empty, the button will not be displayed. | `get, set` |
 | `string` | [`CheckBoxText`](#checkboxtext)<br>Get or set the text to display with the checkbox. If empty, the checkbox will not be displayed. | `get, set` |
 | `bool` | [`CheckBoxValue`](#checkboxvalue)<br>Get or set the checked state of the checkbox. Use the checkbox to display a "Remember my choice"-style option. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>The color scheme to use with the message dialog. | `get, set` |
-| [`MessageDialogResult`](./GeneratedDocs/MessageDialogResult) | [`DialogResult`](#dialogresult)<br>Get the result of the message dialog, indicating which button the user pressed. | `get` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>The color scheme to use with the message dialog. | `get, set` |
+| [`MessageDialogResult`](MessageDialogResult) | [`DialogResult`](#dialogresult)<br>Get the result of the message dialog, indicating which button the user pressed. | `get` |
 | `string` | [`DiscardButtonText`](#discardbuttontext)<br>Get or set the text to display in the Discard button. If empty, the button will not be displayed. | `get, set` |
 | `string` | [`ExtraButton1Text`](#extrabutton1text)<br>Get or set the text to display in the first extra button. If empty, the button will not be displayed. | `get, set` |
 | `string` | [`ExtraButton2Text`](#extrabutton2text)<br>Get or set the text to display in the second extra button. If empty, the button will not be displayed. | `get, set` |
 | `string` | [`ExtraButton3Text`](#extrabutton3text)<br>Get or set the text to display in the third extra button. If empty, the button will not be displayed. | `get, set` |
-| [`MessageDialogImage`](./GeneratedDocs/MessageDialogImage) | [`Image`](#image)<br>Get or set the image to display with the message. | `get, set` |
+| [`MessageDialogImage`](MessageDialogImage) | [`Image`](#image)<br>Get or set the image to display with the message. | `get, set` |
 | `string` | [`Message`](#message)<br>Get or set the text to display for the message. | `get, set` |
 | `string` | [`OkButtonText`](#okbuttontext)<br>Get or set the text to display in the OK button. If empty, the button will not be displayed (unless the other buttons are also not displayed, in which case this one will be). | `get, set` |
 
@@ -42,7 +42,7 @@ SolidShineUi.FlatWindow --> SolidShineUi.MessageDialog
 | --- | --- |
 | `void` | [`ApplyColorScheme`](#applycolorscheme-12)(`...`)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
 | `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
-| [`MessageDialogResult`](./GeneratedDocs/MessageDialogResult) | [`ShowDialog`](#showdialog-13)(`...`)<br>Display this message dialog. Use the properties such as `OkButtonText` or `CancelButtonText` and `Message` to control the appearance of the message dialog. |
+| [`MessageDialogResult`](MessageDialogResult) | [`ShowDialog`](#showdialog-13)(`...`)<br>Display this message dialog. Use the properties such as `OkButtonText` or `CancelButtonText` and `Message` to control the appearance of the message dialog. |
 
 #### Internal  methods
 | Returns | Name |
@@ -59,7 +59,7 @@ SolidShineUi.FlatWindow --> SolidShineUi.MessageDialog
  - `IComponentConnector`
  - [
 `FlatWindow`
-](./GeneratedDocs/FlatWindow)
+](FlatWindow)
 
 ### Constructors
 #### MessageDialog [1/2]
@@ -76,7 +76,7 @@ public MessageDialog(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The ColorScheme to use for this MessageDialog. |
+| [`ColorScheme`](ColorScheme) | cs | The ColorScheme to use for this MessageDialog. |
 
 ##### Summary
 Create a new MessageDialog, with the ColorScheme property preset.
@@ -89,7 +89,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -101,7 +101,7 @@ public void ApplyColorScheme(HighContrastOption hco)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`HighContrastOption`](./GeneratedDocs/HighContrastOption) | hco | The high-contast color scheme to apply. |
+| [`HighContrastOption`](HighContrastOption) | hco | The high-contast color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -134,12 +134,12 @@ public MessageDialogResult ShowDialog(string message, ColorScheme colorScheme, W
 | Type | Name | Description |
 | --- | --- | --- |
 | `string` | message | The message to display. |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | colorScheme | The color scheme to use with the dialog. Use `null` if already set via property. |
+| [`ColorScheme`](ColorScheme) | colorScheme | The color scheme to use with the dialog. Use `null` if already set via property. |
 | `Window` | owner | The owner window of this dialog. Use `null` if already set via property. |
 | `string` | title | The window title for this dialog. Use `null` if already set via property. |
 | `bool` | showTwoBottomButtons | Determine if one or two buttons should be shown (either [OK], or [OK] and [Cancel]). If false, only OK button is displayed. |
-| [`MessageDialogImage`](./GeneratedDocs/MessageDialogImage) | image | The image to display with this dialog. |
-| [`MessageDialogResult`](./GeneratedDocs/MessageDialogResult) | defaultButton | The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK) |
+| [`MessageDialogImage`](MessageDialogImage) | image | The image to display with this dialog. |
+| [`MessageDialogResult`](MessageDialogResult) | defaultButton | The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK) |
 | `string` | customOkButtonText | The text to use in the OK button. Use `null` if already set via property. |
 | `string` | customCancelButtonText | The text to use in the Cancel button. Use `null` if already set via property. |
 | `string` | extraButton1Text | The text to use in the first extra button. If this is set to a null or empty string, this button will not be displayed. |
@@ -158,12 +158,12 @@ public MessageDialogResult ShowDialog(string message, ColorScheme colorScheme, W
 | Type | Name | Description |
 | --- | --- | --- |
 | `string` | message | The message to display. |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | colorScheme | The color scheme to use with the dialog. Use `null` if already set via property. |
+| [`ColorScheme`](ColorScheme) | colorScheme | The color scheme to use with the dialog. Use `null` if already set via property. |
 | `Window` | owner | The owner window of this dialog. Use `null` if already set via property. |
 | `string` | title | The window title for this dialog. Use `null` if already set via property. |
-| [`MessageDialogButtonDisplay`](./GeneratedDocs/MessageDialogButtonDisplay) | buttonDisplay | Determine how many buttons should be displayed at the bottom of the dialog, either [OK], [OK] and [Cancel], or [OK] [Discard] and [Cancel]. |
-| [`MessageDialogImage`](./GeneratedDocs/MessageDialogImage) | image | The image to display with this dialog. |
-| [`MessageDialogResult`](./GeneratedDocs/MessageDialogResult) | defaultButton | The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK) |
+| [`MessageDialogButtonDisplay`](MessageDialogButtonDisplay) | buttonDisplay | Determine how many buttons should be displayed at the bottom of the dialog, either [OK], [OK] and [Cancel], or [OK] [Discard] and [Cancel]. |
+| [`MessageDialogImage`](MessageDialogImage) | image | The image to display with this dialog. |
+| [`MessageDialogResult`](MessageDialogResult) | defaultButton | The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK) |
 | `string` | customOkButtonText | The text to use in the OK button. Use `null` if already set via property. |
 | `string` | customCancelButtonText | The text to use in the Cancel button. Use `null` if already set via property. |
 | `string` | customDiscardButtonText | The text to use in the Discard button. Use `null` if already set via property. |

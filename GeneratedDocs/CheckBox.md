@@ -33,9 +33,9 @@ System.Windows.Controls.ContentControl --> SolidShineUi.CheckBox
 | `Brush` | [`CheckBackground`](#checkbackground)<br>Get or set the brush used for the background of the checkbox's box. This is not set via a color scheme. | `get, set` |
 | `Brush` | [`CheckDisabledBrush`](#checkdisabledbrush)<br>Get or set the brush used for the check mark when the control is disabled. | `get, set` |
 | `Brush` | [`CheckForeground`](#checkforeground)<br>Get or set the brush used for the check mark in the checkbox's box. | `get, set` |
-| [`CheckState`](./GeneratedDocs/CheckState) | [`CheckState`](#checkstate)<br>Get or set the state of the checkbox, via a CheckState enum. Can be set via this property or via the IsChecked and IsIndeterminate properties. | `get, set` |
+| [`CheckState`](CheckState) | [`CheckState`](#checkstate)<br>Get or set the state of the checkbox, via a CheckState enum. Can be set via this property or via the IsChecked and IsIndeterminate properties. | `get, set` |
 | `bool` | [`ClickOnPress`](#clickonpress)<br>Gets or sets whether the Click event should be raised when the checkbox is pressed, rather than when it is released. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this checkbox. For easier color scheme management, bind this to the window or larger control you're using. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this checkbox. For easier color scheme management, bind this to the window or larger control you're using. | `get, set` |
 | `CornerRadius` | [`CornerRadius`](#cornerradius)<br>Get or set the corner radius of the check box. | `get, set` |
 | `bool` | [`IsChecked`](#ischecked)<br>Get or set if the check box is checked. (Note: if in the Indeterminate state, it will still return true as checked.) | `get, set` |
 | `bool` | [`IsIndeterminate`](#isindeterminate)<br>Get or set if the check box is in the Indeterminate state. | `get, set` |
@@ -51,7 +51,7 @@ System.Windows.Controls.ContentControl --> SolidShineUi.CheckBox
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
 | `void` | [`DoClick`](#doclick)()<br>Perform a click programattically. The checkbox responds the same way as if it was clicked by the user. |
 
 ## Details
@@ -90,7 +90,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.

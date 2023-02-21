@@ -28,7 +28,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.Utils.TwoPositionsSelect
 | `Brush` | [`BackgroundDisabledBrush`](#backgrounddisabledbrush)<br>Get or set the brush to use for the background of the TwoPositionsSelect's box when it is disabled. | `get, set` |
 | `Brush` | [`BorderBrush`](#borderbrush)<br>Get or set the brush used for the border of the TwoPositionsSelect's box. | `get, set` |
 | `Brush` | [`BorderDisabledBrush`](#borderdisabledbrush)<br>Get or set the brush to use for the border of the cotnrol, while the control is disabled. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this TwoPositionsSelect. For easier color scheme management, bind this to the window or larger control you're using. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this TwoPositionsSelect. For easier color scheme management, bind this to the window or larger control you're using. | `get, set` |
 | `Brush` | [`ControlBackground`](#controlbackground)<br>Get or set the brush used for the background of the TwoPositionsSelect's box. | `get, set` |
 | `ObservableCollection`&lt;`double`&gt; | [`HorizontalSnapPoints`](#horizontalsnappoints)<br>Get or set the list of snap points that are displayed along the horizontal (X) axis of the control. `0.0` represents the far left of the control, and `1.0` represents the far right of the control. | `get, set` |
 | `double` | [`KeyMoveStep`](#keymovestep)<br>Get or set the amount the selector is moved each time an arrow key is pressed (while the control is focused). | `get, set` |
@@ -56,7 +56,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.Utils.TwoPositionsSelect
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
 | `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
 
 #### Protected internal  methods
@@ -99,7 +99,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.

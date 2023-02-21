@@ -54,7 +54,7 @@ SolidShineUi.FlatWindow --> SolidShineUi.FontSelectDialog
  - `IComponentConnector`
  - [
 `FlatWindow`
-](./GeneratedDocs/FlatWindow)
+](FlatWindow)
 
 ### Constructors
 #### FontSelectDialog

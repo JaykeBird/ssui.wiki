@@ -20,8 +20,8 @@ Set how many buttons to display at the bottom of the dialog.
 Set how many buttons to display at the bottom of the dialog.
 
 ### Remarks
-[MessageDialogButtonDisplay](MessageDialogButtonDisplay).[Auto](#auto) is used by default; if [MessageDialogButtonDisplay](MessageDialogButtonDisplay).[Auto](#auto) is used, the [MessageDialog](./GeneratedDocs/MessageDialog).OkButtonText , [MessageDialog](./GeneratedDocs/MessageDialog).CancelButtonText , 
-            and [MessageDialog](./GeneratedDocs/MessageDialog).DiscardButtonText properties determine which buttons are displayed.
+[MessageDialogButtonDisplay](MessageDialogButtonDisplay).[Auto](#auto) is used by default; if [MessageDialogButtonDisplay](MessageDialogButtonDisplay).[Auto](#auto) is used, the [MessageDialog](MessageDialog).OkButtonText , [MessageDialog](MessageDialog).CancelButtonText , 
+            and [MessageDialog](MessageDialog).DiscardButtonText properties determine which buttons are displayed.
 
 ### Fields
 #### Auto

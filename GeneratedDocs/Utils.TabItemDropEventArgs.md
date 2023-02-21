@@ -21,9 +21,9 @@ Event arguments for a TabItem being dropped onto a TabControl. Primarily used in
 | Type | Name | Methods |
 | --- | --- | --- |
 | `bool` | [`Before`](#before)<br>Get whether the dropped TabItem should be put before or after the source TabItem. (Please use [TabItemDropEventArgs](Utils.TabItemDropEventArgs).[PlaceBefore](#placebefore) instead, as this property will be removed in the future.) | `get` |
-| [`TabItem`](./GeneratedDocs/TabItem) | [`DroppedTabItem`](#droppedtabitem)<br>Get the TabItem that is being dropped. | `get` |
+| [`TabItem`](TabItem) | [`DroppedTabItem`](#droppedtabitem)<br>Get the TabItem that is being dropped. | `get` |
 | `bool` | [`PlaceBefore`](#placebefore)<br>Get whether the dropped TabItem should be put before or after the source TabItem. | `get` |
-| [`TabItem`](./GeneratedDocs/TabItem) | [`SourceTabItem`](#sourcetabitem)<br>Get the TabItem that triggered the TabItemDrop event. | `get` |
+| [`TabItem`](TabItem) | [`SourceTabItem`](#sourcetabitem)<br>Get the TabItem that triggered the TabItemDrop event. | `get` |
 
 ## Details
 ### Summary
@@ -37,8 +37,8 @@ public TabItemDropEventArgs(TabItem sourceTabItem, TabItem droppedTabItem, bool 
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`TabItem`](./GeneratedDocs/TabItem) | sourceTabItem | The tab item that triggered the event. |
-| [`TabItem`](./GeneratedDocs/TabItem) | droppedTabItem | The tab item to be dropped. |
+| [`TabItem`](TabItem) | sourceTabItem | The tab item that triggered the event. |
+| [`TabItem`](TabItem) | droppedTabItem | The tab item to be dropped. |
 | `bool` | before | Determine whether to drop the `droppedTabItem` before or after the `sourceTabItem` . |
 
 ##### Summary

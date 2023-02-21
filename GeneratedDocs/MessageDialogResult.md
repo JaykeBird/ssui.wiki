@@ -20,7 +20,7 @@ Represents the result of the MessageDialog; specifically, which button that was 
 Represents the result of the MessageDialog; specifically, which button that was clicked.
 
 ### Remarks
-Note that since the buttons can be relabeled via the [MessageDialog](./GeneratedDocs/MessageDialog).OkButtonText , [MessageDialog](./GeneratedDocs/MessageDialog).CancelButtonText , and other properties,
+Note that since the buttons can be relabeled via the [MessageDialog](MessageDialog).OkButtonText , [MessageDialog](MessageDialog).CancelButtonText , and other properties,
             the button names here may not directly relate to the labels that were given.
 
 ### Fields

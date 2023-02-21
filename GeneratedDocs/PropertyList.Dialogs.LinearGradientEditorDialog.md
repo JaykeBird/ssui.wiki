@@ -45,7 +45,7 @@ SolidShineUi.FlatWindow --> SolidShineUi.PropertyList.Dialogs.LinearGradientEdit
  - `IComponentConnector`
  - [
 `FlatWindow`
-](./GeneratedDocs/FlatWindow)
+](FlatWindow)
 
 ### Constructors
 #### LinearGradientEditorDialog [1/4]
@@ -62,7 +62,7 @@ public LinearGradientEditorDialog(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs |   |
+| [`ColorScheme`](ColorScheme) | cs |   |
 
 ##### Summary
 Create a LinearGradientEditorDialog, with the color scheme pre-defined.
@@ -86,7 +86,7 @@ public LinearGradientEditorDialog(ColorScheme cs, LinearGradientBrush br)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs |   |
+| [`ColorScheme`](ColorScheme) | cs |   |
 | `LinearGradientBrush` | br |   |
 
 ##### Summary

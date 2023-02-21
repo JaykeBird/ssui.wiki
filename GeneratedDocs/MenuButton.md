@@ -23,7 +23,7 @@ SolidShineUi.FlatButton --> SolidShineUi.MenuButton
 | Type | Name | Methods |
 | --- | --- | --- |
 | `bool` | [`KeepMenuArrowOnRight`](#keepmenuarrowonright)<br>Get or set if the arrow should be kept to the right side of the button, even if the content of the button is left or center aligned. | `get, set` |
-| [`ContextMenu`](./GeneratedDocs/ContextMenu) | [`Menu`](#menu)<br>Get or set the menu that appears when the button is clicked. | `get, set` |
+| [`ContextMenu`](ContextMenu) | [`Menu`](#menu)<br>Get or set the menu that appears when the button is clicked. | `get, set` |
 | `PlacementMode` | [`MenuPlacement`](#menuplacement)<br>Get or set the placement mode for the MenuButton's menu. | `get, set` |
 | `Rect` | [`MenuPlacementRectangle`](#menuplacementrectangle)<br>Get or set the placement rectangle for the MenuButton's menu. This sets the area relative to the button that the menu is positioned. | `get, set` |
 | `bool` | [`ShowMenuArrow`](#showmenuarrow)<br>Get or set if an arrow should be shown to the right of the button content to indicate the button as a menu button. | `get, set` |
@@ -42,7 +42,7 @@ A flat-styled button that displays a menu when it is clicked.
 ### Inheritance
  - [
 `FlatButton`
-](./GeneratedDocs/FlatButton)
+](FlatButton)
 
 ### Constructors
 #### MenuButton
@@ -60,7 +60,7 @@ public void ApplyColorScheme(ColorScheme cs, bool transparentBack, bool useAccen
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply |
 | `bool` | transparentBack | Set if the button should have no background when not focused or highlighted. This can also be achieved with the `TransparentBack` property. |
 | `bool` | useAccentColors | Set if accent colors should be used for this button, rather than the main color scheme colors.<br>            This can also be achieved with the `UseAccentColors` property. |
 
@@ -74,7 +74,7 @@ public void ApplyColorScheme(HighContrastOption hco, bool transparentBack)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`HighContrastOption`](./GeneratedDocs/HighContrastOption) | hco | The high-contrast color scheme to apply. |
+| [`HighContrastOption`](HighContrastOption) | hco | The high-contrast color scheme to apply. |
 | `bool` | transparentBack | Set if the button should have no background when not focused or highlighted. This can also be achieved with the `TransparentBack` property. |
 
 ##### Summary

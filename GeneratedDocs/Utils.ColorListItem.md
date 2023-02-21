@@ -26,7 +26,7 @@ SolidShineUi.SelectableUserControl --> SolidShineUi.Utils.ColorListItem
 | Type | Name | Methods |
 | --- | --- | --- |
 | `Color` | [`Color`](#color)<br>Get or set the color to display in the ColorListItem. | `get, set` |
-| [`ColorListItemDisplay`](./GeneratedDocs/Utils.ColorListItemDisplay) | [`DisplayMode`](#displaymode)<br>Get or set the text to display with the color, such as RGB values or HEX values. | `get, set` |
+| [`ColorListItemDisplay`](Utils.ColorListItemDisplay) | [`DisplayMode`](#displaymode)<br>Get or set the text to display with the color, such as RGB values or HEX values. | `get, set` |
 
 ### Methods
 #### Public  methods
@@ -44,7 +44,7 @@ SolidShineUi.SelectableUserControl --> SolidShineUi.Utils.ColorListItem
  - `IComponentConnector`
  - [
 `SelectableUserControl`
-](./GeneratedDocs/SelectableUserControl)
+](SelectableUserControl)
 
 ### Constructors
 #### ColorListItem [1/3]
@@ -74,7 +74,7 @@ public ColorListItem(Color col, ColorListItemDisplay displayMode)
 | Type | Name | Description |
 | --- | --- | --- |
 | `Color` | col | The color to display in this ColorListItem. |
-| [`ColorListItemDisplay`](./GeneratedDocs/Utils.ColorListItemDisplay) | displayMode | The display mode to use for the text in the ColorListItem. |
+| [`ColorListItemDisplay`](Utils.ColorListItemDisplay) | displayMode | The display mode to use for the text in the ColorListItem. |
 
 ##### Summary
 Create a ColorListItem, with the Color and DisplayMode properties preset.

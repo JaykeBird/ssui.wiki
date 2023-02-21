@@ -60,7 +60,7 @@ SolidShineUi.SelectableUserControl --> SolidShineUi.Utils.ImageTextListItem
  - `IComponentConnector`
  - [
 `SelectableUserControl`
-](./GeneratedDocs/SelectableUserControl)
+](SelectableUserControl)
 
 ### Constructors
 #### ImageTextListItem

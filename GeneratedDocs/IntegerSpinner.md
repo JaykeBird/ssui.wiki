@@ -30,7 +30,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.IntegerSpinner
 | `Brush` | [`BorderDisabledBrush`](#borderdisabledbrush)<br>Get or set the brush used for the border around the control, while the control is disabled. | `get, set` |
 | `Brush` | [`ButtonBackground`](#buttonbackground)<br>Get or set the brush used for the background of the buttons of the spinner. | `get, set` |
 | `Brush` | [`ClickBrush`](#clickbrush)<br>Get or set the brush used when a button is being clicked. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this spinner. For easier color scheme management, bind this to the window or larger control you're using. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this spinner. For easier color scheme management, bind this to the window or larger control you're using. | `get, set` |
 | `CornerRadius` | [`CornerRadius`](#cornerradius)<br>Get or set the corner radius to use around the corners of this control. Setting the corner radius to a value other than 0 displays rounded corners. | `get, set` |
 | `Brush` | [`DisabledBrush`](#disabledbrush)<br>Get or set the brush used for the background of the buttons when the control is disabled. | `get, set` |
 | `bool` | [`DisplayAsHex`](#displayashex)<br>Get or set whether to show the value as a hexadecimal or decimal value. Note that while DisplayAsHex is set to true, [IntegerSpinner](IntegerSpinner).[AcceptExpressions](#acceptexpressions) is ignored. | `get, set` |
@@ -52,7 +52,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.IntegerSpinner
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
 | `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
 
 ## Details
@@ -89,7 +89,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -201,7 +201,7 @@ public bool AcceptExpressions { get; set; }
 Get or set if the spinner should evaluate arithmetic expressions (such as "2+5") to accept as a value.
 
 ##### Remarks
-See the [ArithmeticParser](./GeneratedDocs/ArithmeticParser) class for more info about how expressions are parsed.
+See the [ArithmeticParser](ArithmeticParser) class for more info about how expressions are parsed.
             Note that AcceptExpressions is ignored (and expressions not accepted) while [IntegerSpinner](IntegerSpinner).[DisplayAsHex](#displayashex) is set to true.
 
 #### ShowArrows

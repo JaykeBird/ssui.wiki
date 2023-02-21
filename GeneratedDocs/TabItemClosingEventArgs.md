@@ -21,7 +21,7 @@ Event arguments for the TabClosing event in TabControl.
 | Type | Name | Methods |
 | --- | --- | --- |
 | `bool` | [`Cancel`](#cancel)<br>Get or set if this operation should be cancelled. If `true` , this tab will not be closed and removed from the TabControl. | `get, set` |
-| [`TabItem`](./GeneratedDocs/TabItem) | [`TabItem`](#tabitem)<br>The TabItem being closed (and removed from the TabControl). | `get` |
+| [`TabItem`](TabItem) | [`TabItem`](#tabitem)<br>The TabItem being closed (and removed from the TabControl). | `get` |
 
 ## Details
 ### Summary
@@ -35,7 +35,7 @@ public TabItemClosingEventArgs(TabItem t)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`TabItem`](./GeneratedDocs/TabItem) | t | The tab item being closed. |
+| [`TabItem`](TabItem) | t | The tab item being closed. |
 
 ##### Summary
 Create a TabItemClosingEventArgs.

@@ -25,7 +25,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.Utils.GradientBar
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
 | `GradientStopCollection` | [`GradientStops`](#gradientstops)<br>Get or set the list of gradient stops to display in this GradientBar. | `get, set` |
 | `GradientStop` | [`SelectedGradientStop`](#selectedgradientstop)<br>Get the gradient stop that is currently selected, or returns `null` if no gradient stop is selected. | `get` |
 
@@ -38,7 +38,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.Utils.GradientBar
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
 | `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
 
 #### Internal  methods
@@ -80,7 +80,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.

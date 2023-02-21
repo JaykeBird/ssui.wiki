@@ -27,9 +27,9 @@ System.Windows.Controls.UserControl --> SolidShineUi.PropertyList.PropertyEditor
 | --- | --- | --- |
 | `Type` | [`DeclaringType`](#declaringtype)<br>Get or set the type that actually declared the property shown. | `get, set` |
 | `Brush` | [`GridlineBrush`](#gridlinebrush)<br>Get or set the brush to use for the gridlines. Use [PropertyEditorItem](PropertyList.-PropertyEditorItem).[ShowGridlines](#showgridlines) to determine if the gridlines will be visible or not. | `get, set` |
-| `bool` | [`IsInherited`](#isinherited)<br>Get or set if this property is an inherited property (i.e. the [PropertyEditorItem](PropertyList.-PropertyEditorItem).[DeclaringType](#declaringtype) doesn't match the type of the object that is being observed in the parent [ExperimentalPropertyList](./GeneratedDocs/PropertyList.-ExperimentalPropertyList) ). | `get, set` |
+| `bool` | [`IsInherited`](#isinherited)<br>Get or set if this property is an inherited property (i.e. the [PropertyEditorItem](PropertyList.-PropertyEditorItem).[DeclaringType](#declaringtype) doesn't match the type of the object that is being observed in the parent [ExperimentalPropertyList](PropertyList.-ExperimentalPropertyList) ). | `get, set` |
 | `bool` | [`IsReadOnly`](#isreadonly)<br>Get if this property is read only, meaning it cannot be edited or changed. | `get` |
-| [`IPropertyEditor`](./GeneratedDocs/PropertyList.-IPropertyEditor) | [`PropertyEditorControl`](#propertyeditorcontrol)<br>Get or set the editor control to use to allow editing the value of this property. | `get, set` |
+| [`IPropertyEditor`](PropertyList.-IPropertyEditor) | [`PropertyEditorControl`](#propertyeditorcontrol)<br>Get or set the editor control to use to allow editing the value of this property. | `get, set` |
 | `PropertyInfo` | [`PropertyInfo`](#propertyinfo)<br>Get or set the PropertyInfo representing the property shown. | `get` |
 | `string` | [`PropertyName`](#propertyname)<br>Get or set the name of the property being shown. | `get, set` |
 | `Type` | [`PropertyType`](#propertytype)<br>Get or set the type of the property being shown. | `get` |
@@ -43,7 +43,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.PropertyList.PropertyEditor
 | --- | --- |
 | `void` | [`ApplyPropertyValue`](#applypropertyvalue)(`object` targetObject)<br>Set the value of this property, in regards to the target object. |
 | `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
-| `void` | [`LoadProperty`](#loadproperty)(`PropertyInfo` property, `object` value, [`IPropertyEditor`](./GeneratedDocs/PropertyList.-IPropertyEditor) editor)<br>Load in a property to show in this PropertyEditorItem, with (if possible) a IPropertyEditor control to allow editing the property value. |
+| `void` | [`LoadProperty`](#loadproperty)(`PropertyInfo` property, `object` value, [`IPropertyEditor`](PropertyList.-IPropertyEditor) editor)<br>Load in a property to show in this PropertyEditorItem, with (if possible) a IPropertyEditor control to allow editing the property value. |
 | `void` | [`UpdateColumnWidths`](#updatecolumnwidths)(`GridLength` namesCol, `GridLength` typesCol, `GridLength` valueCol)<br>Update the widths of the internal columns in this control, to match the widths in some other location. |
 
 ## Details
@@ -68,8 +68,8 @@ public void LoadProperty(PropertyInfo property, object value, IPropertyEditor ed
 | Type | Name | Description |
 | --- | --- | --- |
 | `PropertyInfo` | property | The information about this property being shown. This is used to fill most data in this control. |
-| `object` | value | The value of the property, in regards to the object being observed in the parent [ExperimentalPropertyList](./GeneratedDocs/PropertyList.-ExperimentalPropertyList) . |
-| [`IPropertyEditor`](./GeneratedDocs/PropertyList.-IPropertyEditor) | editor | The IPropertyEditor control, if present, that is useable for editing the value of this property. |
+| `object` | value | The value of the property, in regards to the object being observed in the parent [ExperimentalPropertyList](PropertyList.-ExperimentalPropertyList) . |
+| [`IPropertyEditor`](PropertyList.-IPropertyEditor) | editor | The IPropertyEditor control, if present, that is useable for editing the value of this property. |
 
 ##### Summary
 Load in a property to show in this PropertyEditorItem, with (if possible) a IPropertyEditor control to allow editing the property value.
@@ -154,7 +154,7 @@ Get or set the type that actually declared the property shown.
 public bool IsInherited { get; set; }
 ```
 ##### Summary
-Get or set if this property is an inherited property (i.e. the [PropertyEditorItem](PropertyList.-PropertyEditorItem).[DeclaringType](#declaringtype) doesn't match the type of the object that is being observed in the parent [ExperimentalPropertyList](./GeneratedDocs/PropertyList.-ExperimentalPropertyList) ).
+Get or set if this property is an inherited property (i.e. the [PropertyEditorItem](PropertyList.-PropertyEditorItem).[DeclaringType](#declaringtype) doesn't match the type of the object that is being observed in the parent [ExperimentalPropertyList](PropertyList.-ExperimentalPropertyList) ).
 
 #### PropertyName
 ```csharp
@@ -208,6 +208,6 @@ public delegate void PropertyEditorValueChangedEventHandler(object sender, Prope
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`PropertyEditorValueChangedEventArgs`](./GeneratedDocs/PropertyList.-PropertyEditorValueChangedEventArgs) | e |   |
+| [`PropertyEditorValueChangedEventArgs`](PropertyList.-PropertyEditorValueChangedEventArgs) | e |   |
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

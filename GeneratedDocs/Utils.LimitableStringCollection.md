@@ -121,6 +121,6 @@ public delegate void ItemAddingStringEventHandler(object sender, ItemAddingStrin
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`ItemAddingStringEventArgs`](./GeneratedDocs/Utils.ItemAddingStringEventArgs) | e |   |
+| [`ItemAddingStringEventArgs`](Utils.ItemAddingStringEventArgs) | e |   |
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

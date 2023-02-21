@@ -20,7 +20,7 @@ Event arguments for the TabChanged event in TabControl.
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| [`TabItem`](./GeneratedDocs/TabItem) | [`TabItem`](#tabitem)<br>The TabItem being changed to. This is the new TabItem being displayed. | `get` |
+| [`TabItem`](TabItem) | [`TabItem`](#tabitem)<br>The TabItem being changed to. This is the new TabItem being displayed. | `get` |
 
 ## Details
 ### Summary
@@ -34,7 +34,7 @@ public TabItemChangeEventArgs(TabItem t)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`TabItem`](./GeneratedDocs/TabItem) | t | The TabItem being changed to. |
+| [`TabItem`](TabItem) | t | The TabItem being changed to. |
 
 ##### Summary
 Create a TabItemChangeEventArgs.

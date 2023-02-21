@@ -20,8 +20,8 @@ Represents a single keyboard shortcut entry.
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | [`Action`](#action)<br>The action associated with this keyboard shortcut. When this shortcut is activated, this is the action that will occur. | `get` |
-| [`KeyboardCombination`](./GeneratedDocs/KeyboardShortcuts.KeyboardCombination) | [`Combination`](#combination)<br>The control key combination needed before activating this shortcut. This shortcut will not activate unless these keys are also held down. | `get` |
+| [`IKeyAction`](KeyboardShortcuts.IKeyAction) | [`Action`](#action)<br>The action associated with this keyboard shortcut. When this shortcut is activated, this is the action that will occur. | `get` |
+| [`KeyboardCombination`](KeyboardShortcuts.KeyboardCombination) | [`Combination`](#combination)<br>The control key combination needed before activating this shortcut. This shortcut will not activate unless these keys are also held down. | `get` |
 | `Key` | [`Key`](#key)<br>The specific key that, when pressed, triggers the shortcut. | `get` |
 | `string` | [`KeyString`](#keystring)<br>The string to display to the user, so they know which keys to press to activate the shortcut. | `get` |
 | `string` | [`MethodId`](#methodid)<br>Get or set the ID associated with the action of the keyboard shortcut, which is used for mapping shortcuts to actions (for example while loading or saving files). This should match the ID in the Action property. | `get, set` |
@@ -39,9 +39,9 @@ public KeyboardShortcut(KeyboardCombination combination, Key key, IKeyAction act
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`KeyboardCombination`](./GeneratedDocs/KeyboardShortcuts.KeyboardCombination) | combination | The key combination needed, if any, for activating this shortcut. |
+| [`KeyboardCombination`](KeyboardShortcuts.KeyboardCombination) | combination | The key combination needed, if any, for activating this shortcut. |
 | `Key` | key | The specific key that corresponds to this shortcut. |
-| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | action | The action to perform when this shortcut is activated. |
+| [`IKeyAction`](KeyboardShortcuts.IKeyAction) | action | The action to perform when this shortcut is activated. |
 
 ##### Summary
 Create a keyboard shortcut entry.

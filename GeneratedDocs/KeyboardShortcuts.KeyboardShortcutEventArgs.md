@@ -20,7 +20,7 @@ The generic event arguments for keyboard shortcut related events in the KeyRegis
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| [`KeyboardShortcut`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcut) | [`KeyboardShortcut`](#keyboardshortcut)<br>The keyboard shortcut referenced in the event. | `get` |
+| [`KeyboardShortcut`](KeyboardShortcuts.KeyboardShortcut) | [`KeyboardShortcut`](#keyboardshortcut)<br>The keyboard shortcut referenced in the event. | `get` |
 
 ## Details
 ### Summary
@@ -34,7 +34,7 @@ public KeyboardShortcutEventArgs(KeyboardShortcut shortcut)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`KeyboardShortcut`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcut) | shortcut | The keyboard shortcut referenced in the event. |
+| [`KeyboardShortcut`](KeyboardShortcuts.KeyboardShortcut) | shortcut | The keyboard shortcut referenced in the event. |
 
 ##### Summary
 Create a KeyboardShortcutEventArgs.

@@ -26,7 +26,7 @@ System.EventArgs --> SolidShineUi.ItemSelectionChangedEventArgs
 | --- | --- | --- |
 | `bool` | [`NewValue`](#newvalue)<br>The new value of the IsSelected property. | `get` |
 | `bool` | [`OldValue`](#oldvalue)<br>The old value of the IsSelected property. | `get` |
-| [`SelectionChangeTrigger`](./GeneratedDocs/SelectionChangeTrigger) | [`TriggerMethod`](#triggermethod)<br>The method that was used to update the value. | `get` |
+| [`SelectionChangeTrigger`](SelectionChangeTrigger) | [`TriggerMethod`](#triggermethod)<br>The method that was used to update the value. | `get` |
 | `object` | [`TriggerSource`](#triggersource)<br>The object that caused the update to occur, if available. | `get` |
 
 ## Details
@@ -46,7 +46,7 @@ public ItemSelectionChangedEventArgs(bool oldValue, bool newValue, SelectionChan
 | --- | --- | --- |
 | `bool` | oldValue | The old IsSelected value. |
 | `bool` | newValue | The new IsSelected value. |
-| [`SelectionChangeTrigger`](./GeneratedDocs/SelectionChangeTrigger) | trigger | The trigger method that caused the value to be updated. |
+| [`SelectionChangeTrigger`](SelectionChangeTrigger) | trigger | The trigger method that caused the value to be updated. |
 | `object` | triggerSource | The source object that updated the value. |
 
 ##### Summary

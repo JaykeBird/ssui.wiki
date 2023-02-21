@@ -20,7 +20,7 @@ A helper class that can retrieve a BitmapImage from a MessageDialogImage.
 #### Public Static methods
 | Returns | Name |
 | --- | --- |
-| `BitmapImage` | [`GetImage`](#getimage)([`MessageDialogImage`](./GeneratedDocs/MessageDialogImage) image, `MessageDialogImageColor` color) |
+| `BitmapImage` | [`GetImage`](#getimage)([`MessageDialogImage`](MessageDialogImage) image, `MessageDialogImageColor` color) |
 
 ## Details
 ### Summary
@@ -38,7 +38,7 @@ public static BitmapImage GetImage(MessageDialogImage image, MessageDialogImageC
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`MessageDialogImage`](./GeneratedDocs/MessageDialogImage) | image |   |
+| [`MessageDialogImage`](MessageDialogImage) | image |   |
 | `MessageDialogImageColor` | color |   |
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

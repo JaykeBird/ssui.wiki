@@ -32,7 +32,7 @@ The event arguments for the PropertyEditorValueChanged event, which takes place 
 ### Inheritance
  - [
 `PropertyValueChangedEventArgs`
-](./GeneratedDocs/PropertyList.-PropertyValueChangedEventArgs)
+](PropertyList.-PropertyValueChangedEventArgs)
 
 ### Constructors
 #### PropertyEditorValueChangedEventArgs

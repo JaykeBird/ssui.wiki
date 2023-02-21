@@ -54,7 +54,7 @@ A collection of colors and other settings that can be used to set the color and 
 | --- | --- |
 | [`ColorScheme`](ColorScheme) | [`CreateDarkTheme`](#createdarktheme-12)(`...`)<br>Create a premade dark theme color scheme. Darker gray colors are used. |
 | [`ColorScheme`](ColorScheme) | [`CreateLightTheme`](#createlighttheme-12)(`...`)<br>Create a premade light theme color scheme. Lighter gray colors are used. |
-| [`ColorScheme`](ColorScheme) | [`GetHighContrastScheme`](#gethighcontrastscheme)([`HighContrastOption`](./GeneratedDocs/HighContrastOption) hco)<br>Create a color scheme with high-contrast colors, based upon one of the available options. |
+| [`ColorScheme`](ColorScheme) | [`GetHighContrastScheme`](#gethighcontrastscheme)([`HighContrastOption`](HighContrastOption) hco)<br>Create a color scheme with high-contrast colors, based upon one of the available options. |
 
 ## Details
 ### Summary
@@ -151,7 +151,7 @@ public static ColorScheme GetHighContrastScheme(HighContrastOption hco)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`HighContrastOption`](./GeneratedDocs/HighContrastOption) | hco | The high-contrast scheme option to create. |
+| [`HighContrastOption`](HighContrastOption) | hco | The high-contrast scheme option to create. |
 
 ##### Summary
 Create a color scheme with high-contrast colors, based upon one of the available options.

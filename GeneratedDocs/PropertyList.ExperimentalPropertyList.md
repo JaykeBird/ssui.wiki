@@ -28,9 +28,9 @@ System.Windows.Controls.UserControl --> SolidShineUi.PropertyList.ExperimentalPr
 | `Brush` | [`ButtonClickBrush`](#buttonclickbrush)<br>Get or set the brush for the buttons on the toolbar when they are being clicked. | `get, set` |
 | `Brush` | [`ButtonHighlightBorderBrush`](#buttonhighlightborderbrush)<br>Get or set the brush for the borders of the buttons on the toolbar, when the buttons are being highlighted or clicked. (The buttons display no border when not focused.) | `get, set` |
 | `Brush` | [`ButtonHighlightBrush`](#buttonhighlightbrush)<br>Get or set the brush for the buttons on the toolbar when they are highlighted (i.e. mouse over or keyboard focus). | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to the control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to the control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
 | `object` | [`Content`](#content)<br>Get the internal contents of this PropertyList control. | `get, set` |
-| [`PropertyListDisplayFlags`](./GeneratedDocs/PropertyList.-PropertyListDisplayFlags) | [`DisplayOptions`](#displayoptions)<br>Get or set the settings for what properties should be displayed in the PropertyList. | `get, set` |
+| [`PropertyListDisplayFlags`](PropertyList.-PropertyListDisplayFlags) | [`DisplayOptions`](#displayoptions)<br>Get or set the settings for what properties should be displayed in the PropertyList. | `get, set` |
 | `string` | [`FilterBoxToolTip`](#filterboxtooltip)<br>Get or set the label to display in a tool-tip when the Filter text box has focus or mouse over. | `get, set` |
 | `Brush` | [`GridlineBrush`](#gridlinebrush)<br>Get or set the brush of the gridlines in the control. Use [ExperimentalPropertyList](PropertyList.-ExperimentalPropertyList).[ShowGridlines](#showgridlines) to actually display the gridlines. | `get, set` |
 | `Brush` | [`HeaderBackground`](#headerbackground)<br>Get or set the brush for the background of the column headers. | `get, set` |
@@ -47,7 +47,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.PropertyList.ExperimentalPr
 | `bool` | [`ShowReloadButton`](#showreloadbutton)<br>Get or set if the Reload button should be visible at the top of the PropertyList control. | `get, set` |
 | `bool` | [`ShowTypeDisplay`](#showtypedisplay)<br>Get or set if the type display text should be visible at the top of the PropertyList control. | `get, set` |
 | `bool` | [`ShowViewMenu`](#showviewmenu)<br>Get or set if the View and Sort menu button should be visible at the top of the PropertyList control. | `get, set` |
-| [`PropertySortOption`](./GeneratedDocs/PropertyList.-PropertySortOption) | [`SortOption`](#sortoption)<br>Get or set how the list of properties are sorted in the PropertyList. | `get, set` |
+| [`PropertySortOption`](PropertyList.-PropertySortOption) | [`SortOption`](#sortoption)<br>Get or set how the list of properties are sorted in the PropertyList. | `get, set` |
 | `Brush` | [`ToolbarBackground`](#toolbarbackground)<br>Get or set the brush for the background of the toolbar near the top of the control. | `get, set` |
 | `Brush` | [`TopPanelBackground`](#toppanelbackground)<br>Get or set the brush for the background of the top panel of the control (where the name and type are displayed). | `get, set` |
 | `Brush` | [`TopPanelForeground`](#toppanelforeground)<br>Get or set the brush for the foreground of the top panel of the control (where the name and type are displayed). | `get, set` |
@@ -60,9 +60,9 @@ System.Windows.Controls.UserControl --> SolidShineUi.PropertyList.ExperimentalPr
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
 | `void` | [`Clear`](#clear)()<br>Unload the currently observed object, so that nothing is observed. |
-| [`IPropertyEditor`](./GeneratedDocs/PropertyList.-IPropertyEditor) | [`CreateEditorForType`](#createeditorfortype)(`Type` propType)<br>Create a new IPropertyEditor object appropriate for the passed-in type. This is based upon what types are registered in this PropertyList control. |
+| [`IPropertyEditor`](PropertyList.-IPropertyEditor) | [`CreateEditorForType`](#createeditorfortype)(`Type` propType)<br>Create a new IPropertyEditor object appropriate for the passed-in type. This is based upon what types are registered in this PropertyList control. |
 | `void` | [`FilterProperties`](#filterproperties)(`string` filter)<br>Change the text used to filter the list of properties. Applying a filter text will hide any properties that don't contain this text (or its type doesn't contain this text). |
 | `object` | [`GetCurrentlyLoadedObject`](#getcurrentlyloadedobject)()<br>Get the object that is currently being observed in this PropertyList. |
 | `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
@@ -102,7 +102,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -526,7 +526,7 @@ public delegate void PropertyValueChangedEventHandler(object sender, PropertyVal
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`PropertyValueChangedEventArgs`](./GeneratedDocs/PropertyList.-PropertyValueChangedEventArgs) | e |   |
+| [`PropertyValueChangedEventArgs`](PropertyList.-PropertyValueChangedEventArgs) | e |   |
 
 #### PropertyListObjectEventHandler
 ```csharp
@@ -536,6 +536,6 @@ public delegate void PropertyListObjectEventHandler(object sender, PropertyListO
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`PropertyListObjectEventArgs`](./GeneratedDocs/PropertyList.-PropertyListObjectEventArgs) | e |   |
+| [`PropertyListObjectEventArgs`](PropertyList.-PropertyListObjectEventArgs) | e |   |
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

@@ -36,10 +36,10 @@ System.Windows.Controls.UserControl --> SolidShineUi.PropertyList.PropertyEditor
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Set the ColorScheme, to set the visual appearance of the control. | `set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Set the ColorScheme, to set the visual appearance of the control. | `set` |
 | `bool` | [`EditorAllowsModifying`](#editorallowsmodifying)<br>Get whether this editor control actually has the capability to edit the value of a property, not just viewing it. | `get` |
 | `bool` | [`IsPropertyWritable`](#ispropertywritable)<br>Get or set if the property being loaded can actually be edited (writeable). | `get, set` |
-| [`ExperimentalPropertyList`](./GeneratedDocs/PropertyList.-ExperimentalPropertyList) | [`ParentPropertyList`](#parentPropertyList.)<br>Set the parent PropertyList control for this IPropertyEditor. This allows the IPropertyEditor to connect to the PropertyList directly, to get info or set certain values. | `set` |
+| [`ExperimentalPropertyList`](PropertyList.-ExperimentalPropertyList) | [`ParentPropertyList`](#parentPropertyList.)<br>Set the parent PropertyList control for this IPropertyEditor. This allows the IPropertyEditor to connect to the PropertyList directly, to get info or set certain values. | `set` |
 | `List`&lt;`Type`&gt; | [`ValidTypes`](#validtypes)<br>Get a list of all valid types that this editor supports editing. | `get` |
 
 ### Methods
@@ -61,7 +61,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.PropertyList.PropertyEditor
 ### Inheritance
  - [
 `IPropertyEditor`
-](./GeneratedDocs/PropertyList.-IPropertyEditor)
+](PropertyList.-IPropertyEditor)
  - `IInputElement`
  - `IFrameworkInputElement`
  - `IComponentConnector`
@@ -177,6 +177,6 @@ public event EventHandler ValueChanged
 ```
 ##### Summary
 Raised when the value is changed, by changing the data in this editor control.
-            Handlers should then call [IPropertyEditor](./GeneratedDocs/PropertyList.-IPropertyEditor).[GetValue](#getvalue) to then get the value to set the underlying property to.
+            Handlers should then call [IPropertyEditor](PropertyList.-IPropertyEditor).[GetValue](#getvalue) to then get the value to set the underlying property to.
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

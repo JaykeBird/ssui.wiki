@@ -22,7 +22,7 @@ Represents what properties should be shown or hidden in a PropertyList, by check
 ### Fields
 #### HidePropertyListHide
 ##### Summary
-Hides properties that have the PropertyListHide attribute ( [PropertyListHideAttribute](./GeneratedDocs/PropertyList.-PropertyListHideAttribute) ) set.
+Hides properties that have the PropertyListHide attribute ( [PropertyListHideAttribute](PropertyList.-PropertyListHideAttribute) ) set.
 
 #### HideBrowseableFalse
 ##### Summary
@@ -34,7 +34,7 @@ Hides properties that have the Obsolete attribute set.
 
 #### OnlyShowPropertyListShow
 ##### Summary
-Only properties that have the PropertyListShow attribute ( [PropertyListShowAttribute](./GeneratedDocs/PropertyList.-PropertyListShowAttribute) ) will be displayed. This overrides all other flags.
+Only properties that have the PropertyListShow attribute ( [PropertyListShowAttribute](PropertyList.-PropertyListShowAttribute) ) will be displayed. This overrides all other flags.
 
 #### ShowAll
 ##### Summary

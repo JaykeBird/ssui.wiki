@@ -46,7 +46,7 @@ A key action that executes a command when activated.
 ### Inheritance
  - [
 `IKeyAction`
-](./GeneratedDocs/KeyboardShortcuts.IKeyAction)
+](KeyboardShortcuts.IKeyAction)
  - `ICommandSource`
 
 ### Constructors

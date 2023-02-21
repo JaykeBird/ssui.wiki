@@ -34,15 +34,15 @@ System.Windows.Controls.Control --> SolidShineUi.FileSelect
 | `Brush` | [`ButtonClickBrush`](#buttonclickbrush)<br>Get or set the brush used for the background of the Browse button while the mouse is clicking it. | `get, set` |
 | `CornerRadius` | [`ButtonCornerRadius`](#buttoncornerradius)<br>Get or set how much rounding to apply to the Browse button inside the control. Settings the corners to 0 means no rounding is done; straight corners are shown. | `get, set` |
 | `Brush` | [`ButtonHighlightBrush`](#buttonhighlightbrush)<br>Get or set the brush used for the background of the Browse button while the mouse is over it. | `get, set` |
-| [`PlacementDirection`](./GeneratedDocs/PlacementDirection) | [`ButtonPlacement`](#buttonplacement)<br>Get or set the placement location of the Browse button. The button can be placed on any of the four edges of the control, or it can be hidden entirely. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
+| [`PlacementDirection`](PlacementDirection) | [`ButtonPlacement`](#buttonplacement)<br>Get or set the placement location of the Browse button. The button can be placed on any of the four edges of the control, or it can be hidden entirely. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
 | `CornerRadius` | [`CornerRadius`](#cornerradius)<br>Get or set how much rounding to apply to the corners of the control. Setting the corners to 0 means no rounding is done; straight corners are shown. | `get, set` |
 | `bool` | [`DisplayFilenames`](#displayfilenames)<br>Get or set if the filenames of the selected files are displayed. If true, then all selected files are displayed in a vertical list (with scrolling if needed).<br>            If false, then only a count is displayed (i.e. "3 file(s) selected"). | `get, set` |
 | `string` | [`FileFilter`](#filefilter)<br>Get or set the file filter used when selecting files. Use semicolons (;) to separate multiple extensions/filters (i.e. `*.docx;*.xlsx;*.pptx` ). Supports * and ? wildcards like Windows. | `get, set` |
 | `Thickness` | [`FileListPadding`](#filelistpadding)<br>Get or set the padding to put around the file list portion of the control (the portion that actually has the files listed). | `get, set` |
 | `ScrollBarVisibility` | [`HorizontalScrollBarVisibility`](#horizontalscrollbarvisibility)<br>Get or set the appearance of the horizontal scroll bar when displaying the list of filenames. Does nothing if `DisplayFilenames` is set to false. | `get, set` |
 | `string` | [`NoFilesSelectedMessage`](#nofilesselectedmessage)<br>Get or set the message displayed when no files have been selected. The default value is "(no files selected)". | `get, set` |
-| [`LimitableStringCollection`](./GeneratedDocs/Utils.LimitableStringCollection) | [`SelectedFiles`](#selectedfiles)<br>Get the list of files selected in this FileSelect. You can add or remove items from the collection, or set the collection's max size via the `Capacity` property. | `get` |
+| [`LimitableStringCollection`](Utils.LimitableStringCollection) | [`SelectedFiles`](#selectedfiles)<br>Get the list of files selected in this FileSelect. You can add or remove items from the collection, or set the collection's max size via the `Capacity` property. | `get` |
 | `bool` | [`ShowIcon`](#showicon)<br>Get or set if the file icons are shown for selected files. | `get, set` |
 | `ScrollBarVisibility` | [`VerticalScrollBarVisibility`](#verticalscrollbarvisibility)<br>Get or set the appearance of the vertical scroll bar when displaying the list of filenames. Does nothing if `DisplayFilenames` is set to false. | `get, set` |
 
@@ -55,7 +55,7 @@ System.Windows.Controls.Control --> SolidShineUi.FileSelect
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
 | `void` | [`BrowseFiles`](#browsefiles)()<br>Display an OpenFileDialog for the user to select files. |
 | `void` | [`ClearAllSelectedFiles`](#clearallselectedfiles)()<br>Clears all files from the SelectedFiles list. No files are then selected. |
 | `void` | [`CopyFilenamesToClipboard`](#copyfilenamestoclipboard)()<br>Copy the filenames for all the selected files to the clipboard. Each file path is on its own separate line. |
@@ -100,7 +100,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.

@@ -20,15 +20,15 @@ A helper class to manage keyboard shortcut support for a given WPF window. Conne
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| [`KeyRegistry`](./GeneratedDocs/KeyboardShortcuts.KeyRegistry) | [`KeyRegistry`](#keyregistry)<br>Get the KeyRegistry used by this KeyboardShortcutHandler. The KeyRegistry contains a list of all the shortcuts registered. | `get` |
+| [`KeyRegistry`](KeyboardShortcuts.KeyRegistry) | [`KeyRegistry`](#keyregistry)<br>Get the KeyRegistry used by this KeyboardShortcutHandler. The KeyRegistry contains a list of all the shortcuts registered. | `get` |
 | `Window` | [`Window`](#window)<br>Get the window that this KeyboardShortcutHandler is connected to. When keys are pressed in this window, this will activate keyboard shortcuts. | `get` |
 
 ### Methods
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`LoadShortcutsFromFile`](#loadshortcutsfromfile)(`string` file, [`KeyActionList`](./GeneratedDocs/KeyboardShortcuts.KeyActionList) methodList)<br>Load in and register keyboard shortcuts from a file. A KeyActionList is needed to map the shortcuts to their actions. |
-| `void` | [`LoadShortcutsFromList`](#loadshortcutsfromlist)(`List`&lt;[`KeyboardShortcut`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcut)&gt; ks) |
+| `void` | [`LoadShortcutsFromFile`](#loadshortcutsfromfile)(`string` file, [`KeyActionList`](KeyboardShortcuts.KeyActionList) methodList)<br>Load in and register keyboard shortcuts from a file. A KeyActionList is needed to map the shortcuts to their actions. |
+| `void` | [`LoadShortcutsFromList`](#loadshortcutsfromlist)(`List`&lt;[`KeyboardShortcut`](KeyboardShortcuts.KeyboardShortcut)&gt; ks) |
 | `Task` | [`WriteShortcutsToFileAsync`](#writeshortcutstofileasync)(`string` file)<br>Write the currently registered keyboard shortcuts to a file, which can be loaded in later. |
 
 ## Details
@@ -59,7 +59,7 @@ public void LoadShortcutsFromList(List<KeyboardShortcut> ks)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| `List`&lt;[`KeyboardShortcut`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcut)&gt; | ks |   |
+| `List`&lt;[`KeyboardShortcut`](KeyboardShortcuts.KeyboardShortcut)&gt; | ks |   |
 
 #### LoadShortcutsFromFile
 ```csharp
@@ -69,7 +69,7 @@ public void LoadShortcutsFromFile(string file, KeyActionList methodList)
 | Type | Name | Description |
 | --- | --- | --- |
 | `string` | file | The file to load from. |
-| [`KeyActionList`](./GeneratedDocs/KeyboardShortcuts.KeyActionList) | methodList | The list of actions available for keyboard shortcuts, to use for mapping. |
+| [`KeyActionList`](KeyboardShortcuts.KeyActionList) | methodList | The list of actions available for keyboard shortcuts, to use for mapping. |
 
 ##### Summary
 Load in and register keyboard shortcuts from a file. A KeyActionList is needed to map the shortcuts to their actions.

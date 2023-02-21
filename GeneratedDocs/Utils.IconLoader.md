@@ -51,7 +51,7 @@ public static BitmapSource LoadIcon(string iconName, ColorScheme cs)
 | Type | Name | Description |
 | --- | --- | --- |
 | `string` | iconName | The name of the icon. |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The ColorScheme to use to determine which variation to use. |
+| [`ColorScheme`](ColorScheme) | cs | The ColorScheme to use to determine which variation to use. |
 
 ##### Summary
 Load an icon from SolidShineUI's internal icon list, using the given ColorScheme to determine which variation to use.

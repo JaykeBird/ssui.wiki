@@ -32,7 +32,7 @@ System.Windows.Controls.Primitives.ButtonBase --> SolidShineUi.FlatButton
 | `Thickness` | [`BorderSelectionThickness`](#borderselectionthickness)<br>Get or set the thickness of the border around the button, while the button is in a selected ( `IsSelected` ) state. | `get, set` |
 | `Thickness` | [`BorderThickness`](#borderthickness)<br>Get or set the thickness of the border around the button. | `get, set` |
 | `Brush` | [`ClickBrush`](#clickbrush)<br>Get or set the brush used for the background of the control while the mouse is clicking it. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to this button. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to this button. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
 | `CornerRadius` | [`CornerRadius`](#cornerradius)<br>Get or set the corner radius (or radii) to use for the button and its border. Can be used to create a rounded button. | `get, set` |
 | `Brush` | [`DisabledBrush`](#disabledbrush)<br>Get or set the brush used for the background of the control when the control is disabled. | `get, set` |
 | `Brush` | [`HighlightBrush`](#highlightbrush)<br>Get or set the brush used for the background of the control while the mouse is over it, or it has keyboard focus. | `get, set` |
@@ -132,7 +132,7 @@ public void ApplyColorScheme(ColorScheme cs, bool transparentBack, bool useAccen
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply |
 | `bool` | transparentBack | Set if the button should have no background when not focused or highlighted. This can also be achieved with the `TransparentBack` property. |
 | `bool` | useAccentColors | Set if accent colors should be used for this button, rather than the main color scheme colors.<br>            This can also be achieved with the `UseAccentColors` property. |
 
@@ -146,7 +146,7 @@ public void ApplyColorScheme(HighContrastOption hco, bool transparentBack)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`HighContrastOption`](./GeneratedDocs/HighContrastOption) | hco | The high-contrast color scheme to apply. |
+| [`HighContrastOption`](HighContrastOption) | hco | The high-contrast color scheme to apply. |
 | `bool` | transparentBack | Set if the button should have no background when not focused or highlighted. This can also be achieved with the `TransparentBack` property. |
 
 ##### Summary

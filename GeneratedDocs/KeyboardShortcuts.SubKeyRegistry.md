@@ -24,7 +24,7 @@ A key registry that has a master key registry that it syncs up with. Useful in s
 ### Inheritance
  - [
 `KeyRegistry`
-](./GeneratedDocs/KeyboardShortcuts.KeyRegistry)
+](KeyboardShortcuts.KeyRegistry)
 
 ### Constructors
 #### SubKeyRegistry
@@ -34,7 +34,7 @@ public SubKeyRegistry(KeyRegistry master)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`KeyRegistry`](./GeneratedDocs/KeyboardShortcuts.KeyRegistry) | master | The master KeyRegistry to stay in sync with. |
+| [`KeyRegistry`](KeyboardShortcuts.KeyRegistry) | master | The master KeyRegistry to stay in sync with. |
 
 ##### Summary
 Create a SubKeyRegistry.

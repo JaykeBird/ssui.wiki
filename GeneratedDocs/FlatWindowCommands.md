@@ -3,7 +3,7 @@
 # FlatWindowCommands `class`
 
 ## Description
-Contains a collection of commands that can be used with the [FlatWindow](./GeneratedDocs/FlatWindow) class (and any classes that inherit from it).
+Contains a collection of commands that can be used with the [FlatWindow](FlatWindow) class (and any classes that inherit from it).
 
 ## Diagram
 ```mermaid
@@ -28,7 +28,7 @@ Contains a collection of commands that can be used with the [FlatWindow](./Gener
 
 ## Details
 ### Summary
-Contains a collection of commands that can be used with the [FlatWindow](./GeneratedDocs/FlatWindow) class (and any classes that inherit from it).
+Contains a collection of commands that can be used with the [FlatWindow](FlatWindow) class (and any classes that inherit from it).
 
 ### Properties
 #### CloseWindow

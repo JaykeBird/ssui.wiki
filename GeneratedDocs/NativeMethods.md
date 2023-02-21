@@ -20,9 +20,9 @@ A small collection of methods to interact with native Windows libraries, used to
 #### Public Static methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`DisableMaximizeAction`](#disablemaximizeaction)(`Window` w)<br>Calls the native Windows method to disable the Maximize action (via the right-click menu and the like). For [FlatWindow](./GeneratedDocs/FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical button. |
-| `void` | [`DisableMinimizeAction`](#disableminimizeaction)(`Window` w)<br>Calls the native Windows method to disable the Minimize action (via the right-click menu and the like). For [FlatWindow](./GeneratedDocs/FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical button. |
-| `void` | [`DisableMinimizeAndMaximizeActions`](#disableminimizeandmaximizeactions)(`Window` w)<br>Calls the native Windows method to disable the Minimize and Maximize actions (via the right-click menu and the like). For [FlatWindow](./GeneratedDocs/FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical buttons. |
+| `void` | [`DisableMaximizeAction`](#disablemaximizeaction)(`Window` w)<br>Calls the native Windows method to disable the Maximize action (via the right-click menu and the like). For [FlatWindow](FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical button. |
+| `void` | [`DisableMinimizeAction`](#disableminimizeaction)(`Window` w)<br>Calls the native Windows method to disable the Minimize action (via the right-click menu and the like). For [FlatWindow](FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical button. |
+| `void` | [`DisableMinimizeAndMaximizeActions`](#disableminimizeandmaximizeactions)(`Window` w)<br>Calls the native Windows method to disable the Minimize and Maximize actions (via the right-click menu and the like). For [FlatWindow](FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical buttons. |
 | `IntPtr` | [`GetDC`](#getdc)(`IntPtr` hwnd)<br>Get a handle to the display context, either for a certain window or for the entire screen. This can be used to directly draw or get visual info for that particular context. |
 | `BitmapSource` | [`GetLargeIcon`](#getlargeicon)(`string` path)<br>Get an 32x32 image that is associated with a file. |
 | `IntPtr` | [`GetLargeIconHandle`](#getlargeiconhandle)(`string` path)<br>Get a handle for a large (32x32) icon associated with a file. |
@@ -198,7 +198,7 @@ public static void DisableMaximizeAction(Window w)
 | `Window` | w |   |
 
 ##### Summary
-Calls the native Windows method to disable the Maximize action (via the right-click menu and the like). For [FlatWindow](./GeneratedDocs/FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical button.
+Calls the native Windows method to disable the Maximize action (via the right-click menu and the like). For [FlatWindow](FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical button.
 
 #### DisableMinimizeAction
 ```csharp
@@ -210,7 +210,7 @@ public static void DisableMinimizeAction(Window w)
 | `Window` | w |   |
 
 ##### Summary
-Calls the native Windows method to disable the Minimize action (via the right-click menu and the like). For [FlatWindow](./GeneratedDocs/FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical button.
+Calls the native Windows method to disable the Minimize action (via the right-click menu and the like). For [FlatWindow](FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical button.
 
 #### DisableMinimizeAndMaximizeActions
 ```csharp
@@ -222,7 +222,7 @@ public static void DisableMinimizeAndMaximizeActions(Window w)
 | `Window` | w |   |
 
 ##### Summary
-Calls the native Windows method to disable the Minimize and Maximize actions (via the right-click menu and the like). For [FlatWindow](./GeneratedDocs/FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical buttons.
+Calls the native Windows method to disable the Minimize and Maximize actions (via the right-click menu and the like). For [FlatWindow](FlatWindow) , you'll want to update the CaptionDisplayType to remove the physical buttons.
 
 #### SHGetFileInfo
 ```csharp

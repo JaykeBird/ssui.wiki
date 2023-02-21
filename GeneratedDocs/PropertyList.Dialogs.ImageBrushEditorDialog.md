@@ -45,7 +45,7 @@ SolidShineUi.FlatWindow --> SolidShineUi.PropertyList.Dialogs.ImageBrushEditorDi
  - `IComponentConnector`
  - [
 `FlatWindow`
-](./GeneratedDocs/FlatWindow)
+](FlatWindow)
 
 ### Constructors
 #### ImageBrushEditorDialog [1/2]
@@ -62,7 +62,7 @@ public ImageBrushEditorDialog(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs |   |
+| [`ColorScheme`](ColorScheme) | cs |   |
 
 ##### Summary
 Create a ImageBrushEditorDialog, with the color scheme pre-defined.

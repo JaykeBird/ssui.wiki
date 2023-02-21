@@ -30,14 +30,14 @@ System.Windows.Controls.UserControl --> SolidShineUi.Utils.TabDisplayItem
 | `Brush` | [`BorderBrush`](#borderbrush)<br>Get or set the brush for the border of this control. | `get, set` |
 | `Brush` | [`BorderHighlightBrush`](#borderhighlightbrush)<br>Get or set the brush for the border while this TabDisplayItem is highlighted (i.e. the mouse is over it, or it had keyboard focus). | `get, set` |
 | `bool` | [`CanSelect`](#canselect)<br>Get or set if the tab can be selected. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to the window. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme to apply to the window. | `get, set` |
 | `Brush` | [`HighlightBrush`](#highlightbrush)<br>Get or set the brush for the background while this TabDisplayItem is highlighted (i.e. the mouse is over it, or it has keyboard focus). | `get, set` |
 | `bool` | [`IsDirty`](#isdirty)<br>Get or set if this tab is dirty. This can be used to visually indicate, for example, unsaved changes in the tab's contents. | `get, set` |
 | `bool` | [`IsSelected`](#isselected)<br>Get or set if this tab is selected. A selected tab will have visual differences to show that it is selected. | `get, set` |
-| [`TabControl`](./GeneratedDocs/TabControl) | [`ParentTabControl`](#parenttabcontrol)<br>Get or set the parent TabControl item that holds this tab item. | `get, set` |
+| [`TabControl`](TabControl) | [`ParentTabControl`](#parenttabcontrol)<br>Get or set the parent TabControl item that holds this tab item. | `get, set` |
 | `bool` | [`ShowTabsOnBottom`](#showtabsonbottom)<br>Get or set if the parent tab control has its ShowTabsOnBottom property set. | `get, set` |
-| `Brush` | [`TabBackground`](#tabbackground)<br>Get or set the brush used for the custom background of this tab. Taken from [TabItem](./GeneratedDocs/TabItem).[TabBackground](#tabbackground) . | `get, set` |
-| [`TabItem`](./GeneratedDocs/TabItem) | [`TabItem`](#tabitem)<br>The TabItem that this TabDisplayItem is representing. It is not advisable to change this property after the control is loaded; instead, just create a new TabDisplayItem. | `get, set` |
+| `Brush` | [`TabBackground`](#tabbackground)<br>Get or set the brush used for the custom background of this tab. Taken from [TabItem](TabItem).[TabBackground](#tabbackground) . | `get, set` |
+| [`TabItem`](TabItem) | [`TabItem`](#tabitem)<br>The TabItem that this TabDisplayItem is representing. It is not advisable to change this property after the control is loaded; instead, just create a new TabDisplayItem. | `get, set` |
 
 ### Methods
 #### Public Static methods
@@ -48,7 +48,7 @@ System.Windows.Controls.UserControl --> SolidShineUi.Utils.TabDisplayItem
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
 | `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
 
 #### Internal  methods
@@ -76,7 +76,7 @@ public TabDisplayItem(TabItem tab)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`TabItem`](./GeneratedDocs/TabItem) | tab | The base TabItem that this TabDisplayItem represents. |
+| [`TabItem`](TabItem) | tab | The base TabItem that this TabDisplayItem represents. |
 
 ##### Summary
 Create a TabDisplayItem.
@@ -102,7 +102,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -151,7 +151,7 @@ Get or set the brush for the border of this control.
 public Brush TabBackground { get; set; }
 ```
 ##### Summary
-Get or set the brush used for the custom background of this tab. Taken from [TabItem](./GeneratedDocs/TabItem).[TabBackground](#tabbackground) .
+Get or set the brush used for the custom background of this tab. Taken from [TabItem](TabItem).[TabBackground](#tabbackground) .
 
 #### CanSelect
 ```csharp
@@ -292,6 +292,6 @@ public delegate void TabItemDropEventHandler(object sender, TabItemDropEventArgs
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`TabItemDropEventArgs`](./GeneratedDocs/Utils.TabItemDropEventArgs) | e |   |
+| [`TabItemDropEventArgs`](Utils.TabItemDropEventArgs) | e |   |
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

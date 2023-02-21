@@ -27,16 +27,16 @@ SolidShineUi.SelectableUserControl --> SolidShineUi.PropertyList.ListEditorItem
 | --- | --- | --- |
 | `int` | [`ItemIndex`](#itemindex)<br>Get or set the index of this item in the larger collection or list. | `get, set` |
 | `object` | [`ItemValue`](#itemvalue)<br>Get or set the value of the property shown. | `get, set` |
-| [`IPropertyEditor`](./GeneratedDocs/PropertyList.-IPropertyEditor) | [`PropertyEditorControl`](#propertyeditorcontrol)<br>Get or set the editor control to use to allow editing the value of this property. | `get, set` |
-| [`ListEditorItemControls`](./GeneratedDocs/PropertyList.-ListEditorItemControls) | [`VisibleControls`](#visiblecontrols)<br>Get or set the controls that visible for this ListEditorItem. | `get, set` |
+| [`IPropertyEditor`](PropertyList.-IPropertyEditor) | [`PropertyEditorControl`](#propertyeditorcontrol)<br>Get or set the editor control to use to allow editing the value of this property. | `get, set` |
+| [`ListEditorItemControls`](PropertyList.-ListEditorItemControls) | [`VisibleControls`](#visiblecontrols)<br>Get or set the controls that visible for this ListEditorItem. | `get, set` |
 
 ### Methods
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>When overridden by a derived class, this method is automatically called each time the color scheme is updated by the parent SelectPanel. Use this to update child controls. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>When overridden by a derived class, this method is automatically called each time the color scheme is updated by the parent SelectPanel. Use this to update child controls. |
 | `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
-| `void` | [`LoadItem`](#loaditem)(`object` value, `Type` type, [`IPropertyEditor`](./GeneratedDocs/PropertyList.-IPropertyEditor) editor)<br>Load in a property to show in this PropertyEditorItem, with (if possible) a IPropertyEditor control to allow editing the property value. |
+| `void` | [`LoadItem`](#loaditem)(`object` value, `Type` type, [`IPropertyEditor`](PropertyList.-IPropertyEditor) editor)<br>Load in a property to show in this PropertyEditorItem, with (if possible) a IPropertyEditor control to allow editing the property value. |
 
 #### Internal  methods
 | Returns | Name |
@@ -48,7 +48,7 @@ SolidShineUi.SelectableUserControl --> SolidShineUi.PropertyList.ListEditorItem
  - `IComponentConnector`
  - [
 `SelectableUserControl`
-](./GeneratedDocs/SelectableUserControl)
+](SelectableUserControl)
 
 ### Constructors
 #### ListEditorItem
@@ -66,7 +66,7 @@ public override void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The new color scheme. |
+| [`ColorScheme`](ColorScheme) | cs | The new color scheme. |
 
 ##### Summary
 When overridden by a derived class, this method is automatically called each time the color scheme is updated by the parent SelectPanel. Use this to update child controls.
@@ -78,9 +78,9 @@ public void LoadItem(object value, Type type, IPropertyEditor editor)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| `object` | value | The value of the property, in regards to the object being observed in the parent [ExperimentalPropertyList](./GeneratedDocs/PropertyList.-ExperimentalPropertyList) . |
+| `object` | value | The value of the property, in regards to the object being observed in the parent [ExperimentalPropertyList](PropertyList.-ExperimentalPropertyList) . |
 | `Type` | type | The type of the item being passed in. |
-| [`IPropertyEditor`](./GeneratedDocs/PropertyList.-IPropertyEditor) | editor | The IPropertyEditor control, if present, that is useable for editing the value of this property. |
+| [`IPropertyEditor`](PropertyList.-IPropertyEditor) | editor | The IPropertyEditor control, if present, that is useable for editing the value of this property. |
 
 ##### Summary
 Load in a property to show in this PropertyEditorItem, with (if possible) a IPropertyEditor control to allow editing the property value.

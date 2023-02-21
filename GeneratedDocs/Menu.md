@@ -26,7 +26,7 @@ System.Windows.Controls.Menu --> SolidShineUi.Menu
 | --- | --- | --- |
 | `Brush` | [`BorderBrush`](#borderbrush)<br>Get or set the brush used for the border of the menu's drop-down area. | `get, set` |
 | `Brush` | [`CheckedBrush`](#checkedbrush)<br>Get or set the brush to use for the check highlight for checked menu items. | `get, set` |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
+| [`ColorScheme`](ColorScheme) | [`ColorScheme`](#colorscheme)<br>Get or set the color scheme used for this control. The color scheme can quickly apply a whole visual style to your control. | `get, set` |
 | `Brush` | [`DisabledBrush`](#disabledbrush)<br>Get or set the brush used for the foreground of menu items that are disabled. | `get, set` |
 | `Brush` | [`HighlightBrush`](#highlightbrush)<br>Get or set the brush used for the top-level menu items in the menu bar, when the mouse is over them or they have keyboard focus. | `get, set` |
 | `Brush` | [`HighlightSubitemBrush`](#highlightsubitembrush)<br>Get or set the brush used for menu items that aren't top-level on the menu bar, when the mouse is over them or they have keyboard focus. | `get, set` |
@@ -74,7 +74,7 @@ public void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
+| [`ColorScheme`](ColorScheme) | cs | The color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
@@ -86,7 +86,7 @@ public void ApplyColorScheme(HighContrastOption hco)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`HighContrastOption`](./GeneratedDocs/HighContrastOption) | hco | The high-contrast color scheme to apply. |
+| [`HighContrastOption`](HighContrastOption) | hco | The high-contrast color scheme to apply. |
 
 ##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.

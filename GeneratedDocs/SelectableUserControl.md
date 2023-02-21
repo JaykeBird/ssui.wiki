@@ -35,8 +35,8 @@ System.Windows.Controls.UserControl --> SolidShineUi.SelectableUserControl
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](./GeneratedDocs/ColorScheme) cs)<br>When overridden by a derived class, this method is automatically called each time the color scheme is updated by the parent SelectPanel. Use this to update child controls. |
-| `void` | [`SetIsSelectedWithSource`](#setisselectedwithsource)(`bool` value, [`SelectionChangeTrigger`](./GeneratedDocs/SelectionChangeTrigger) triggerMethod, `object` triggerSource)<br>Set the [SelectableUserControl](SelectableUserControl).[IsSelected](#isselected) value of this control, while also defining how the selection was changed. |
+| `void` | [`ApplyColorScheme`](#applycolorscheme)([`ColorScheme`](ColorScheme) cs)<br>When overridden by a derived class, this method is automatically called each time the color scheme is updated by the parent SelectPanel. Use this to update child controls. |
+| `void` | [`SetIsSelectedWithSource`](#setisselectedwithsource)(`bool` value, [`SelectionChangeTrigger`](SelectionChangeTrigger) triggerMethod, `object` triggerSource)<br>Set the [SelectableUserControl](SelectableUserControl).[IsSelected](#isselected) value of this control, while also defining how the selection was changed. |
 
 ## Details
 ### Summary
@@ -61,7 +61,7 @@ public virtual void ApplyColorScheme(ColorScheme cs)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The new color scheme. |
+| [`ColorScheme`](ColorScheme) | cs | The new color scheme. |
 
 ##### Summary
 When overridden by a derived class, this method is automatically called each time the color scheme is updated by the parent SelectPanel. Use this to update child controls.
@@ -74,7 +74,7 @@ public void SetIsSelectedWithSource(bool value, SelectionChangeTrigger triggerMe
 | Type | Name | Description |
 | --- | --- | --- |
 | `bool` | value | The value to set [SelectableUserControl](SelectableUserControl).[IsSelected](#isselected) to. |
-| [`SelectionChangeTrigger`](./GeneratedDocs/SelectionChangeTrigger) | triggerMethod | The source or method used to trigger the change in selection. |
+| [`SelectionChangeTrigger`](SelectionChangeTrigger) | triggerMethod | The source or method used to trigger the change in selection. |
 | `object` | triggerSource | The object that triggered the change. |
 
 ##### Summary
@@ -161,6 +161,6 @@ public delegate void ItemSelectionChangedEventHandler(object sender, ItemSelecti
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`ItemSelectionChangedEventArgs`](./GeneratedDocs/ItemSelectionChangedEventArgs) | e |   |
+| [`ItemSelectionChangedEventArgs`](ItemSelectionChangedEventArgs) | e |   |
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

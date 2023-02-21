@@ -66,7 +66,7 @@ A type of CollectionView that operates as a SelectableCollection. This can be us
 | `T` | The type of items in the collection. |  |
 
 ### Inheritance
- - [`ISelectableCollectionSource`](./GeneratedDocs/ISelectableCollectionSourceT)&lt;`T`&gt;
+ - [`ISelectableCollectionSource`](ISelectableCollectionSourceT)&lt;`T`&gt;
  - `IEnumerable`&lt;`T`&gt;
  - `IEnumerable`
  - `ListCollectionView`

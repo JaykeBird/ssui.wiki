@@ -20,14 +20,14 @@ A class to hold and handle keyboard shortcuts, and determine which shortcut to u
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| `IReadOnlyList`&lt;[`KeyboardShortcut`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcut)&gt; | [`RegisteredShortcuts`](#registeredshortcuts)<br>A read-only list of all keyboard shortcuts registed in this registry. Use the RegisteryKeyShortcut and UnregisterKeyShortcut methods to add or remove shortcuts. | `get` |
+| `IReadOnlyList`&lt;[`KeyboardShortcut`](KeyboardShortcuts.KeyboardShortcut)&gt; | [`RegisteredShortcuts`](#registeredshortcuts)<br>A read-only list of all keyboard shortcuts registed in this registry. Use the RegisteryKeyShortcut and UnregisterKeyShortcut methods to add or remove shortcuts. | `get` |
 
 ### Methods
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| ([`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) Item1, `string` Item2) | [`GetActionForKey`](#getactionforkey-12)(`...`)<br>Get the IKeyAction associated with a certain keyboard shortcut. |
-| `IEnumerable`&lt;[`KeyboardShortcut`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcut)&gt; | [`GetShortcutsForMethod`](#getshortcutsformethod)(`string` methodId)<br>Get a list of keyboard shortcuts registered to a certain method. |
+| ([`IKeyAction`](KeyboardShortcuts.IKeyAction) Item1, `string` Item2) | [`GetActionForKey`](#getactionforkey-12)(`...`)<br>Get the IKeyAction associated with a certain keyboard shortcut. |
+| `IEnumerable`&lt;[`KeyboardShortcut`](KeyboardShortcuts.KeyboardShortcut)&gt; | [`GetShortcutsForMethod`](#getshortcutsformethod)(`string` methodId)<br>Get a list of keyboard shortcuts registered to a certain method. |
 | `void` | [`RegisterKeyShortcut`](#registerkeyshortcut-12)(`...`)<br>Register a keyboard shortcut with the registry. |
 | `bool` | [`UnregisterKeyShortcut`](#unregisterkeyshortcut-12)(`...`)<br>Unregister (remove) a shortcut from this registry. |
 
@@ -49,7 +49,7 @@ public void RegisterKeyShortcut(KeyboardShortcut kc)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`KeyboardShortcut`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcut) | kc | The keyboard shortcut to register. |
+| [`KeyboardShortcut`](KeyboardShortcuts.KeyboardShortcut) | kc | The keyboard shortcut to register. |
 
 ##### Summary
 Register a keyboard shortcut with the registry.
@@ -61,9 +61,9 @@ public void RegisterKeyShortcut(KeyboardCombination combination, Key key, IKeyAc
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`KeyboardCombination`](./GeneratedDocs/KeyboardShortcuts.KeyboardCombination) | combination | The combination of modifier keys to press for this shortcut. |
+| [`KeyboardCombination`](KeyboardShortcuts.KeyboardCombination) | combination | The combination of modifier keys to press for this shortcut. |
 | `Key` | key | The specific key that activates this keyboard shortcut. |
-| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | action | The action to perform when the keyboard shortcut is pressed. |
+| [`IKeyAction`](KeyboardShortcuts.IKeyAction) | action | The action to perform when the keyboard shortcut is pressed. |
 
 ##### Summary
 Register a keyboard shortcut with the registry.
@@ -75,7 +75,7 @@ public bool UnregisterKeyShortcut(KeyboardShortcut ks)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`KeyboardShortcut`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcut) | ks | The keyboard shortcut to unregister. |
+| [`KeyboardShortcut`](KeyboardShortcuts.KeyboardShortcut) | ks | The keyboard shortcut to unregister. |
 
 ##### Summary
 Unregister (remove) a shortcut from this registry.
@@ -94,7 +94,7 @@ public bool UnregisterKeyShortcut(KeyboardCombination combination, Key key)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`KeyboardCombination`](./GeneratedDocs/KeyboardShortcuts.KeyboardCombination) | combination | The combination of modifier keys to be pressed for this shortcut. |
+| [`KeyboardCombination`](KeyboardShortcuts.KeyboardCombination) | combination | The combination of modifier keys to be pressed for this shortcut. |
 | `Key` | key | The key to press to activate this shortcut. |
 
 ##### Summary
@@ -110,7 +110,7 @@ public IEnumerable<KeyboardShortcut> GetShortcutsForMethod(string methodId)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| `string` | methodId | The name of the method. If you used [RoutedEventKeyAction](./GeneratedDocs/KeyboardShortcuts.RoutedEventKeyAction).CreateListFromMenu(SolidShineUi.Menu) to fill from a menu, the name will be the name of the MenuItem itself. |
+| `string` | methodId | The name of the method. If you used [RoutedEventKeyAction](KeyboardShortcuts.RoutedEventKeyAction).CreateListFromMenu(SolidShineUi.Menu) to fill from a menu, the name will be the name of the MenuItem itself. |
 
 ##### Summary
 Get a list of keyboard shortcuts registered to a certain method.
@@ -125,7 +125,7 @@ public (IKeyAction Item1, string Item2) GetActionForKey(KeyboardCombination comb
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`KeyboardCombination`](./GeneratedDocs/KeyboardShortcuts.KeyboardCombination) | combination | The combination of modifier keys to have pressed for this shortcut. |
+| [`KeyboardCombination`](KeyboardShortcuts.KeyboardCombination) | combination | The combination of modifier keys to have pressed for this shortcut. |
 | `Key` | key | The key for this shortcut. |
 
 ##### Summary
@@ -184,6 +184,6 @@ public delegate void KeyboardShortcutEventHandler(object sender, KeyboardShortcu
 | Type | Name | Description |
 | --- | --- | --- |
 | `object` | sender |   |
-| [`KeyboardShortcutEventArgs`](./GeneratedDocs/KeyboardShortcuts.KeyboardShortcutEventArgs) | e |   |
+| [`KeyboardShortcutEventArgs`](KeyboardShortcuts.KeyboardShortcutEventArgs) | e |   |
 
 *Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

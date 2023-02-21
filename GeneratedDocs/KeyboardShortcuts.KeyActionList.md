@@ -24,25 +24,25 @@ System.Collections.Generic.List_1 --> SolidShineUi.KeyboardShortcuts.KeyActionLi
 #### Public  properties
 | Type | Name | Methods |
 | --- | --- | --- |
-| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | [`Item`](#item) | `get` |
+| [`IKeyAction`](KeyboardShortcuts.IKeyAction) | [`Item`](#item) | `get` |
 
 ### Methods
 #### Public  methods
 | Returns | Name |
 | --- | --- |
-| `bool` | [`Add`](#add)([`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) action)<br>Add an IKeyAction to the list. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not added. |
-| `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; | [`AddRange`](#addrange)(`IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; actions) |
+| `bool` | [`Add`](#add)([`IKeyAction`](KeyboardShortcuts.IKeyAction) action)<br>Add an IKeyAction to the list. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not added. |
+| `IEnumerable`&lt;[`IKeyAction`](KeyboardShortcuts.IKeyAction)&gt; | [`AddRange`](#addrange)(`IEnumerable`&lt;[`IKeyAction`](KeyboardShortcuts.IKeyAction)&gt; actions) |
 | `bool` | [`ContainsId`](#containsid)(`string` id)<br>Get if this list contains an IKeyAction with this ID. |
-| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | [`GetFromId`](#getfromid)(`string` id)<br>Get an IKeyAction with a particular ID. |
-| `bool` | [`Insert`](#insert)(`int` index, [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) action)<br>Inserts an IKeyAction to the list at the specified index. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not inserted. |
-| `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; | [`InsertRange`](#insertrange)(`int` index, `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; actions) |
+| [`IKeyAction`](KeyboardShortcuts.IKeyAction) | [`GetFromId`](#getfromid)(`string` id)<br>Get an IKeyAction with a particular ID. |
+| `bool` | [`Insert`](#insert)(`int` index, [`IKeyAction`](KeyboardShortcuts.IKeyAction) action)<br>Inserts an IKeyAction to the list at the specified index. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not inserted. |
+| `IEnumerable`&lt;[`IKeyAction`](KeyboardShortcuts.IKeyAction)&gt; | [`InsertRange`](#insertrange)(`int` index, `IEnumerable`&lt;[`IKeyAction`](KeyboardShortcuts.IKeyAction)&gt; actions) |
 
 ## Details
 ### Summary
 A list of IKeyActions, used for loading a keyboard shortcuts settings file and associating the commands' IDs to their key actions. Also verifies that there are not multiple key actions with the same ID.
 
 ### Inheritance
- - `List`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt;
+ - `List`&lt;[`IKeyAction`](KeyboardShortcuts.IKeyAction)&gt;
 
 ### Constructors
 #### KeyActionList
@@ -58,7 +58,7 @@ public bool Add(IKeyAction action)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | action | The IKeyAction to add. |
+| [`IKeyAction`](KeyboardShortcuts.IKeyAction) | action | The IKeyAction to add. |
 
 ##### Summary
 Add an IKeyAction to the list. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not added.
@@ -73,7 +73,7 @@ public IEnumerable<IKeyAction> AddRange(IEnumerable<IKeyAction> actions)
 ##### Arguments
 | Type | Name | Description |
 | --- | --- | --- |
-| `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; | actions |   |
+| `IEnumerable`&lt;[`IKeyAction`](KeyboardShortcuts.IKeyAction)&gt; | actions |   |
 
 #### Insert
 ```csharp
@@ -83,7 +83,7 @@ public bool Insert(int index, IKeyAction action)
 | Type | Name | Description |
 | --- | --- | --- |
 | `int` | index | The zero-based index to insert the IKeyAction at. |
-| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | action | The IKeyAction to add. |
+| [`IKeyAction`](KeyboardShortcuts.IKeyAction) | action | The IKeyAction to add. |
 
 ##### Summary
 Inserts an IKeyAction to the list at the specified index. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not inserted.
@@ -99,7 +99,7 @@ public IEnumerable<IKeyAction> InsertRange(int index, IEnumerable<IKeyAction> ac
 | Type | Name | Description |
 | --- | --- | --- |
 | `int` | index |   |
-| `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; | actions |   |
+| `IEnumerable`&lt;[`IKeyAction`](KeyboardShortcuts.IKeyAction)&gt; | actions |   |
 
 #### ContainsId
 ```csharp

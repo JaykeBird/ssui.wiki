@@ -86,7 +86,7 @@ Gets or sets the visibility of the caption buttons, specifically which buttons s
 
 ##### Remarks
 Note that this does not disable these functions from being possible with a window, it only hides the buttons in the top corner.
-            Please use [FlatWindow](./GeneratedDocs/FlatWindow).DisableMaximizeAction and [FlatWindow](./GeneratedDocs/FlatWindow).DisableMinimizeAction to disable actions in a window.
+            Please use [FlatWindow](FlatWindow).DisableMaximizeAction and [FlatWindow](FlatWindow).DisableMinimizeAction to disable actions in a window.
 
 ##### Value
 The visible buttons.

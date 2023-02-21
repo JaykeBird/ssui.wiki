@@ -38,7 +38,7 @@ Event arguments for when the current selection of a SelectableCollection is chan
 ### Inheritance
  - [
 `CollectionSelectionChangedEventArgs`
-](./GeneratedDocs/CollectionSelectionChangedEventArgs)
+](CollectionSelectionChangedEventArgs)
 
 ### Constructors
 #### SelectionChangedEventArgs
