@@ -5,7 +5,7 @@ The [FlatWindow](FlatWindow) class is Solid Shine UI's replacement for the stand
 
 This page will focus on the properties that are available for FlatWindow and how to use them to customize aspects of the window and title bar.
 
-(Note for RTL systems: there will be a lot of references to top-right and top-left. for RTL, these are reversed, so top-right becomes top-left and vice versa. Otherwise, all content here is the same.)
+(Note for RTL systems: there will be a lot of references to top-right and top-left. For RTL (right-to-left), these are reversed, so top-right becomes top-left and vice versa. Otherwise, all content here is the same.)
 
 ## Modifying the Caption Buttons and window actions
 
