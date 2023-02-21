@@ -1,35 +1,77 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/Utils.DoubleStringConverter.md)
  
-DoubleStringConverter
-=====================
+# DoubleStringConverter `class`
 
-```
-SolidShineUi.Utils.DoubleStringConverter
-```
-
+## Description
 Converts a double into a string for display in XAML.
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi.Utils
+  SolidShineUi.Utils.DoubleStringConverter[[DoubleStringConverter]]
+  end
+  subgraph System.Windows.Data
+System.Windows.Data.IValueConverter[[IValueConverter]]
+  end
+System.Windows.Data.IValueConverter --> SolidShineUi.Utils.DoubleStringConverter
+```
 
-## Methods
+## Members
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `object` | [`Convert`](#convert)(`object` value, `Type` targetType, `object` parameter, `CultureInfo` culture)<br>Convert a double into a string, with rounding possible by setting the `parameter` value. |
+| `object` | [`ConvertBack`](#convertback)(`object` value, `Type` targetType, `object` parameter, `CultureInfo` culture)<br>Convert a string back into a double, by parsing the string. |
 
-### Convert(object, System.Type, object, System.Globalization.CultureInfo)
+## Details
+### Summary
+Converts a double into a string for display in XAML.
+
+### Inheritance
+ - `IValueConverter`
+
+### Constructors
+#### DoubleStringConverter
+```csharp
+public DoubleStringConverter()
+```
+
+### Methods
+#### Convert
+```csharp
+public virtual object Convert(object value, Type targetType, object parameter, CultureInfo culture)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `object` | value | The double object to convert |
+| `Type` | targetType | Not used, returned type will always be string |
+| `object` | parameter | The number of decimals to use (integer) |
+| `CultureInfo` | culture | Not used |
+
+##### Summary
+Convert a double into a string, with rounding possible by setting the `parameter` value.
+
+##### Returns
 
 
-Convert a double into a string, with rounding possible by setting the _parameter_ value.
+#### ConvertBack
+```csharp
+public virtual object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `object` | value |   |
+| `Type` | targetType |   |
+| `object` | parameter |   |
+| `CultureInfo` | culture |   |
 
-**Parameters:**
-
-_value_: The double object to convert
-
-_targetType_: Not used, returned type will always be string
-
-_parameter_: The number of decimals to use (integer)
-
-_culture_: Not used
-
-
-### ConvertBack(object, System.Type, object, System.Globalization.CultureInfo)
-
-
+##### Summary
 Convert a string back into a double, by parsing the string.
 
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

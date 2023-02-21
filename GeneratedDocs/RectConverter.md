@@ -1,46 +1,82 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/RectConverter.md)
  
-RectConverter
-=============
+# RectConverter `class`
 
-```
-SolidShineUi.RectConverter
-```
-
+## Description
 A MultiValueConverter that takes 4 values and creates a Rect. This class can be used to get around the fact that a Rect cannot be used for XAML binding.
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi
+  SolidShineUi.RectConverter[[RectConverter]]
+  end
+  subgraph System.Windows.Data
+System.Windows.Data.IMultiValueConverter[[IMultiValueConverter]]
+  end
+System.Windows.Data.IMultiValueConverter --> SolidShineUi.RectConverter
+```
 
-## Methods
+## Members
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `object` | [`Convert`](#convert)(`object``[]` values, `Type` targetType, `object` parameter, `CultureInfo` culture)<br>Convert 4 doubles to a Rect structure. |
+| `object``[]` | [`ConvertBack`](#convertback)(`object` value, `Type``[]` targetTypes, `object` parameter, `CultureInfo` culture)<br>Convert a Rect into an array of doubles representing its X, Y, Width, and Height values respectively. |
 
-### Convert(System.Object[], System.Type, object, System.Globalization.CultureInfo)
+## Details
+### Summary
+A MultiValueConverter that takes 4 values and creates a Rect. This class can be used to get around the fact that a Rect cannot be used for XAML binding.
 
+### Inheritance
+ - `IMultiValueConverter`
 
+### Constructors
+#### RectConverter
+```csharp
+public RectConverter()
+```
+
+### Methods
+#### Convert
+```csharp
+public virtual object Convert(object[] values, Type targetType, object parameter, CultureInfo culture)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `object``[]` | values | The four doubles to use to measure the Rect's X, Y, Width, and Height values respectively. |
+| `Type` | targetType | Not used, always returns a Rect |
+| `object` | parameter | Not used |
+| `CultureInfo` | culture | Not used |
+
+##### Summary
 Convert 4 doubles to a Rect structure.
 
-**Parameters:**
-
-_values_: The four doubles to use to measure the Rect's X, Y, Width, and Height values respectively.
-
-_targetType_: Not used, always returns a **System.Windows.Rect**
-
-_parameter_: Not used
-
-_culture_: Not used
+##### Returns
 
 
-### ConvertBack(object, System.Type[], object, System.Globalization.CultureInfo)
+#### ConvertBack
+```csharp
+public virtual object ConvertBack(object value, Type[] targetTypes, object parameter, CultureInfo culture)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `object` | value |   |
+| `Type``[]` | targetTypes |   |
+| `object` | parameter |   |
+| `CultureInfo` | culture |   |
 
-
+##### Summary
 Convert a Rect into an array of doubles representing its X, Y, Width, and Height values respectively.
 
-**Exception:**
-_System.InvalidCastException_: Thrown if the value passed in is not a Rect structure.
+##### Exceptions
+| Name | Description |
+| --- | --- |
+| InvalidCastException | Thrown if the value passed in is not a Rect structure. |
 
-## Fields
-
-### ZERO
-
-
-A double defined as zero. Can be used if there is a value in your Rect that you do not want to set (via {x:Static} in XAML).
-
-
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

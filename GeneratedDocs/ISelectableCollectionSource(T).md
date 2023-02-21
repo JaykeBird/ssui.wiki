@@ -1,82 +1,135 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/ISelectableCollectionSource(T).md)
  
-ISelectableCollectionSource<T>
-==============================
+# ISelectableCollectionSource&lt; T&gt; `interface`
 
-```
-SolidShineUi.ISelectableCollectionSource<T>
-```
-
+## Description
 Defines a generic interface for a collection where items within it can be selected.
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi
+  SolidShineUi.ISelectableCollectionSource_1[[ISelectableCollectionSource< T >]]
+  class SolidShineUi.ISelectableCollectionSource_1 interfaceStyle;
 
-## Properties
+  end
+```
 
-### SelectedItems
+## Members
+### Properties
+#### Public  properties
+| Type | Name | Methods |
+| --- | --- | --- |
+| `bool` | [`CanSelectMultiple`](#canselectmultiple)<br>Get or set if multiple items can be selected in this collection. | `get, set` |
+| `ReadOnlyCollection`&lt;`T`&gt; | [`SelectedItems`](#selecteditems)<br>Get a list of currently selected items. | `get` |
 
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `void` | [`AddToSelection`](#addtoselection)(`T` item) |
+| `void` | [`ClearSelection`](#clearselection)()<br>Clear the list of selected items. No items will be selected. |
+| `void` | [`Deselect`](#deselect)(`T` item) |
+| `bool` | [`IsSelected`](#isselected)(`T` item) |
+| `void` | [`Select`](#select)(`T` item) |
+| `void` | [`SelectAll`](#selectall)()<br>Select all items in the collection. |
+| `void` | [`SelectRange`](#selectrange)(`IEnumerable`&lt;`T`&gt; items) |
 
-Get a list of currently selected items.
+## Details
+### Summary
+Defines a generic interface for a collection where items within it can be selected.
 
+### Generic types
+| Type | Description | Constraints |
+| --- | --- | --- |
+| `T` | The type of items in the collection. |  |
 
-## Methods
+### Methods
+#### AddToSelection
+```csharp
+public void AddToSelection(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-### AddToSelection(T)
+#### Select
+```csharp
+public void Select(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
+#### Deselect
+```csharp
+public void Deselect(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-Add an item to the existing list of selected items.
-
-**Parameter:**
-_item_: The item to add to the selection.
-
-### ClearSelection
-
-
-Clear the list of selected items. No items will be selected.
-
-### Deselect(T)
-
-
-Remove an item from the list of selected items.
-
-**Parameter:**
-_item_: The item to remove from the selection.
-
-### IsSelected(T)
-
-
-Check if an item is currently selected. Only returns true if the item is in this
-collection, and is currently selected; otherwise, this always returns false.
-
-**Parameter:**
-_item_: The item to check.
-
-### Select(T)
-
-
-Select an item, replacing the current selection.
-
-**Parameter:**
-_item_: The item to select.
-
-### SelectAll
-
-
+#### SelectAll
+```csharp
+public void SelectAll()
+```
+##### Summary
 Select all items in the collection.
 
-### SelectRange(System.Collections.Generic.IEnumerable{T})
+#### ClearSelection
+```csharp
+public void ClearSelection()
+```
+##### Summary
+Clear the list of selected items. No items will be selected.
 
+#### IsSelected
+```csharp
+public bool IsSelected(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-Select a collection of items, replacing the current selection.
-Only items currently in the collection can be selected.
+#### SelectRange
+```csharp
+public void SelectRange(IEnumerable<T> items)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `IEnumerable`&lt;`T`&gt; | items |   |
 
-**Parameter:**
-_items_: The items to select.
+### Properties
+#### SelectedItems
+```csharp
+public ReadOnlyCollection<T> SelectedItems { get; }
+```
+##### Summary
+Get a list of currently selected items.
 
-## Events
+#### CanSelectMultiple
+```csharp
+public bool CanSelectMultiple { get; set; }
+```
+##### Summary
+Get or set if multiple items can be selected in this collection.
 
-### SelectionChanged
+##### Remarks
+Some implementers may not allow this value to be changed via a setter; if so, a NotSupportedException will be thrown.
 
-
+### Events
+#### SelectionChanged
+```csharp
+public event SelectionChangedEventHandler SelectionChanged
+```
+##### Summary
 Raised when the selection is changed, including additions and removals.
 
-
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

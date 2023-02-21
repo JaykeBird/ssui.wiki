@@ -1,189 +1,280 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/MessageDialog.md)
  
-MessageDialog
-=============
+# MessageDialog `class`
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi
+  SolidShineUi.MessageDialog[[MessageDialog]]
+  SolidShineUi.FlatWindow[[FlatWindow]]
+  end
+  subgraph System.Windows.Markup
+System.Windows.Markup.IComponentConnector[[IComponentConnector]]
+  end
+System.Windows.Markup.IComponentConnector --> SolidShineUi.MessageDialog
+SolidShineUi.FlatWindow --> SolidShineUi.MessageDialog
 ```
-SolidShineUi.MessageDialog
+
+## Members
+### Properties
+#### Public  properties
+| Type | Name | Methods |
+| --- | --- | --- |
+| `string` | [`CancelButtonText`](#cancelbuttontext)<br>Get or set the text to display in the Cancel button. If empty, the button will not be displayed. | `get, set` |
+| `string` | [`CheckBoxText`](#checkboxtext)<br>Get or set the text to display with the checkbox. If empty, the checkbox will not be displayed. | `get, set` |
+| `bool` | [`CheckBoxValue`](#checkboxvalue)<br>Get or set the checked state of the checkbox. Use the checkbox to display a "Remember my choice"-style option. | `get, set` |
+| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>The color scheme to use with the message dialog. | `get, set` |
+| [`MessageDialogResult`](./GeneratedDocs/MessageDialogResult) | [`DialogResult`](#dialogresult)<br>Get the result of the message dialog, indicating which button the user pressed. | `get` |
+| `string` | [`DiscardButtonText`](#discardbuttontext)<br>Get or set the text to display in the Discard button. If empty, the button will not be displayed. | `get, set` |
+| `string` | [`ExtraButton1Text`](#extrabutton1text)<br>Get or set the text to display in the first extra button. If empty, the button will not be displayed. | `get, set` |
+| `string` | [`ExtraButton2Text`](#extrabutton2text)<br>Get or set the text to display in the second extra button. If empty, the button will not be displayed. | `get, set` |
+| `string` | [`ExtraButton3Text`](#extrabutton3text)<br>Get or set the text to display in the third extra button. If empty, the button will not be displayed. | `get, set` |
+| [`MessageDialogImage`](./GeneratedDocs/MessageDialogImage) | [`Image`](#image)<br>Get or set the image to display with the message. | `get, set` |
+| `string` | [`Message`](#message)<br>Get or set the text to display for the message. | `get, set` |
+| `string` | [`OkButtonText`](#okbuttontext)<br>Get or set the text to display in the OK button. If empty, the button will not be displayed (unless the other buttons are also not displayed, in which case this one will be). | `get, set` |
+
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `void` | [`ApplyColorScheme`](#applycolorscheme-12)(`...`)<br>Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control. |
+| `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
+| [`MessageDialogResult`](./GeneratedDocs/MessageDialogResult) | [`ShowDialog`](#showdialog-13)(`...`)<br>Display this message dialog. Use the properties such as `OkButtonText` or `CancelButtonText` and `Message` to control the appearance of the message dialog. |
+
+#### Internal  methods
+| Returns | Name |
+| --- | --- |
+| `Delegate` | [`_CreateDelegate`](#createdelegate)(`Type` delegateType, `string` handler) |
+
+#### Public Static methods
+| Returns | Name |
+| --- | --- |
+| `void` | [`OnColorSchemeChanged`](#oncolorschemechanged)(`DependencyObject` d, `DependencyPropertyChangedEventArgs` e)<br>Perform an action when the ColorScheme property has changed. Primarily used internally. |
+
+## Details
+### Inheritance
+ - `IComponentConnector`
+ - [
+`FlatWindow`
+](./GeneratedDocs/FlatWindow)
+
+### Constructors
+#### MessageDialog [1/2]
+```csharp
+public MessageDialog()
 ```
-
-A dialog to display a message to the user, and potentially allowing them to select from a few options via selecting the appropriate button. Similar to the generic WPF MessageBox.
-
-
-## Constructors
-
-### MessageDialog
-
-
+##### Summary
 Create a new MessageDialog.
 
-### MessageDialog(SolidShineUi.ColorScheme)
+#### MessageDialog [2/2]
+```csharp
+public MessageDialog(ColorScheme cs)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The ColorScheme to use for this MessageDialog. |
 
-
+##### Summary
 Create a new MessageDialog, with the ColorScheme property preset.
 
-**Parameter:**
-_cs_: The ColorScheme to use for this MessageDialog.
+### Methods
+#### ApplyColorScheme [1/2]
+```csharp
+public void ApplyColorScheme(ColorScheme cs)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs | The color scheme to apply. |
 
-## Properties
-
-### CancelButtonText
-
-Get or set the text to display in the Cancel button. If empty, the button will not be displayed.
-
-### CheckBoxText
-
-Get or set the text to display with the checkbox. If empty, the checkbox will not be displayed.
-
-### CheckBoxValue
-
-Get or set the checked state of the checkbox. Use the checkbox to display a "Remember my choice"-style option.
-
-### ColorScheme
-
-
-The color scheme to use with the message dialog.
-
-
-### DialogResult
-
-Get the result of the message dialog, indicating which button the user pressed.
-
-### DiscardButtonText
-
-Get or set the text to display in the Discard button. If empty, the button will not be displayed.
-
-### ExtraButton1Text
-
-Get or set the text to display in the first extra button. If empty, the button will not be displayed.
-
-### ExtraButton2Text
-
-Get or set the text to display in the second extra button. If empty, the button will not be displayed.
-
-### ExtraButton3Text
-
-Get or set the text to display in the third extra button. If empty, the button will not be displayed.
-
-### Image
-
-Get or set the image to display with the message.
-
-### Message
-
-Get or set the text to display for the message.
-
-### OkButtonText
-
-Get or set the text to display in the OK button. If empty, the button will not be displayed (unless the other buttons are also not displayed, in which case this one will be).
-
-## Methods
-
-### ApplyColorScheme(SolidShineUi.ColorScheme)
-
-
+##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
 
-**Parameter:**
-_cs_: The color scheme to apply.
+#### ApplyColorScheme [2/2]
+```csharp
+public void ApplyColorScheme(HighContrastOption hco)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| [`HighContrastOption`](./GeneratedDocs/HighContrastOption) | hco | The high-contast color scheme to apply. |
 
-### ApplyColorScheme(SolidShineUi.HighContrastOption)
-
-
+##### Summary
 Apply a color scheme to this control. The color scheme can quickly apply a whole visual style to the control.
 
-**Parameter:**
-_hco_: The high-contast color scheme to apply.
+#### OnColorSchemeChanged
+```csharp
+public static void OnColorSchemeChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `DependencyObject` | d | The object containing the property that changed. |
+| `DependencyPropertyChangedEventArgs` | e | Event arguments about the property change. |
 
-### InitializeComponent
-
-
-InitializeComponent
-
-### OnColorSchemeChanged(System.Windows.DependencyObject, System.Windows.DependencyPropertyChangedEventArgs)
-
-
+##### Summary
 Perform an action when the ColorScheme property has changed. Primarily used internally.
 
-**Parameters:**
+#### ShowDialog [1/3]
+```csharp
+public MessageDialogResult ShowDialog()
+```
+##### Summary
+Display this message dialog. Use the properties such as `OkButtonText` or `CancelButtonText` and `Message` to control the appearance of the message dialog.
 
-_d_: The object containing the property that changed.
+#### ShowDialog [2/3]
+```csharp
+public MessageDialogResult ShowDialog(string message, ColorScheme colorScheme, Window owner, string title, bool showTwoBottomButtons, MessageDialogImage image, MessageDialogResult defaultButton, string customOkButtonText, string customCancelButtonText, string extraButton1Text, string extraButton2Text, string extraButton3Text, string checkBoxText)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `string` | message | The message to display. |
+| [`ColorScheme`](./GeneratedDocs/ColorScheme) | colorScheme | The color scheme to use with the dialog. Use `null` if already set via property. |
+| `Window` | owner | The owner window of this dialog. Use `null` if already set via property. |
+| `string` | title | The window title for this dialog. Use `null` if already set via property. |
+| `bool` | showTwoBottomButtons | Determine if one or two buttons should be shown (either [OK], or [OK] and [Cancel]). If false, only OK button is displayed. |
+| [`MessageDialogImage`](./GeneratedDocs/MessageDialogImage) | image | The image to display with this dialog. |
+| [`MessageDialogResult`](./GeneratedDocs/MessageDialogResult) | defaultButton | The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK) |
+| `string` | customOkButtonText | The text to use in the OK button. Use `null` if already set via property. |
+| `string` | customCancelButtonText | The text to use in the Cancel button. Use `null` if already set via property. |
+| `string` | extraButton1Text | The text to use in the first extra button. If this is set to a null or empty string, this button will not be displayed. |
+| `string` | extraButton2Text | The text to use in the second extra button. If this is set to a null or empty string, this button will not be displayed. |
+| `string` | extraButton3Text | The text to use in the third extra button. If this is set to a null or empty string, this button will not be displayed. |
+| `string` | checkBoxText | The text to use in the check box. If this is set to a null or empty string, the check box will not be displayed. |
 
-_e_: Event arguments about the property change.
-
-
-### ShowDialog
-
-
-Display this message dialog. Use the properties such as ```OkButtonText``` or ```CancelButtonText``` and ```Message``` to control the appearance of the message dialog.
-
-### ShowDialog(string, SolidShineUi.ColorScheme, System.Windows.Window, string, ButtonDisplay, Image, Result, string, string, string, string, string, string, string)
-
-
-Display this message dialog.
-
-**Parameters:**
-
-_message_: The message to display.
-
-_colorScheme_: The color scheme to use with the dialog. Use <c>null</c> if already set via property.
-
-_owner_: The owner window of this dialog. Use <c>null</c> if already set via property.
-
-_title_: The window title for this dialog. Use <c>null</c> if already set via property.
-
-_buttonDisplay_: Determine how many buttons should be displayed at the bottom of the dialog, either [OK], [OK] and [Cancel], or [OK] [Discard] and [Cancel].
-
-_image_: The image to display with this dialog.
-
-_defaultButton_: The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK)
-
-_customOkButtonText_: The text to use in the OK button. Use <c>null</c> if already set via property.
-
-_customCancelButtonText_: The text to use in the Cancel button. Use <c>null</c> if already set via property.
-
-_customDiscardButtonText_: The text to use in the Discard button. Use <c>null</c> if already set via property.
-
-_extraButton1Text_: The text to use in the first extra button. If this is set to a null or empty string, this button will not be displayed.
-
-_extraButton2Text_: The text to use in the second extra button. If this is set to a null or empty string, this button will not be displayed.
-
-_extraButton3Text_: The text to use in the third extra button. If this is set to a null or empty string, this button will not be displayed.
-
-_checkBoxText_: The text to use in the check box. If this is set to a null or empty string, the check box will not be displayed.
-
-
-### ShowDialog(string, SolidShineUi.ColorScheme, System.Windows.Window, string, bool, Image, Result, string, string, string, string, string, string)
-
-
+##### Summary
 Display this message dialog. This is an obsolete method, please use one of the other ones.
 
-**Parameters:**
+#### ShowDialog [3/3]
+```csharp
+public MessageDialogResult ShowDialog(string message, ColorScheme colorScheme, Window owner, string title, MessageDialogButtonDisplay buttonDisplay, MessageDialogImage image, MessageDialogResult defaultButton, string customOkButtonText, string customCancelButtonText, string customDiscardButtonText, string extraButton1Text, string extraButton2Text, string extraButton3Text, string checkBoxText)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `string` | message | The message to display. |
+| [`ColorScheme`](./GeneratedDocs/ColorScheme) | colorScheme | The color scheme to use with the dialog. Use `null` if already set via property. |
+| `Window` | owner | The owner window of this dialog. Use `null` if already set via property. |
+| `string` | title | The window title for this dialog. Use `null` if already set via property. |
+| [`MessageDialogButtonDisplay`](./GeneratedDocs/MessageDialogButtonDisplay) | buttonDisplay | Determine how many buttons should be displayed at the bottom of the dialog, either [OK], [OK] and [Cancel], or [OK] [Discard] and [Cancel]. |
+| [`MessageDialogImage`](./GeneratedDocs/MessageDialogImage) | image | The image to display with this dialog. |
+| [`MessageDialogResult`](./GeneratedDocs/MessageDialogResult) | defaultButton | The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK) |
+| `string` | customOkButtonText | The text to use in the OK button. Use `null` if already set via property. |
+| `string` | customCancelButtonText | The text to use in the Cancel button. Use `null` if already set via property. |
+| `string` | customDiscardButtonText | The text to use in the Discard button. Use `null` if already set via property. |
+| `string` | extraButton1Text | The text to use in the first extra button. If this is set to a null or empty string, this button will not be displayed. |
+| `string` | extraButton2Text | The text to use in the second extra button. If this is set to a null or empty string, this button will not be displayed. |
+| `string` | extraButton3Text | The text to use in the third extra button. If this is set to a null or empty string, this button will not be displayed. |
+| `string` | checkBoxText | The text to use in the check box. If this is set to a null or empty string, the check box will not be displayed. |
 
-_message_: The message to display.
+##### Summary
+Display this message dialog.
 
-_colorScheme_: The color scheme to use with the dialog. Use <c>null</c> if already set via property.
+#### InitializeComponent
+```csharp
+public virtual void InitializeComponent()
+```
+##### Summary
+InitializeComponent
 
-_owner_: The owner window of this dialog. Use <c>null</c> if already set via property.
+#### _CreateDelegate
+```csharp
+internal Delegate _CreateDelegate(Type delegateType, string handler)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `Type` | delegateType |   |
+| `string` | handler |   |
 
-_title_: The window title for this dialog. Use <c>null</c> if already set via property.
+### Properties
+#### ColorScheme
+```csharp
+public ColorScheme ColorScheme { get; set; }
+```
+##### Summary
+The color scheme to use with the message dialog.
 
-_showTwoBottomButtons_: Determine if one or two buttons should be shown (either [OK], or [OK] and [Cancel]). If false, only OK button is displayed.
+#### OkButtonText
+```csharp
+public string OkButtonText { get; set; }
+```
+##### Summary
+Get or set the text to display in the OK button. If empty, the button will not be displayed (unless the other buttons are also not displayed, in which case this one will be).
 
-_image_: The image to display with this dialog.
+#### CancelButtonText
+```csharp
+public string CancelButtonText { get; set; }
+```
+##### Summary
+Get or set the text to display in the Cancel button. If empty, the button will not be displayed.
 
-_defaultButton_: The button to have selected by default when the dialog opens. (DOESN'T CURRENTLY WORK)
+#### DiscardButtonText
+```csharp
+public string DiscardButtonText { get; set; }
+```
+##### Summary
+Get or set the text to display in the Discard button. If empty, the button will not be displayed.
 
-_customOkButtonText_: The text to use in the OK button. Use <c>null</c> if already set via property.
+#### ExtraButton1Text
+```csharp
+public string ExtraButton1Text { get; set; }
+```
+##### Summary
+Get or set the text to display in the first extra button. If empty, the button will not be displayed.
 
-_customCancelButtonText_: The text to use in the Cancel button. Use <c>null</c> if already set via property.
+#### ExtraButton2Text
+```csharp
+public string ExtraButton2Text { get; set; }
+```
+##### Summary
+Get or set the text to display in the second extra button. If empty, the button will not be displayed.
 
-_extraButton1Text_: The text to use in the first extra button. If this is set to a null or empty string, this button will not be displayed.
+#### ExtraButton3Text
+```csharp
+public string ExtraButton3Text { get; set; }
+```
+##### Summary
+Get or set the text to display in the third extra button. If empty, the button will not be displayed.
 
-_extraButton2Text_: The text to use in the second extra button. If this is set to a null or empty string, this button will not be displayed.
+#### DialogResult
+```csharp
+public MessageDialogResult DialogResult { get; }
+```
+##### Summary
+Get the result of the message dialog, indicating which button the user pressed.
 
-_extraButton3Text_: The text to use in the third extra button. If this is set to a null or empty string, this button will not be displayed.
+#### Message
+```csharp
+public string Message { get; set; }
+```
+##### Summary
+Get or set the text to display for the message.
 
-_checkBoxText_: The text to use in the check box. If this is set to a null or empty string, the check box will not be displayed.
+#### CheckBoxText
+```csharp
+public string CheckBoxText { get; set; }
+```
+##### Summary
+Get or set the text to display with the checkbox. If empty, the checkbox will not be displayed.
 
+#### CheckBoxValue
+```csharp
+public bool CheckBoxValue { get; set; }
+```
+##### Summary
+Get or set the checked state of the checkbox. Use the checkbox to display a "Remember my choice"-style option.
 
+#### Image
+```csharp
+public MessageDialogImage Image { get; set; }
+```
+##### Summary
+Get or set the image to display with the message.
+
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

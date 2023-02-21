@@ -1,70 +1,110 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/Utils.StreamExtensions.md)
  
-StreamExtensions
-================
+# StreamExtensions `class`
 
+## Description
+Extension methods for Streams. This file is not utilized in SolidShineUi at all, and will be removed in a future version.
+
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi.Utils
+  SolidShineUi.Utils.StreamExtensions[[StreamExtensions]]
+  end
 ```
-SolidShineUi.Utils.StreamExtensions
+
+## Members
+### Methods
+#### Public Static methods
+| Returns | Name |
+| --- | --- |
+| `string` | [`ReadAsciiString`](#readasciistring)(`Stream` stream, `int` length)<br>Reads a ASCII string of the specified length. |
+| `string` | [`ReadStringBigEndian`](#readstringbigendian-12)(`...`)<br>Reads a unicode string of the specified length in big-endian format. |
+| `int` | [`ReadUInt16BigEndian`](#readuint16bigendian)(`Stream` stream)<br>Reads a 2-byte unsigned integer from the current stream using big-endian encoding and advances the position of the stream by two bytes. |
+| `int` | [`ReadUInt32BigEndian`](#readuint32bigendian)(`Stream` stream)<br>Reads a 4-byte unsigned integer from the current stream using big-endian encoding and advances the position of the stream by four bytes. |
+
+## Details
+### Summary
+Extension methods for Streams. This file is not utilized in SolidShineUi at all, and will be removed in a future version.
+
+### Methods
+#### ReadAsciiString
+```csharp
+public static string ReadAsciiString(Stream stream, int length)
 ```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `Stream` | stream | The stream to read the data from. |
+| `int` | length | The number of characters in the string. |
 
-Extension methods for Streams. Used in color palette file handling. In the future, I may remove this file.
-
-
-## Methods
-
-### ReadAsciiString(System.IO.Stream, int)
-
-
+##### Summary
 Reads a ASCII string of the specified length.
 
-**Parameters:**
+##### Returns
+The string read from the stream.
 
-_stream_: The stream to read the data from.
+#### ReadStringBigEndian [1/2]
+```csharp
+public static string ReadStringBigEndian(Stream stream, int length)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `Stream` | stream | The stream to read the data from. |
+| `int` | length | The number of characters in the string. |
 
-_length_: The number of characters in the string.
-
-
-### ReadSingleBigEndian(System.IO.Stream)
-
-
-Reads a 4-byte floating point value from the current stream using big-endian encoding and advances the position of the stream by four bytes.
-
-**Parameter:**
-_stream_: The stream to read the data from.
-
-### ReadStringBigEndian(System.IO.Stream, int)
-
-
+##### Summary
 Reads a unicode string of the specified length in big-endian format.
 
-**Parameters:**
+##### Returns
+The string read from the stream.
 
-_stream_: The stream to read the data from.
+#### ReadStringBigEndian [2/2]
+```csharp
+public static string ReadStringBigEndian(Stream stream)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `Stream` | stream | The stream to read the data from. |
 
-_length_: The number of characters in the string.
-
-
-### ReadStringBigEndian(System.IO.Stream)
-
-
+##### Summary
 Reads a unicode string from the current stream in big-endian format. The string is prefixed with the length.
 
-**Parameter:**
-_stream_: The stream to read the data from.
+##### Returns
+The string read from the stream.
 
-### ReadUInt16BigEndian(System.IO.Stream)
+#### ReadUInt16BigEndian
+```csharp
+public static int ReadUInt16BigEndian(Stream stream)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `Stream` | stream | The stream to read the data from. |
 
-
+##### Summary
 Reads a 2-byte unsigned integer from the current stream using big-endian encoding and advances the position of the stream by two bytes.
 
-**Parameter:**
-_stream_: The stream to read the data from.
+##### Returns
+A 2-byte unsigned integer read from the source stream.
 
-### ReadUInt32BigEndian(System.IO.Stream)
+#### ReadUInt32BigEndian
+```csharp
+public static int ReadUInt32BigEndian(Stream stream)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `Stream` | stream | The stream to read the data from. |
 
-
+##### Summary
 Reads a 4-byte unsigned integer from the current stream using big-endian encoding and advances the position of the stream by four bytes.
 
-**Parameter:**
-_stream_: The stream to read the data from.
+##### Returns
+A 4-byte unsigned integer read from the source stream.
 
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

@@ -1,207 +1,287 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/SelectableCollection(T).md)
  
-SelectableCollection<T>
-=======================
+# SelectableCollection&lt;T&gt; `class`
 
-```
-SolidShineUi.SelectableCollection<T>
-```
-
+## Description
 Represents a dynamic data collection, which provides notifications as items are added or removed, and which items can be marked as "selected".
-This is ideal for scenarios where you're working with a list or collection of objects, and want the ability to only affect any arbitrary subset of these objects.
+            This is ideal for scenarios where you're working with a list or collection of objects, and want the ability to only affect any arbitrary subset of these objects.
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi
+  SolidShineUi.SelectableCollection_1[[SelectableCollection< T >]]
 
-## Constructors
+  SolidShineUi.ISelectableCollectionSource_1[[ISelectableCollectionSource< T >]]
+  class SolidShineUi.ISelectableCollectionSource_1 interfaceStyle;
 
-### SelectableCollection<T>
+  end
+  subgraph System.Collections.ObjectModel
+System.Collections.ObjectModel.ObservableCollection_1[[ObservableCollection]]
+  end
+SolidShineUi.ISelectableCollectionSource_1 --> SolidShineUi.SelectableCollection_1
+System.Collections.ObjectModel.ObservableCollection_1 --> SolidShineUi.SelectableCollection_1
+```
 
+## Members
+### Properties
+#### Public  properties
+| Type | Name | Methods |
+| --- | --- | --- |
+| `bool` | [`CanSelectMultiple`](#canselectmultiple)<br>Get or set if multiple items can be selected in this SelectableCollection. | `get, set` |
+| `ReadOnlyCollection`&lt;`T`&gt; | [`SelectedItems`](#selecteditems)<br>A collection of items that are currently selected (if no items are selected, the collection is empty). If `CanSelectMultiple` is false, this collection will only have 0 or 1 items. | `get` |
 
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `void` | [`Add`](#add)(`T` item) |
+| `void` | [`AddToOrReplaceSelection`](#addtoorreplaceselection)(`T` item) |
+| `void` | [`AddToSelection`](#addtoselection)(`T` item) |
+| `void` | [`ClearSelection`](#clearselection)()<br>Clear the list of selected items. No items will be selected. |
+| `void` | [`Deselect`](#deselect)(`T` item) |
+| `void` | [`Insert`](#insert)(`int` index, `T` item) |
+| `bool` | [`IsSelected`](#isselected)(`T` item) |
+| `bool` | [`Remove`](#remove)(`T` item) |
+| `bool` | [`RemoveAt`](#removeat)(`int` index)<br>Remove the item at the specified index of this collection. |
+| `bool` | [`RemoveItem`](#removeitem)(`int` index)<br>Remove the item at the specified index of this collection. |
+| `void` | [`Select`](#select)(`T` item) |
+| `void` | [`SelectAll`](#selectall)()<br>Select all items in the collection. If `CanSelectMultiple` is false, only the first item in the collection is selected. |
+| `void` | [`SelectRange`](#selectrange)(`IEnumerable`&lt;`T`&gt; items) |
+
+## Details
+### Summary
+Represents a dynamic data collection, which provides notifications as items are added or removed, and which items can be marked as "selected".
+            This is ideal for scenarios where you're working with a list or collection of objects, and want the ability to only affect any arbitrary subset of these objects.
+
+### Generic types
+| Type | Description | Constraints |
+| --- | --- | --- |
+| `T` | The type of elements in the collection. |  |
+
+### Inheritance
+ - [`ISelectableCollectionSource`](./GeneratedDocs/ISelectableCollectionSourceT)&lt;`T`&gt;
+ - `ObservableCollection`&lt;`T`&gt;
+
+### Constructors
+#### SelectableCollection [1/3]
+```csharp
+public SelectableCollection()
+```
+##### Summary
 Initializes a new SelectableCollection.
 
-### SelectableCollection<T>(System.Collections.Generic.IEnumerable{T})
+#### SelectableCollection [2/3]
+```csharp
+public SelectableCollection(IEnumerable<T> collection)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `IEnumerable`&lt;`T`&gt; | collection |   |
 
+#### SelectableCollection [3/3]
+```csharp
+public SelectableCollection(IList<T> list)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `IList`&lt;`T`&gt; | list |   |
 
-Initializes a new SelectableCollection that contains elements copied from the specified collection.
+### Methods
+#### Add
+```csharp
+public void Add(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-**Parameter:**
-_collection_: The collection to copy from.
+#### Insert
+```csharp
+public void Insert(int index, T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `int` | index |   |
+| `T` | item |   |
 
-**Exception:**
-_System.ArgumentNullException_: Thrown if the collection is null.
+#### Remove
+```csharp
+public bool Remove(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-### SelectableCollection<T>(System.Collections.Generic.IList{T})
+#### RemoveAt
+```csharp
+public bool RemoveAt(int index)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `int` | index | The index of the item to remove. |
 
+##### Summary
+Remove the item at the specified index of this collection.
 
-Initializes a new SelectableCollection that contains elements copied from the specified list.
+##### Returns
+`true` if the item is removed, otherwise `false` . It will be `false` if the removal was cancelled via the ItemRemoving event.
 
-**Parameter:**
-_list_: The list to copy from.
+#### RemoveItem
+```csharp
+public bool RemoveItem(int index)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `int` | index | The index of the item to remove. |
 
-**Exception:**
-_System.ArgumentNullException_: Thrown if the list is null.
+##### Summary
+Remove the item at the specified index of this collection.
 
-## Properties
+##### Returns
+`true` if the item is removed, otherwise `false` . It will be `false` if the removal was cancelled via the ItemRemoving event.
 
-### CanSelectMultiple
+#### Select
+```csharp
+public virtual void Select(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
+#### AddToSelection
+```csharp
+public virtual void AddToSelection(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-Get or set if multiple items can be selected in this SelectableCollection.
+#### AddToOrReplaceSelection
+```csharp
+public void AddToOrReplaceSelection(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
+#### Deselect
+```csharp
+public virtual void Deselect(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-**Remarks:**
-If CanSelectMultiple is set to false while there's currently more than 1 item selected, all items except the first are removed from the selection.
-
-### SelectedItems
-
-
-A collection of items that are currently selected (if no items are selected, the collection is empty). If ```CanSelectMultiple``` is false, this collection will only have 0 or 1 items.
-
-
-**Remarks:**
-To interact with the collection to add or remove items, use the methods of the SelectableCollection itself, such as Select, AddToSelection, Deselect, and ClearSelection.
-
-## Methods
-
-### Add(T)
-
-
-Add an item to the end of this collection.
-
-**Parameter:**
-_item_: The item to add to the collection.
-
-### AddToOrReplaceSelection(T)
-
-
-Add an item to the existing list of selected items. If ```CanSelectMultiple``` is false, this item is selected, replacing the previous selection.
-
-**Parameter:**
-_item_: The item to add.
-
-**Remarks:**
-This function is a complement to **SolidShineUi.SelectableCollection`1.AddToSelection(`0)**.
-```AddToSelection``` should be used if preserving the existing selection is more important while ```CanSelectMultiple``` is false.
-```AddToOrReplaceSelection``` should be used if selecting the item in the parameter is more important while ```CanSelectMultiple``` is false.
-While ```CanSelectMultiple``` is true, the two functions are identical.
-
-### AddToSelection(T)
-
-
-Add an item to the existing list of selected items. If ```CanSelectMultiple``` is false, this item is only selected if nothing else is selected. Otherwise, nothing happens.
-
-**Parameter:**
-_item_: The item to add.
-
-**Remarks:**
-This function is a complement to **SolidShineUi.SelectableCollection`1.AddToOrReplaceSelection(`0)**.
-```AddToSelection``` should be used if preserving the existing selection is more important while ```CanSelectMultiple``` is false.
-```AddToOrReplaceSelection``` should be used if selecting the item in the parameter is more important while ```CanSelectMultiple``` is false.
-While ```CanSelectMultiple``` is true, the two functions are identical.
-
-### ClearSelection
-
-
+#### ClearSelection
+```csharp
+public virtual void ClearSelection()
+```
+##### Summary
 Clear the list of selected items. No items will be selected.
 
-### Deselect(T)
+#### IsSelected
+```csharp
+public virtual bool IsSelected(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
+#### SelectRange
+```csharp
+public virtual void SelectRange(IEnumerable<T> items)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `IEnumerable`&lt;`T`&gt; | items |   |
 
-Remove an item from the list of selected items.
+#### SelectAll
+```csharp
+public virtual void SelectAll()
+```
+##### Summary
+Select all items in the collection. If `CanSelectMultiple` is false, only the first item in the collection is selected.
 
-**Parameter:**
-_item_: The item to remove.
+### Properties
+#### SelectedItems
+```csharp
+public virtual ReadOnlyCollection<T> SelectedItems { get; }
+```
+##### Summary
+A collection of items that are currently selected (if no items are selected, the collection is empty). If `CanSelectMultiple` is false, this collection will only have 0 or 1 items.
 
-### Insert(int, T)
+##### Remarks
+To interact with the collection to add or remove items, use the methods of the SelectableCollection itself, such as Select, AddToSelection, Deselect, and ClearSelection.
 
+#### CanSelectMultiple
+```csharp
+public virtual bool CanSelectMultiple { get; set; }
+```
+##### Summary
+Get or set if multiple items can be selected in this SelectableCollection.
 
-Insert an item into this collection at the specified index.
+##### Remarks
+If CanSelectMultiple is set to false while there's currently more than 1 item selected, all items except the first are removed from the selection.
 
-**Parameters:**
-
-_index_: The zero-based index at which to add the item.
-
-_item_: The item to add to the collection.
-
-
-### IsSelected(T)
-
-
-Check if an item is currently selected. Only returns true if the item is in this SelectableCollection and is selected; otherwise, this will return false.
-
-**Parameter:**
-_item_: The item to check.
-
-### Remove(T)
-
-
-Removes the first occurrence of a specific object in the collection.
-
-**Parameter:**
-_item_: The item to remove.
-
-### RemoveAt(int)
-
-
-Remove the item at the specified index of this collection.
-
-**Parameter:**
-_index_: The index of the item to remove.
-
-### RemoveItem(int)
-
-
-Remove the item at the specified index of this collection.
-
-**Parameter:**
-_index_: The index of the item to remove.
-
-### Select(T)
-
-
-Select an item, replacing the current selection.
-
-**Parameter:**
-_item_: The item to select.
-
-**Remarks:**
-If ```CanSelectMultiple``` is true, use **SolidShineUi.SelectableCollection`1.AddToSelection(`0)** to add more items to the selected list,
-or **SolidShineUi.SelectableCollection`1.SelectRange(System.Collections.Generic.IEnumerable{`0})** to select multiple items at once.
-This function will always replace whatever is currently selected.
-
-### SelectAll
-
-
-Select all items in the collection. If ```CanSelectMultiple``` is false, only the first item in the collection is selected.
-
-### SelectRange(System.Collections.Generic.IEnumerable{T})
-
-
-Select a collection of items, replacing the current selection. If ```CanSelectMultiple``` is false, only the first item in the collection is selected. If the collection is empty, the selection is not changed.
-
-**Parameter:**
-_items_: The items to select.
-
-**Remarks:**
-This function will always replace whatever is currently selected EXCEPT in the situation that the _items_ parameter is an empty collection.
-If ```CanSelectMultiple``` is true, use **SolidShineUi.SelectableCollection`1.AddToSelection(`0)** to add to the existing list of selected items, rather than replacing it.
-
-## Events
-
-### ItemRemoving
-
-
+### Events
+#### ItemRemoving
+```csharp
+public event ItemRemovingEventHandler ItemRemoving
+```
+##### Summary
 Raised before an item is removed, to give the ability to cancel removing this item.
 
-
-### ItemAdding
-
-
+#### ItemAdding
+```csharp
+public event ItemAddingEventHandler ItemAdding
+```
+##### Summary
 Raised before an item is added, to give the ability to cancel adding this item.
 
-
-### SelectionChanged
-
-
+#### SelectionChanged
+```csharp
+public event SelectionChangedEventHandler SelectionChanged
+```
+##### Summary
 Raised when the selection is changed in any way, including additions, removals, and the selection being cleared.
 
+### Delegates
+#### ItemRemovingEventHandler
+```csharp
+public delegate void ItemRemovingEventHandler<T>(object sender, ItemRemovingEventArgs<T> e)
+where T : 
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `object` | sender |   |
+| [`ItemRemovingEventArgs`](./GeneratedDocs/ItemRemovingEventArgsT)&lt;`T`&gt; | e |   |
 
+#### ItemAddingEventHandler
+```csharp
+public delegate void ItemAddingEventHandler<T>(object sender, ItemAddingEventArgs<T> e)
+where T : 
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `object` | sender |   |
+| [`ItemAddingEventArgs`](./GeneratedDocs/ItemAddingEventArgsT)&lt;`T`&gt; | e |   |
+
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

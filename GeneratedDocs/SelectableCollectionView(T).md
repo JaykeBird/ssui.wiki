@@ -1,131 +1,221 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/SelectableCollectionView(T).md)
  
-SelectableCollectionView<T>
-===========================
+# SelectableCollectionView&lt;T&gt; `class`
 
+## Description
+A type of CollectionView that operates as a SelectableCollection. This can be used as a SelectPanel's ItemsSource if `T` derives from SelectableUserControl.
+
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi
+  SolidShineUi.SelectableCollectionView_1[[SelectableCollectionView< T >]]
+
+  SolidShineUi.ISelectableCollectionSource_1[[ISelectableCollectionSource< T >]]
+  class SolidShineUi.ISelectableCollectionSource_1 interfaceStyle;
+
+  end
+  subgraph System.Collections.Generic
+System.Collections.Generic.IEnumerable_1[[IEnumerable]]
+  end
+  subgraph System.Collections
+System.Collections.IEnumerable[[IEnumerable]]
+  end
+  subgraph System.Windows.Data
+System.Windows.Data.ListCollectionView[[ListCollectionView]]
+  end
+SolidShineUi.ISelectableCollectionSource_1 --> SolidShineUi.SelectableCollectionView_1
+System.Collections.Generic.IEnumerable_1 --> SolidShineUi.SelectableCollectionView_1
+System.Collections.IEnumerable --> SolidShineUi.SelectableCollectionView_1
+System.Windows.Data.ListCollectionView --> SolidShineUi.SelectableCollectionView_1
 ```
-SolidShineUi.SelectableCollectionView<T>
+
+## Members
+### Properties
+#### Public  properties
+| Type | Name | Methods |
+| --- | --- | --- |
+| `bool` | [`CanSelectMultiple`](#canselectmultiple)<br>Get if multiple items can be selected at once. This property cannot be changed or set to; trying to call the setter will raise a NotSupportedException . | `get, set` |
+| `T` | [`Item`](#item) | `get` |
+| `ReadOnlyCollection`&lt;`T`&gt; | [`SelectedItems`](#selecteditems)<br>Get a list of currently selected items. | `get` |
+
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `void` | [`AddToSelection`](#addtoselection)(`T` item) |
+| `void` | [`ClearSelection`](#clearselection)()<br>Clear the list of selected items. Nothing will be selected. |
+| `bool` | [`Contains`](#contains)(`T` item) |
+| `void` | [`Deselect`](#deselect)(`T` item) |
+| `int` | [`IndexOf`](#indexof)(`T` item) |
+| `bool` | [`IsSelected`](#isselected)(`T` item) |
+| `void` | [`Remove`](#remove)(`T` item) |
+| `void` | [`Select`](#select)(`T` item) |
+| `void` | [`SelectAll`](#selectall)()<br>Select all items in the base collection. |
+| `void` | [`SelectRange`](#selectrange)(`IEnumerable`&lt;`T`&gt; items) |
+
+## Details
+### Summary
+A type of CollectionView that operates as a SelectableCollection. This can be used as a SelectPanel's ItemsSource if `T` derives from SelectableUserControl.
+
+### Generic types
+| Type | Description | Constraints |
+| --- | --- | --- |
+| `T` | The type of items in the collection. |  |
+
+### Inheritance
+ - [`ISelectableCollectionSource`](./GeneratedDocs/ISelectableCollectionSourceT)&lt;`T`&gt;
+ - `IEnumerable`&lt;`T`&gt;
+ - `IEnumerable`
+ - `ListCollectionView`
+
+### Constructors
+#### SelectableCollectionView [1/2]
+```csharp
+public SelectableCollectionView(List<T> collection)
 ```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `List`&lt;`T`&gt; | collection |   |
 
-A type of CollectionView that operates as a SelectableCollection. This can be used as a SelectPanel's ItemsSource if <typeparamref name="T" /> is SelectableUserControl.
+#### SelectableCollectionView [2/2]
+```csharp
+public SelectableCollectionView(IList collection)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `IList` | collection | The collection that is represented in this view. |
 
-
-## Constructors
-
-### SelectableCollectionView<T>(System.Collections.Generic.List{T})
-
-
+##### Summary
 Create a SelectableCollectionView, that represents a view of the specified list.
 
-**Parameter:**
-_collection_: The collection that is represented in this view.
+##### Exceptions
+| Name | Description |
+| --- | --- |
+| ArgumentException | Thrown if collection is not a generic IList of type `T` ( `IList<T>` ). |
 
-### SelectableCollectionView<T>(System.Collections.IList)
+### Methods
+#### AddToSelection
+```csharp
+public virtual void AddToSelection(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
+#### Select
+```csharp
+public virtual void Select(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-Create a SelectableCollectionView, that represents a view of the specified list.
+#### Deselect
+```csharp
+public virtual void Deselect(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-**Parameter:**
-_collection_: The collection that is represented in this view.
-
-**Exception:**
-_System.ArgumentException_: Thrown if collection is not a generic IList of type <typeparamref name="T" /> (<c>IList&lt;<typeparamref name="T" />&gt;</c>).
-
-## Properties
-
-### Item(System.Int32)
-
-
-Get the item at the specified index in the underlying list.
-
-
-### SelectedItems
-
-
-Get a list of currently selected items.
-
-
-## Methods
-
-### AddToSelection(T)
-
-
-Add an item to the existing list of selected items.
-
-**Parameter:**
-_item_: The item to select.
-
-### ClearSelection
-
-
-Clear the list of selected items. Nothing will be selected.
-
-### Contains(T)
-
-
-Returns if this collection currently contains the specified item.
-
-**Parameter:**
-_item_: The item to check.
-
-### Deselect(T)
-
-
-Remove an item from the list of selected items.
-
-**Parameter:**
-_item_: The item to remove.
-
-### IndexOf(T)
-
-
-Get the index of an item in this collection, or -1 if the index is unknown.
-
-**Parameter:**
-_item_: The index of the item.
-
-### IsSelected(T)
-
-
-Check if an item is currently in the list of selected items.
-
-**Parameter:**
-_item_: The item to check.
-
-### Remove(T)
-
-
-Remove an item from this collection.
-
-**Parameter:**
-_item_: The item to remove.
-
-### Select(T)
-
-
-Select an item, replacing the current list of selected items.
-
-**Parameter:**
-_item_: The item to select.
-
-### SelectAll
-
-
+#### SelectAll
+```csharp
+public virtual void SelectAll()
+```
+##### Summary
 Select all items in the base collection.
 
-### SelectRange(System.Collections.Generic.IEnumerable{T})
+#### ClearSelection
+```csharp
+public virtual void ClearSelection()
+```
+##### Summary
+Clear the list of selected items. Nothing will be selected.
 
+#### IsSelected
+```csharp
+public virtual bool IsSelected(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-Select a range of items, replacing the current selection list.
+#### SelectRange
+```csharp
+public virtual void SelectRange(IEnumerable<T> items)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `IEnumerable`&lt;`T`&gt; | items |   |
 
-**Parameter:**
-_items_: The items to select.
+#### IndexOf
+```csharp
+public int IndexOf(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-## Events
+#### Contains
+```csharp
+public bool Contains(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
-### SelectionChanged
+#### Remove
+```csharp
+public void Remove(T item)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `T` | item |   |
 
+### Properties
+#### SelectedItems
+```csharp
+public virtual ReadOnlyCollection<T> SelectedItems { get; }
+```
+##### Summary
+Get a list of currently selected items.
 
+#### CanSelectMultiple
+```csharp
+public virtual bool CanSelectMultiple { get; set; }
+```
+##### Summary
+Get if multiple items can be selected at once. This property cannot be changed or set to; trying to call the setter will raise a NotSupportedException .
+
+##### Exceptions
+| Name | Description |
+| --- | --- |
+| NotSupportedException | Raised if the setter for this property is called. This property is implemented as read-only here. |
+
+#### Item
+```csharp
+public T Item { get; }
+```
+
+### Events
+#### SelectionChanged
+```csharp
+public event SelectionChangedEventHandler SelectionChanged
+```
+##### Summary
 Raised when the list of selected items is changed.
 
-
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

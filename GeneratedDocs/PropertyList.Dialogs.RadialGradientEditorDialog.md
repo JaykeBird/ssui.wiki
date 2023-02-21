@@ -1,60 +1,140 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/PropertyList.Dialogs.RadialGradientEditorDialog.md)
  
-RadialGradientEditorDialog
-==========================
+# RadialGradientEditorDialog `class`
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi.PropertyList.Dialogs
+  SolidShineUi.PropertyList.Dialogs.RadialGradientEditorDialog[[RadialGradientEditorDialog]]
+  end
+  subgraph System.Windows.Markup
+System.Windows.Markup.IComponentConnector[[IComponentConnector]]
+  end
+  subgraph SolidShineUi
+  SolidShineUi.FlatWindow[[FlatWindow]]
+  end
+System.Windows.Markup.IComponentConnector --> SolidShineUi.PropertyList.Dialogs.RadialGradientEditorDialog
+SolidShineUi.FlatWindow --> SolidShineUi.PropertyList.Dialogs.RadialGradientEditorDialog
 ```
-SolidShineUi.PropertyList.Dialogs.RadialGradientEditorDialog
+
+## Members
+### Properties
+#### Public  properties
+| Type | Name | Methods |
+| --- | --- | --- |
+| `bool` | [`DialogResult`](#dialogresult)<br>Get or set the result the user selected for this dialog; `true` is "OK", `false` is "Cancel" or the window was closed without making a choice. | `get, set` |
+
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `RadialGradientBrush` | [`GetGradientBrush`](#getgradientbrush)()<br>Get a RadialGradientBrush based upon the options selected in this dialog. |
+| `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
+| `void` | [`LoadGradient`](#loadgradient)(`RadialGradientBrush` rgb)<br>Load in a RadialGradientBrush into this dialog for viewing/editing. |
+
+#### Internal  methods
+| Returns | Name |
+| --- | --- |
+| `Delegate` | [`_CreateDelegate`](#createdelegate)(`Type` delegateType, `string` handler) |
+
+## Details
+### Inheritance
+ - `IComponentConnector`
+ - [
+`FlatWindow`
+](./GeneratedDocs/FlatWindow)
+
+### Constructors
+#### RadialGradientEditorDialog [1/4]
+```csharp
+public RadialGradientEditorDialog()
 ```
-
-A dialog for creating and editing radial gradients, specifically **System.Windows.Media.RadialGradientBrush** objects.
-
-
-## Constructors
-
-### RadialGradientEditorDialog
-
-
+##### Summary
 Create a LinearGradientEditorDialog.
 
-### RadialGradientEditorDialog(SolidShineUi.ColorScheme, System.Windows.Media.RadialGradientBrush)
+#### RadialGradientEditorDialog [2/4]
+```csharp
+public RadialGradientEditorDialog(ColorScheme cs)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs |   |
 
-
-Create a LinearGradientEditorDialog, with the color scheme pre-defined and the linear gradient brush preloaded.
-
-### RadialGradientEditorDialog(SolidShineUi.ColorScheme)
-
-
+##### Summary
 Create a LinearGradientEditorDialog, with the color scheme pre-defined.
 
-### RadialGradientEditorDialog(System.Windows.Media.RadialGradientBrush)
+#### RadialGradientEditorDialog [3/4]
+```csharp
+public RadialGradientEditorDialog(RadialGradientBrush br)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `RadialGradientBrush` | br |   |
 
-
+##### Summary
 Create a LinearGradientEditorDialog, with a linear gradient brush preloaded.
 
-## Properties
+#### RadialGradientEditorDialog [4/4]
+```csharp
+public RadialGradientEditorDialog(ColorScheme cs, RadialGradientBrush br)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| [`ColorScheme`](./GeneratedDocs/ColorScheme) | cs |   |
+| `RadialGradientBrush` | br |   |
 
-### DialogResult
+##### Summary
+Create a LinearGradientEditorDialog, with the color scheme pre-defined and the linear gradient brush preloaded.
 
-Get or set the result the user selected for this dialog; ```true``` is "OK", ```false``` is "Cancel" or the window was closed without making a choice.
+### Methods
+#### LoadGradient
+```csharp
+public void LoadGradient(RadialGradientBrush rgb)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `RadialGradientBrush` | rgb | The RadialGradientBrush to load in. |
 
-## Methods
+##### Summary
+Load in a RadialGradientBrush into this dialog for viewing/editing.
 
-### GetGradientBrush
+#### GetGradientBrush
+```csharp
+public RadialGradientBrush GetGradientBrush()
+```
+##### Summary
+Get a RadialGradientBrush based upon the options selected in this dialog.
 
-
-Get a **System.Windows.Media.RadialGradientBrush** based upon the options selected in this dialog.
-
-### InitializeComponent
-
-
+#### InitializeComponent
+```csharp
+public virtual void InitializeComponent()
+```
+##### Summary
 InitializeComponent
 
-### LoadGradient(System.Windows.Media.RadialGradientBrush)
+#### _CreateDelegate
+```csharp
+internal Delegate _CreateDelegate(Type delegateType, string handler)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `Type` | delegateType |   |
+| `string` | handler |   |
 
+### Properties
+#### DialogResult
+```csharp
+public bool DialogResult { get; set; }
+```
+##### Summary
+Get or set the result the user selected for this dialog; `true` is "OK", `false` is "Cancel" or the window was closed without making a choice.
 
-Load in a **System.Windows.Media.RadialGradientBrush** into this dialog for viewing/editing.
-
-**Parameter:**
-_rgb_: The RadialGradientBrush to load in.
-
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

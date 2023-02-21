@@ -1,81 +1,142 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/KeyboardShortcuts.KeyActionList.md)
  
-KeyActionList
-=============
+# KeyActionList `class`
 
-```
-SolidShineUi.KeyboardShortcuts.KeyActionList
-```
-
+## Description
 A list of IKeyActions, used for loading a keyboard shortcuts settings file and associating the commands' IDs to their key actions. Also verifies that there are not multiple key actions with the same ID.
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi.KeyboardShortcuts
+  SolidShineUi.KeyboardShortcuts.KeyActionList[[KeyActionList]]
+  end
+  subgraph System.Collections.Generic
+System.Collections.Generic.List_1[[List]]
+  end
+System.Collections.Generic.List_1 --> SolidShineUi.KeyboardShortcuts.KeyActionList
+```
 
-## Properties
+## Members
+### Properties
+#### Public  properties
+| Type | Name | Methods |
+| --- | --- | --- |
+| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | [`Item`](#item) | `get` |
 
-### Item(System.String)
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `bool` | [`Add`](#add)([`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) action)<br>Add an IKeyAction to the list. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not added. |
+| `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; | [`AddRange`](#addrange)(`IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; actions) |
+| `bool` | [`ContainsId`](#containsid)(`string` id)<br>Get if this list contains an IKeyAction with this ID. |
+| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | [`GetFromId`](#getfromid)(`string` id)<br>Get an IKeyAction with a particular ID. |
+| `bool` | [`Insert`](#insert)(`int` index, [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) action)<br>Inserts an IKeyAction to the list at the specified index. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not inserted. |
+| `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; | [`InsertRange`](#insertrange)(`int` index, `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; actions) |
 
+## Details
+### Summary
+A list of IKeyActions, used for loading a keyboard shortcuts settings file and associating the commands' IDs to their key actions. Also verifies that there are not multiple key actions with the same ID.
 
-Get an IKeyAction with a particular ID.
+### Inheritance
+ - `List`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt;
 
+### Constructors
+#### KeyActionList
+```csharp
+public KeyActionList()
+```
 
-## Methods
+### Methods
+#### Add
+```csharp
+public bool Add(IKeyAction action)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | action | The IKeyAction to add. |
 
-### Add(SolidShineUi.KeyboardShortcuts.IKeyAction)
-
-
+##### Summary
 Add an IKeyAction to the list. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not added.
 
-**Parameter:**
-_action_: The IKeyAction to add.
+##### Returns
+True if the item was added; false if the item was not added (an action is already on this list with the same ID).
 
-### AddRange(System.Collections.Generic.IEnumerable{SolidShineUi.KeyboardShortcuts.IKeyAction})
+#### AddRange
+```csharp
+public IEnumerable<IKeyAction> AddRange(IEnumerable<IKeyAction> actions)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; | actions |   |
 
+#### Insert
+```csharp
+public bool Insert(int index, IKeyAction action)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `int` | index | The zero-based index to insert the IKeyAction at. |
+| [`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction) | action | The IKeyAction to add. |
 
-Add a collection of IKeyAction items to this list. If an IKeyAction with the same ID is already on this list, the new IKeyAction is not added and is skipped.
-
-**Parameter:**
-_actions_: The collection of IKeyAction items to add.
-
-### ContainsId(string)
-
-
-Get if this list contains an IKeyAction with this ID.
-
-**Parameter:**
-_id_: 
-
-### GetFromId(string)
-
-
-Get an IKeyAction with a particular ID.
-
-**Parameter:**
-_id_: The ID to get.
-
-**Exception:**
-_System.InvalidOperationException_: Thrown if there is no item with this ID.
-
-### Insert(int, SolidShineUi.KeyboardShortcuts.IKeyAction)
-
-
+##### Summary
 Inserts an IKeyAction to the list at the specified index. If an IKeyAction with the same ID is already on this list, this new IKeyAction is not inserted.
 
-**Parameters:**
+##### Returns
+True if the item was added; false if the item was not added (an action is already on this list with the same ID).
 
-_index_: The zero-based index to insert the IKeyAction at.
+#### InsertRange
+```csharp
+public IEnumerable<IKeyAction> InsertRange(int index, IEnumerable<IKeyAction> actions)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `int` | index |   |
+| `IEnumerable`&lt;[`IKeyAction`](./GeneratedDocs/KeyboardShortcuts.IKeyAction)&gt; | actions |   |
 
-_action_: The IKeyAction to add.
+#### ContainsId
+```csharp
+public bool ContainsId(string id)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `string` | id |  |
+
+##### Summary
+Get if this list contains an IKeyAction with this ID.
+
+##### Returns
 
 
-### InsertRange(int, System.Collections.Generic.IEnumerable{SolidShineUi.KeyboardShortcuts.IKeyAction})
+#### GetFromId
+```csharp
+public IKeyAction GetFromId(string id)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `string` | id | The ID to get. |
 
+##### Summary
+Get an IKeyAction with a particular ID.
 
-Inserts a collection of IKeyAction items to the list at the specified index. If an IKeyAction with the same ID is already on this list, the new IKeyAction is not inserted and is skipped.
+##### Exceptions
+| Name | Description |
+| --- | --- |
+| InvalidOperationException | Thrown if there is no item with this ID. |
 
-**Parameters:**
+### Properties
+#### Item
+```csharp
+public IKeyAction Item { get; }
+```
 
-_index_: The zero-based index to insert the collection at.
-
-_actions_: The collection of IKeyAction items to insert.
-
-
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

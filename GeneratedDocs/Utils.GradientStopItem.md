@@ -1,146 +1,162 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/Utils.GradientStopItem.md)
  
-GradientStopItem
-================
+# GradientStopItem `class`
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi.Utils
+  SolidShineUi.Utils.GradientStopItem[[GradientStopItem]]
+  end
+  subgraph System.Windows.Markup
+System.Windows.Markup.IComponentConnector[[IComponentConnector]]
+  end
+  subgraph System.Windows.Controls
+System.Windows.Controls.UserControl[[UserControl]]
+  end
+System.Windows.Markup.IComponentConnector --> SolidShineUi.Utils.GradientStopItem
+System.Windows.Controls.UserControl --> SolidShineUi.Utils.GradientStopItem
 ```
-SolidShineUi.Utils.GradientStopItem
+
+## Members
+### Properties
+#### Public  properties
+| Type | Name | Methods |
+| --- | --- | --- |
+| `bool` | [`ClickOnPress`](#clickonpress)<br>Gets or sets whether the Click event should be raised when the checkbox is pressed, rather than when it is released. | `get, set` |
+| `Color` | [`Color`](#color)<br>Get or set the color for this gradient stop. | `get, set` |
+| `GradientStop` | [`GradientStop`](#gradientstop)<br>Get or set the gradient stop for this GradientStopItem. | `get, set` |
+| `bool` | [`IsSelected`](#isselected)<br>Get or set whether this gradient stop is selected for editing. | `get, set` |
+| `double` | [`Offset`](#offset)<br>Get or set the offset value for this gradient stop. The offset determines how far along the gradient this stop occurs. | `get, set` |
+| `Brush` | [`StopFill`](#stopfill)<br>Get or set the brush used for the background of the gradient stop glyph. | `get, set` |
+| `Brush` | [`StopSelectedFill`](#stopselectedfill)<br>Get or set the brush used for the background of the stop glyph while it is selected<br>            (i.e. the `IsSelected` property is true). | `get, set` |
+
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `void` | [`DoClick`](#doclick)()<br>Perform a click programattically. The checkbox responds the same way as if it was clicked by the user. |
+| `void` | [`InitializeComponent`](#initializecomponent)()<br>InitializeComponent |
+
+## Details
+### Inheritance
+ - `IComponentConnector`
+ - `UserControl`
+
+### Constructors
+#### GradientStopItem [1/3]
+```csharp
+public GradientStopItem()
 ```
-
-Interaction logic for GradientStopItem.xaml
-
-
-## Constructors
-
-### GradientStopItem
-
-
+##### Summary
 Create a GradientStopItem, with default property values.
 
-### GradientStopItem(double, System.Windows.Media.Color)
+#### GradientStopItem [2/3]
+```csharp
+public GradientStopItem(double offset, Color color)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `double` | offset | The offset from the gradient's start point where this stop appears. |
+| `Color` | color | The color of this gradient stop. |
 
-
+##### Summary
 Create a GradientStopItem, with preset property values.
 
-**Parameters:**
+#### GradientStopItem [3/3]
+```csharp
+public GradientStopItem(GradientStop stop)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `GradientStop` | stop | The GradientStop to load property values from. |
 
-_offset_: The offset from the gradient's start point where this stop appears.
-
-_color_: The color of this gradient stop.
-
-
-### GradientStopItem(System.Windows.Media.GradientStop)
-
-
+##### Summary
 Create a GradientStopItem, generated from a GradientStop.
 
-**Parameter:**
-_stop_: The GradientStop to load property values from.
-
-## Properties
-
-### ClickOnPress
-
-
-Gets or sets whether the Click event should be raised when the checkbox is pressed, rather than when it is released.
-
-
-### Color
-
-
-Get or set the color for this gradient stop.
-
-
-### GradientStop
-
-
-Get or set the gradient stop for this GradientStopItem.
-
-
-### IsSelected
-
-
-Get or set whether this gradient stop is selected for editing.
-
-
-### Offset
-
-
-Get or set the offset value for this gradient stop. The offset determines how far along the gradient this stop occurs.
-
-
-### StopFill
-
-
-Get or set the brush used for the background of the gradient stop glyph.
-
-
-### StopSelectedFill
-
-
-Get or set the brush used for the background of the stop glyph while it is selected
-(i.e. the ```IsSelected``` property is true).
-
-
-## Methods
-
-### DoClick
-
-
+### Methods
+#### DoClick
+```csharp
+public void DoClick()
+```
+##### Summary
 Perform a click programattically. The checkbox responds the same way as if it was clicked by the user.
 
-### InitializeComponent
-
-
+#### InitializeComponent
+```csharp
+public virtual void InitializeComponent()
+```
+##### Summary
 InitializeComponent
 
-### PerformClick(bool)
+### Properties
+#### GradientStop
+```csharp
+public GradientStop GradientStop { get; set; }
+```
+##### Summary
+Get or set the gradient stop for this GradientStopItem.
 
+#### Offset
+```csharp
+public double Offset { get; set; }
+```
+##### Summary
+Get or set the offset value for this gradient stop. The offset determines how far along the gradient this stop occurs.
 
-If the button is prepared by PerformPress, perform the Click actions, including raising the Click event.
+#### Color
+```csharp
+public Color Color { get; set; }
+```
+##### Summary
+Get or set the color for this gradient stop.
 
-**Parameter:**
-_rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
+#### IsSelected
+```csharp
+public bool IsSelected { get; set; }
+```
+##### Summary
+Get or set whether this gradient stop is selected for editing.
 
-### PerformPress(bool)
+#### StopFill
+```csharp
+public Brush StopFill { get; set; }
+```
+##### Summary
+Get or set the brush used for the background of the gradient stop glyph.
 
+#### StopSelectedFill
+```csharp
+public Brush StopSelectedFill { get; set; }
+```
+##### Summary
+Get or set the brush used for the background of the stop glyph while it is selected
+            (i.e. the `IsSelected` property is true).
 
-Sets up the button to be clicked. This must be run before PerformClick.
+#### ClickOnPress
+```csharp
+public bool ClickOnPress { get; set; }
+```
+##### Summary
+Gets or sets whether the Click event should be raised when the checkbox is pressed, rather than when it is released.
 
-**Parameter:**
-_rightClick_: Determine whether this should be treated as a right click (which usually invokes a context menu).
-
-## Fields
-
-### OffsetProperty
-
-
-A dependency property object backing the related property. See the property itself for more details.
-
-
-### ColorProperty
-
-
-A dependency property object backing the related property. See the property itself for more details.
-
-
-### IsSelectedProperty
-
-
-A dependency property object backing the related property. See the property itself for more details.
-
-
-## Events
-
-### Click
-
-
+### Events
+#### Click
+```csharp
+public event RoutedEventHandler Click
+```
+##### Summary
 Raised when the check box is clicked.
 
-
-### RightClick
-
-
+#### RightClick
+```csharp
+public event RoutedEventHandler RightClick
+```
+##### Summary
 Raised when the check box is right-clicked.
 
-
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

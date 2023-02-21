@@ -1,40 +1,69 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/SelectionChangedEventArgs(T).md)
  
-SelectionChangedEventArgs<T>
-============================
+# SelectionChangedEventArgs&lt;T&gt; `class`
 
-```
-SolidShineUi.SelectionChangedEventArgs<T>
-```
-
+## Description
 Event arguments for when the current selection of a SelectableCollection is changed.
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi
+  SolidShineUi.SelectionChangedEventArgs_1[[SelectionChangedEventArgs< T >]]
 
-## Constructors
+  SolidShineUi.CollectionSelectionChangedEventArgs[[CollectionSelectionChangedEventArgs]]
+  end
+SolidShineUi.CollectionSelectionChangedEventArgs --> SolidShineUi.SelectionChangedEventArgs_1
+```
 
-### SelectionChangedEventArgs<T>(System.Collections.Generic.IList{T}, System.Collections.Generic.IList{T})
+## Members
+### Properties
+#### Public  properties
+| Type | Name | Methods |
+| --- | --- | --- |
+| `IList`&lt;`T`&gt; | [`AddedItems`](#addeditems)<br>The list of items being added to the selection ("selected"). | `get` |
+| `IList`&lt;`T`&gt; | [`RemovedItems`](#removeditems)<br>The list of items being removed from the selection ("deselected"). | `get` |
 
+## Details
+### Summary
+Event arguments for when the current selection of a SelectableCollection is changed.
 
-Create a SelectionChangedEventArgs.
+### Generic types
+| Type | Description | Constraints |
+| --- | --- | --- |
+| `T` | Represents the type of item in the collection. |  |
 
-**Parameters:**
+### Inheritance
+ - [
+`CollectionSelectionChangedEventArgs`
+](./GeneratedDocs/CollectionSelectionChangedEventArgs)
 
-_removedItems_: A list of items being removed.
+### Constructors
+#### SelectionChangedEventArgs
+```csharp
+public SelectionChangedEventArgs(IList<T> removedItems, IList<T> addedItems)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `IList`&lt;`T`&gt; | removedItems |   |
+| `IList`&lt;`T`&gt; | addedItems |   |
 
-_addedItems_: A list of item being added.
-
-
-## Properties
-
-### AddedItems
-
-
+### Properties
+#### AddedItems
+```csharp
+public IList<T> AddedItems { get; }
+```
+##### Summary
 The list of items being added to the selection ("selected").
 
-
-### RemovedItems
-
-
+#### RemovedItems
+```csharp
+public IList<T> RemovedItems { get; }
+```
+##### Summary
 The list of items being removed from the selection ("deselected").
 
-
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

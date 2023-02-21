@@ -1,24 +1,74 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/Utils.FilePathToIconConverter.md)
  
-FilePathToIconConverter
-=======================
+# FilePathToIconConverter `class`
 
-```
-SolidShineUi.Utils.FilePathToIconConverter
-```
-
+## Description
 Converts a fully-qualified file path into a 16x16 icon for display in XAML.
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi.Utils
+  SolidShineUi.Utils.FilePathToIconConverter[[FilePathToIconConverter]]
+  end
+  subgraph System.Windows.Data
+System.Windows.Data.IValueConverter[[IValueConverter]]
+  end
+System.Windows.Data.IValueConverter --> SolidShineUi.Utils.FilePathToIconConverter
+```
 
-## Methods
+## Members
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `object` | [`Convert`](#convert)(`object` value, `Type` targetType, `object` parameter, `CultureInfo` culture)<br>Converts a file's full path to a 16x16 BitmapSource icon. |
+| `object` | [`ConvertBack`](#convertback)(`object` value, `Type` targetType, `object` parameter, `CultureInfo` culture)<br>This is not implemented. Throws a NotImplementedException . |
 
-### Convert(object, System.Type, object, System.Globalization.CultureInfo)
+## Details
+### Summary
+Converts a fully-qualified file path into a 16x16 icon for display in XAML.
 
+### Inheritance
+ - `IValueConverter`
 
-Converts a file's full path to a 16x16 **System.Windows.Media.Imaging.BitmapSource** icon.
+### Constructors
+#### FilePathToIconConverter
+```csharp
+public FilePathToIconConverter()
+```
 
-### ConvertBack(object, System.Type, object, System.Globalization.CultureInfo)
+### Methods
+#### Convert
+```csharp
+public virtual object Convert(object value, Type targetType, object parameter, CultureInfo culture)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `object` | value |   |
+| `Type` | targetType |   |
+| `object` | parameter |   |
+| `CultureInfo` | culture |   |
 
+##### Summary
+Converts a file's full path to a 16x16 BitmapSource icon.
 
-This is not implemented.
+#### ConvertBack
+```csharp
+public virtual object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `object` | value |   |
+| `Type` | targetType |   |
+| `object` | parameter |   |
+| `CultureInfo` | culture |   |
 
+##### Summary
+This is not implemented. Throws a NotImplementedException .
+
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)

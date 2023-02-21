@@ -1,89 +1,134 @@
 [Back to home](Home) | [Back to Reference](Reference) | [View raw text](GeneratedDocs/PropertyList.IPropertyEditor.md)
  
-IPropertyEditor
-===============
+# IPropertyEditor `interface`
 
-```
-SolidShineUi.PropertyList.IPropertyEditor
-```
-
+## Description
 Represents the common interface that all property editor controls inherit from, to provide methods in regards to loading, editing, and setting properties.
-Classes that implement this interface should inherit from **System.Windows.Controls.Control** or **System.Windows.Controls.UserControl**.
+            Classes that implement this interface should inherit from Control or UserControl .
 
+## Diagram
+```mermaid
+  flowchart LR
+  classDef interfaceStyle stroke-dasharray: 5 5;
+  classDef abstractStyle stroke-width:4px
+  subgraph SolidShineUi.PropertyList
+  SolidShineUi.PropertyList.IPropertyEditor[[IPropertyEditor]]
+  class SolidShineUi.PropertyList.IPropertyEditor interfaceStyle;
+  end
+  subgraph System.Windows
+System.Windows.IInputElement[[IInputElement]]
+System.Windows.IFrameworkInputElement[[IFrameworkInputElement]]
+  end
+System.Windows.IInputElement --> SolidShineUi.PropertyList.IPropertyEditor
+System.Windows.IFrameworkInputElement --> SolidShineUi.PropertyList.IPropertyEditor
+```
 
-## Properties
+## Members
+### Properties
+#### Public  properties
+| Type | Name | Methods |
+| --- | --- | --- |
+| [`ColorScheme`](./GeneratedDocs/ColorScheme) | [`ColorScheme`](#colorscheme)<br>Set the ColorScheme, to set the visual appearance of the control. | `set` |
+| `bool` | [`EditorAllowsModifying`](#editorallowsmodifying)<br>Get whether this editor control actually has the capability to edit the value of a property, not just viewing it. | `get` |
+| `bool` | [`IsPropertyWritable`](#ispropertywritable)<br>Get or set if the property being loaded can actually be edited (writeable). | `get, set` |
+| [`ExperimentalPropertyList`](./GeneratedDocs/PropertyList.-ExperimentalPropertyList) | [`ParentPropertyList`](#parentPropertyList.)<br>Set the parent PropertyList control for this IPropertyEditor. This allows the IPropertyEditor to connect to the PropertyList directly, to get info or set certain values. | `set` |
+| `List`&lt;`Type`&gt; | [`ValidTypes`](#validtypes)<br>Get a list of all valid types that this editor supports editing. | `get` |
 
-### ColorScheme
+### Methods
+#### Public  methods
+| Returns | Name |
+| --- | --- |
+| `FrameworkElement` | [`GetFrameworkElement`](#getframeworkelement)()<br>Get the FrameworkElement for this IPropertyEditor control. |
+| `object` | [`GetValue`](#getvalue)()<br>Get the value of the property, as set in this editor control. |
+| `void` | [`LoadValue`](#loadvalue)(`object` value, `Type` type)<br>Load in the value of a property. |
 
+## Details
+### Summary
+Represents the common interface that all property editor controls inherit from, to provide methods in regards to loading, editing, and setting properties.
+            Classes that implement this interface should inherit from Control or UserControl .
 
-Set the ColorScheme, to set the visual appearance of the control.
+### Inheritance
+ - `IInputElement`
+ - `IFrameworkInputElement`
 
-
-**Remarks:**
-
-This is a setter-only property in the interface as a getter is never needed. Implementers can add a getter for this property if needed.
-
-
-### EditorAllowsModifying
-
-
-Get whether this editor control actually has the capability to edit the value of a property, not just viewing it.
-
-
-### IsPropertyWritable
-
-
-Get or set if the property being loaded can actually be edited (writeable).
-
-
-### ParentPropertyList
-
-
-Set the parent PropertyList control for this IPropertyEditor. This allows the IPropertyEditor to connect to the PropertyList directly, to get info or set certain values.
-
-
-### ValidTypes
-
-
-Get a list of all valid types that this editor supports editing.
-
-
-## Methods
-
-### GetFrameworkElement
-
-
+### Methods
+#### GetFrameworkElement
+```csharp
+public FrameworkElement GetFrameworkElement()
+```
+##### Summary
 Get the FrameworkElement for this IPropertyEditor control.
 
-**Remarks:**
-
+##### Remarks
 This is present due to how the WPF architecture was designed, and limitations with C# itself.
-Please simply return ```this``` in your code when implementing this interface.
+            Please simply return `this` in your code when implementing this interface.
 
+#### LoadValue
+```csharp
+public void LoadValue(object value, Type type)
+```
+##### Arguments
+| Type | Name | Description |
+| --- | --- | --- |
+| `object` | value | The value to load. |
+| `Type` | type | The type of the property; this may not exactly match the type of the value itself, but the value's type will always implement this type. |
 
-### GetValue
-
-
-Get the value of the property, as set in this editor control.
-
-### LoadValue(object, System.Type)
-
-
+##### Summary
 Load in the value of a property.
 
-**Parameters:**
+#### GetValue
+```csharp
+public object GetValue()
+```
+##### Summary
+Get the value of the property, as set in this editor control.
 
-_value_: The value to load.
+### Properties
+#### ValidTypes
+```csharp
+public List<Type> ValidTypes { get; }
+```
+##### Summary
+Get a list of all valid types that this editor supports editing.
 
-_type_: The type of the property; this may not exactly match the type of the value itself, but the value's type will always implement this type.
+#### EditorAllowsModifying
+```csharp
+public bool EditorAllowsModifying { get; }
+```
+##### Summary
+Get whether this editor control actually has the capability to edit the value of a property, not just viewing it.
 
+#### IsPropertyWritable
+```csharp
+public bool IsPropertyWritable { get; set; }
+```
+##### Summary
+Get or set if the property being loaded can actually be edited (writeable).
 
-## Events
+#### ColorScheme
+```csharp
+public ColorScheme ColorScheme { set; }
+```
+##### Summary
+Set the ColorScheme, to set the visual appearance of the control.
 
-### ValueChanged
+##### Remarks
+This is a setter-only property in the interface as a getter is never needed. Implementers can add a getter for this property if needed.
 
+#### ParentPropertyList
+```csharp
+public ExperimentalPropertyList ParentPropertyList { set; }
+```
+##### Summary
+Set the parent PropertyList control for this IPropertyEditor. This allows the IPropertyEditor to connect to the PropertyList directly, to get info or set certain values.
 
+### Events
+#### ValueChanged
+```csharp
+public event EventHandler ValueChanged
+```
+##### Summary
 Raised when the value is changed, by changing the data in this editor control.
-Handlers should then call **SolidShineUi.PropertyList.IPropertyEditor.GetValue** to then get the value to set the underlying property to.
+            Handlers should then call [IPropertyEditor](PropertyList.-IPropertyEditor).[GetValue](#getvalue) to then get the value to set the underlying property to.
 
-
+*Generated with* [*ModularDoc*](https://github.com/hailstorm75/ModularDoc)
