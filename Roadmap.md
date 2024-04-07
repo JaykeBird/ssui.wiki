@@ -3,7 +3,7 @@ SolidShineUI Library Roadmap
 
 This is the general roadmap for the future of this library.
 
-Unlike other roadmaps that I've made (or others that you may have seen online), this roadmap is based upon the year I plan to implement the given items and are not tied to a specific version.
+In general, this roadmap is based upon the year I plan to implement the given items and are not tied to a specific version.
 
 This file will be edited as I make adjustments and changes. Nothing here is set in stone.
 
@@ -34,20 +34,58 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
   - .NET 7.0 support
   - Bulk of online documentation set up
 
-## 2022
+## Future
 
-- Add extra documents to describe more things
-- Finish "must-have"s for PropertyGrid
-- Begin testing with AvaloniaUI support
+### First Half 2024
 
-## Mid 2023
+-   Avalonia support
+-   Ribbon control
+-   Toolbar control
+-   Revamp/polish all existing controls
+-   Redesigned ColorScheme (to be called SsuiTheme)
 
-- Ribbon control
-- Toolbar controls
-- Redesigned ColorScheme system (might be renamed SsuiTheme)
-- Work on port to AvaloniaUI (11.0 will be the version I'm targeting)
-- DataTable control, DataInputDialog
-  - use same core bits as PropertyList
-  - will need a static basic list of property editors, rather than it being stored in the PropertyList
-- Touch/keyboard support for ImageColorPicker
-  - May require yet another rewrite
+### Second Half 2024
+
+-   FileSelect control for Avalonia
+-   Improve drag-drop visuals of TabControl
+-   New SelectableControl for SelectPanel
+-   Multiple TabControl drag-and-drop
+-   More editors for PropertyList
+-   More color spaces/profiles support
+    -   CMYK, CIELAB
+-   SsuiTheme editor dialog
+    -   Use editor in PathfinderJson and PropertyBuilder as basis
+-   Touch/keyboard support for ImageColorPicker
+    -   May require yet another rewrite
+
+### 2025
+
+-   Ribbon control/tab rearrangment
+-   Tear off Ribbon groups
+-   XML support for Ribbon/Toolbar
+-   Commands library - connect with existing command libraries
+    -   Integrates with Toolbar, Ribbon, Keyboard shortcuts
+-   Less dense style / other alternative styles (to fit with Avalonia's Fluent theme, for example)
+-   DataTable, DataInputDialog (might be pushed back)
+    -   Will rely on core bits of PropertyList
+    -   Will require a global static list of property editors (rename to data type editors?), rather than a list being stored in a PropertyList instance
+-   Consider breaking library into separate parts?
+    -   Non-UI elements in one package (i.e. WildcardMatch, ArithmeticParser)
+    -   PropertyList and DataTable in its own package
+    -   Ribbon, Toolbar in their own packages
+    -   Commands library in its own package?
+        -   Could have versions that interface with various existing command libraries
+
+### Late 2025 / Early 2026
+
+-   New major version
+    -   Drop .NET Framework support, .NET Standard
+    -   Minimum .NET version: 8.0
+-   MAUI support
+-   Maybe Uno support?
+-   Improvements to DataTable?
+-   JSON support for Ribbon, Toolbar, SsuiTheme, keyboard shortcuts
+
+### Late 2026 / 2027
+
+-   Figure out what I wanna even do after that
