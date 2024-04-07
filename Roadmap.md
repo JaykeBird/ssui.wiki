@@ -66,6 +66,7 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
 -   Commands library - connect with existing command libraries
     -   Integrates with Toolbar, Ribbon, Keyboard shortcuts
 -   Less dense style / other alternative styles (to fit with Avalonia's Fluent theme, for example)
+-   Typography support in FontSelectDialog (might be pushed back)
 -   DataTable, DataInputDialog (might be pushed back)
     -   Will rely on core bits of PropertyList
     -   Will require a global static list of property editors (rename to data type editors?), rather than a list being stored in a PropertyList instance
