@@ -36,7 +36,7 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
 
 ## Future
 
-### First Half 2024
+### 2025
 
 -   Avalonia support
 -   Ribbon control
@@ -44,7 +44,7 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
 -   Revamp/polish all existing controls
 -   Redesigned ColorScheme (to be called SsuiTheme)
 
-### Second Half 2024
+### First Half 2026
 
 -   FileSelect control for Avalonia
 -   Improve drag-drop visuals of TabControl
@@ -58,7 +58,7 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
 -   Touch/keyboard support for ImageColorPicker
     -   May require yet another rewrite
 
-### 2025
+### Second Half 2026
 
 -   Ribbon control/tab rearrangment
 -   Tear off Ribbon groups
@@ -77,7 +77,7 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
     -   Commands library in its own package?
         -   Could have versions that interface with various existing command libraries
 
-### Late 2025 / Early 2026
+### 2027
 
 -   New major version
     -   Drop .NET Framework support, .NET Standard
@@ -87,6 +87,6 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
 -   Improvements to DataTable?
 -   JSON support for Ribbon, Toolbar, SsuiTheme, keyboard shortcuts
 
-### Late 2026 / 2027
+### 2028
 
 -   Figure out what I wanna even do after that
