@@ -8,7 +8,7 @@ Note that for right now, there's still more work to be done, but a lot of docume
 - [Customizing the FlatWindow](CustomizingFlatWindow)
 - [Using the PropertyList control](UsingPropertyList)
 - [Using the StringInputDialog](UsingStringInputDialog)
-- [Button Controls](Button Controls)
+- [Button Controls](ButtonControls)
 
 ## Reference
 
