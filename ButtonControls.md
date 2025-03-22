@@ -1,3 +1,5 @@
+# Solid Shine UI Button Controls
+
 Buttons are some of the most basic elements of UI design. For Solid Shine UI, I've created my own drop-in replacements for various WPF and Avalonia button controls, as well as a few additional button controls.
 
 Here, we'll dive into each of these buttons and the features they provide. Again, these are meant as drop-in replacements, so most functionality present with a WPF or Avalonia button will also be present here, alongside a couple other added features and appearance properties.
