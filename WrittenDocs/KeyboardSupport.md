@@ -33,7 +33,7 @@ public MainWindow()
 
 The `KeyboardShortcutHandler` class connects to your window's KeyDown and KeyUp events to detect when keyboard shortcuts are pressed, and can activate the appropriate action. This class can also handle the ability to load or save your keyboard shortcuts to/from files.
 
-Note that if you have controls in your window that use KeyDown or KeyUp and you don't want this bubbled up to the window for the `KeyboardShortcutHandler` to handle, then you should use a PreviewKeyDown event in either the window or the control in question to filter out the keys or situations that you don't `KeyboardShortcutHandler` to handle, and mark the event as handled in those instances (via `e.Handled = true;`).
+Note that if you have controls in your window that use KeyDown or KeyUp and you don't want this bubbled up to the window for the `KeyboardShortcutHandler` to handle, then you should use a PreviewKeyDown event in either the window or the control in question to filter out the keys or situations that you don't `KeyboardShortcutHandler` to handle, and mark the event as handled in those instances (via `e.Handled = true;`) (or starting with version 1.9.10 and later, you can set the property `KeyboardShortcutHandler.IsActive` to false to have it ignore the KeyDown and KeyUp events).
 
 ## 2. Create a list of the actions/events you want keyboard shortcut access to
 
