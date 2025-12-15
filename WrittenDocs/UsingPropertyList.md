@@ -5,11 +5,14 @@ The PropertyList control is a useful and powerful control, that allows developer
 
 This guide will give you info on how to utilize it and best take advantage of its features to have it match what you need.
 
-Note: in the 1.9.x releases of Solid Shine UI, the actual control is called ExperimentalPropertyList as the control was being actively developed and improved upon during this set of releases. While it's never been unstable in any version, it's highly recommended to use version 1.9.9 or later for the most bug-free and feature-complete experience. In this guide, I'll simply refer to the control as PropertyList, as this is the name it will have in version 2.0 and onward.
+> [!NOTE]
+> In the 1.9.x releases of Solid Shine UI, the actual control is called *ExperimentalPropertyList* as the control was being actively developed and improved upon during this set of releases. In this guide, I'll simply refer to the control as *PropertyList*, as this is the name it has in version 2.0 and onward.
+> 
+> If using this control with the Solid Shine UI 1.9.x releases, just replace all instances of `PropertyList` with `ExperimentalPropertyList` in the below examples. While it's never been unstable in any version, it's highly recommended to use version 1.9.9 or later for the most bug-free and feature-complete experience.
 
 ## The PropertyList namespace ##
 
-PropertyList is contained in its own namespace in Solid Shine UI: the SolidShineUi.PropertyList namespace. This is due to the large number of controls and classes present to make PropertyList work that would clutter up the main namespace if it were all present there.
+PropertyList is contained in its own namespace in Solid Shine UI: the `SolidShineUi.PropertyList` namespace. This is due to the large number of controls and classes present to make PropertyList work that would clutter up the main namespace if it were all present there.
 
 To add in the PropertyList control into a WPF XAML file, you'll want to add a reference to its namespace as shown here:
 
