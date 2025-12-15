@@ -5,7 +5,7 @@ The PropertyList control is a useful and powerful control, that allows developer
 
 This guide will give you info on how to utilize it and best take advantage of its features to have it match what you need.
 
-Note: in the 1.9.x releases of Solid Shine UI, the actual control is called ExperimentalPropertyList as the control was being actively developed and improved upon during this set of releases. While it's never been unstable in any version, it's highly recommended to use version 1.9.5 or later for the most bug-free and feature-complete experience. In this guide, I'll simply refer to the control as PropertyList, as this is the name it will have in version 2.0 and onward.
+Note: in the 1.9.x releases of Solid Shine UI, the actual control is called ExperimentalPropertyList as the control was being actively developed and improved upon during this set of releases. While it's never been unstable in any version, it's highly recommended to use version 1.9.9 or later for the most bug-free and feature-complete experience. In this guide, I'll simply refer to the control as PropertyList, as this is the name it will have in version 2.0 and onward.
 
 ## The PropertyList namespace ##
 
@@ -73,19 +73,22 @@ All property editors in PropertyList inherit the interface `IPropertyEditor`.
 To get started with creating your own, you can follow this guide:
 
 1. Create a new WPF User Control in your project, giving it whatever name you feel is appropriate, such as MyTypeEditor. Once the control is created, open the C# backend file for that control, add `using SolidShineUi.PropertyList;` at the top, and add IPropertyEditor as an interface that your control inherits from (i.e. `MyTypeEditor : IPropertyEditor`).
+    - It does not technically need to be a UserControl, if you want to create a Control instead
 2. Modern IDEs, such as recent versions of Visual Studio, provide a refectoring method to automatically create stub methods for all the methods/properties required by the interface. If your IDE doesn't provide this, you will need to create these methods and properties yourself.
 3. Here's what to do for each of the properties and methods in IPropertyEditor:
     - `ValidTypes`: provide a list of types that this editor supports loading
     - `EditorAllowsModifying`: get if this editor can actually edit/modify properties, or if it can only display the value of a given property
     - `IsPropertyWritable`: will be set to `false` if the property loaded in is read-only; if it is read-only, set IsEnabled to `false` for any controls that are used for editing
     - `GetFrameworkElement`: simply just do `return this;`
-    - `ColorScheme`: use the ColorScheme to set the visual appearance of your editor and its controls
-    - `ParentPropertyList`: the PropertyList instance that this editor is hosted within (if you need this)
+    - `ColorScheme`: use the ColorScheme to set the visual appearance of your editor and its controls (in 1.9.x versions)
+    - `ParentPropertyList`: the PropertyList instance that this editor is hosted within (if you need this) (in 1.9.x versions)
+    - `ApplySsuiTheme`: use the SsuiTheme to set the visual appearance of your editor and its controls (in 2.0 and later)
+    - `SetHostControl`: the PropertyList or other editor host instance that this editor is hosted within (if you need this) (in 2.0 and later)
     - `ValueChanged`: raise the event whenever a control is used to change the value of the loaded property; once this event is raised, this will trigger the PropertyList control to update the actual property of the loaded object (via `GetValue`)
     - `GetValue`: get the value from the editor; return the stored or calculated value the editor has for this property (i.e. return the textbox's text in a StringEditor)
     - `LoadValue`: loads in a property's value into the editor
 
-For a starting reference, you can look at the code for [the BooleanEditor control](https://github.com/JaykeBird/ssui/blob/main/SolidShineUi/PropertyList/PropertyEditors/BooleanEditor.xaml.cs).
+For a starting reference, you can look at the code for [the BooleanEditor control](https://github.com/JaykeBird/ssui/blob/main/SolidShineUi/PropertyList/PropertyEditors/BooleanEditor.xaml.cs) for a basic example, or [the DecimalEditor control](https://github.com/JaykeBird/ssui/blob/main/SolidShineUi/PropertyList/PropertyEditors/DecimalEditor.xaml.cs) for a more complex one.
 
 Your editor class must have a parameter-less constructor, as this is what PropertyList will use to create an instance of your editor.
 
@@ -154,7 +157,7 @@ It's important to note that `DisplayOptions` affect how PropertyList loads in ob
 
 PropertyList also has a few other methods that can be used to control what properties get shown in the PropertyList. The `ShowReadOnlyProperties` and `ShowInheritedProperties` properties do pretty much what they say.
 
-Unlike DisplayOptions, these take effect immediately and both get reset back to true when you load in a new object; this is because these properties actually apply a filter rather than controlling how PropertyList loads in an object. The properties that get filtered out are simply hidden in the PropertyList UI.
+Unlike DisplayOptions, these take effect immediately on the existing list; no reload is needed. In Solid Shine UI 1.9.8 and earlier, these both get reset back to true when you load in a new object; this is because these properties actually apply a filter rather than controlling how PropertyList loads in an object. The properties that get filtered out are simply hidden in the PropertyList UI. (In version 1.9.9 and later, these will retain their values when you load in a new object.)
 
 As you'd expect, setting `ShowReadOnlyProperties` to false will hide any properties that only have a public get block and not a public set block (in other words, properties that can only be read from).
 
@@ -181,7 +184,7 @@ PropertyList also supports a text filter, hiding properties that don't contain t
 
 Similar to the ShowReadOnlyProperties and ShowInheritedProperties properties above, this also takes effect immediately and is reset upon loading in a new object. The properties that get filtered out in this way are simply hidden in the UI.
 
-End users are able to apply a filter via the filter text box, as long as `ShowFilterBox` is set to true. Developers can also apply a filter via the `FilterProperties(string)` method, passing in the filter text to use.
+End users are able to apply a filter via the filter text box, as long as `ShowFilterBox` is set to true. Developers can also apply a filter via the `FilterProperties(string)` method (in Solid Shine UI 1.9.x) or the `FilterText` property (in Solid Shine UI 2.0 and later), passing in the filter text to use.
 
 For example, entering in the text "str" will hide any properties that don't contain the exact string "str" somewhere in the name AND aren't of a type that contains the exact string "str" somewhere in the name. In other words, a property named Strong would not be filtered out, nor would the property Text (which is of type string). The filtering is not case sensitive.
 
@@ -202,10 +205,20 @@ internal class MyTestClass3
 var pl = new PropertyList();
 pl.LoadObject(new MyTestClass3());
 
+// Solid Shine UI 1.9.x
+
 pl.FilterProperties("str");
 // now only Strong and Text will appear (Text is of type STRing)
 
-pl.FitlerProperties("@str");
+pl.FilterProperties("@str");
+// now only Strong will appear
+
+// Solid Shine UI 2.0
+
+pl.FilterText = "str";
+// now only Strong and Text will appear (Text is of type STRing)
+
+pl.FilterText = "@str";
 // now only Strong will appear
 ```
 
@@ -223,7 +236,7 @@ If you're using a ColorScheme in combination with using any of these brush prope
 
 ### Change various text strings ###
 
-Some text strings, but not all, can be changed via various Label properties, such as ViewMenuLabel, FilterBoxTooltip, and NameHeaderLabel. While technically any string can be put into these labels, they're primarily meant for the purposes of localization. I'm considering a better solution for localization in version 2.0, given that there isn't currently an easy way to access/change the text of the various property editor controls.
+Some text strings, but not all, can be changed via various Label properties, such as ViewMenuLabel, FilterBoxTooltip, and NameHeaderLabel. While technically any string can be put into these labels, they're primarily meant for the purposes of localization. I'm considering a better solution for localization in version 2.1, given that there isn't currently an easy way to access/change the text of the various property editor controls.
 
 When you load in an object, PropertyList attempts to determine the object's name by using the Name property and sets the `ObjectDisplayName` property to that object's name; this is then displayed at the top of the control. However, if there's scenarios where you want to provide your own custom name for the loaded object, you can set `ObjectDisplayName` after the object is loaded.
 
@@ -262,8 +275,9 @@ If all toolbar items are hidden and both top panel items are hidden, then the on
 PropertyList has the following known limitations:
 
 - Loading in an object that is an enumerable or collection, such as a `List<string>`, will not display the items in the collection. Instead, PropertyList will only display the actual properties of that generic type object itself (i.e. for a List, it will display the `Capacity` and `Count` properties). If you need a way to view or edit the properties of items in a list, you'll want to build the experience to select items from the list yourself, and then have a PropertyList load in the particular selected item.
-- Set-only properties (i.e. properties that don't have a public get block/line) may not appear properly or cause exceptions to occur. If you have an object with set-only properties, I recommend applying the PropertyListHide attribute for those properties in question to skip PropertyList loading them. Properly supporting this type of property is not planned.
+- Set-only properties (i.e. properties that don't have a public get block/line) will not appear. Supporting this type of property is not planned.
 - PropertyList does not automatically update if an object's properties change via other means. There is no way to achieve this for most C# objects. The Reload button in the control's UI or the `ReloadObject()` function can be used to force PropertyList to reload the object and get the updated values of its properties.
 - PropertyList only displays the public non-static properties of an object. Properties that are marked as protected, private, internal, and/or static will not appear. I may add methods to display these in a future version, but it's highly recommended to stick to only what's declared as public.
 - PropertyList only displays the properties of an object. Events, methods, constructors, and other items that can make up a class are not displayed.
-- PropertyList is limited to only what can be achieved via Reflection. Situations that cannot be resolved via Reflection alone cannot be resolved by PropertyList. Despite being a WPF control, PropertyList is not aware of and does not consider WPF features, such as binding or animation.
+- PropertyList is limited to only what can be achieved via Reflection. Situations that cannot be resolved via Reflection alone cannot be resolved by PropertyList. 
+- PropertyList does not offer a way to view, manage, or modify WPF animations or bindings, and will just interact via the C# properties rather than using dependency property features; I may explore this more in the future, but it is not a priority.
