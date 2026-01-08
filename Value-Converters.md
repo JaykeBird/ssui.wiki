@@ -1,5 +1,3 @@
-# Value Converters
-
 Solid Shine UI includes a number of various WPF value converters that can be used in any WPF app, even if you don't use any of the controls or other features included in the library. (Or, alternatively, if there's just a value converter or two that you need, you could also just copy that converter's code into your own project; this is totally fine, although I would appreciate a credit/mention!)
 
 > [!NOTE] 
@@ -99,7 +97,7 @@ If an IEnumerable (e.g., a list) of strings is supplied, only the first string o
 *   **Valid parameter types:** No parameter needed
 *   **Supports convert back:** No
 
-If the input string is a file path, this converter will grab the filename for the path provided; this is the name as the file appears within the folder itself, not including any of the parent directories. For example, "C:/folder/myfile.txt" will just return "myfile.txt". This is done using the Path.GetFileName method.
+If the input string is a file path, this converter will grab the filename for the path provided; this is the name as the file appears within the folder itself, not including any of the parent directories. For example, "C:/folder/myfile.txt" will just return "myfile.txt". This is done using the [Path.GetFileName](https://learn.microsoft.com/en-us/dotnet/api/system.io.path.getfilename) method.
 
 If an IEnumerable (e.g., a list) of strings is supplied, only the first string on the list/enumerable is looked at, and that name is returned.
 
@@ -110,7 +108,7 @@ If an IEnumerable (e.g., a list) of strings is supplied, only the first string o
 *   **Valid parameter types:** No parameter needed
 *   **Supports convert back:** Yes
 
-This converter provides a corresponding English string for certain FontWeight values, based upon the values in WPF's FontWeights class. For example, `400` will return the string "Normal" and `700` will return the string "Bold". If a value doesn't have a corresponding value in FontWeights, then the string "(no name)" is returned.
+This converter provides a corresponding English string for certain FontWeight values, based upon the values in WPF's [FontWeights](https://learn.microsoft.com/en-us/dotnet/api/system.windows.fontweights) class. For example, `400` will return the string "Normal" and `700` will return the string "Bold". If a value doesn't have a corresponding value in FontWeights, then the string "(no name)" is returned.
 
 For converting back, the valid string (not case sensitive) needs to be entered and the corresponding FontWeight is returned. If the inputted string isn't a valid string, then the conversion fails.
 
@@ -151,7 +149,7 @@ Most fonts will only support some of the above common values (typically "Normal"
 
 This converter will return a particular icon out of an ICO file that contains multiple icons at various sizes. The inputted string value should be from an ICO file that is an actual physical file, or is a URI resource (such as a http URL or pack URL) that can be located via the [BitmapDecoder.Create](https://learn.microsoft.com/en-us/dotnet/api/system.windows.media.imaging.bitmapdecoder.create#system-windows-media-imaging-bitmapdecoder-create(system-uri-system-windows-media-imaging-bitmapcreateoptions-system-windows-media-imaging-bitmapcacheoption)) method. A BitmapFrame or BitmapImage is supported as the source URI can be located from there. ICO file data from a stream or a byte array/span is not supported.
 
-The parameter should be an int indicating the size of the icon to return. For example, the value 32 will have the converter return a 32x32 icon from the ICO file; the value 256 will have the converter return a 256x256 icon from the ICO file. If there is not an icon of the specified size, the next size that is smaller than the input is returned (for example, if an ICO file has a 16x16, 32x32, and 64x64 icon, the parameter value of 48 will return the 32x32 icon). If the parameter value is 0 or below, or cannot be parsed as an int, then the smallest available size is found and returned. If there are multiple icons within the ICO file that are the same size, it will return the first one that is found.
+The parameter should be an int indicating the size of the icon to return. For example, the value `32` will have the converter return a 32x32 icon from the ICO file; the value `256` will have the converter return a 256x256 icon from the ICO file. If there is not an icon of the specified size, the next size that is smaller than the input is returned (for example, if an ICO file has a 16x16, 32x32, and 64x64 icon, the parameter value of `48` will return the 32x32 icon). If the parameter value is `0` or below, or cannot be parsed as an int, then the smallest available size is found and returned. If there are multiple icons within the ICO file that are the same size, it will return the first one that is found by the list of frames in the BitmapDecoder.
 
 This is primarily used within Solid Shine UI to display a 16x16 icon in the top-left corner of a FlatWindow, as WPF itself may sometimes select the wrong size icon to display if left to decide by itself.
 
@@ -162,9 +160,9 @@ This is primarily used within Solid Shine UI to display a 16x16 icon in the top-
 *   **Valid parameter types:** double, IConvertible, string
 *   **Supports convert back:** Yes
 
-This converter is pretty straightforward based upon the name: it will multiply a double by the value specified in the parameter. So if the value 8 is put in and the parameter is set to 6, then the returned value will be 48.
+This converter is pretty straightforward based upon the name: it will multiply a double by the value specified in the parameter. So if the value `8` is put in and the parameter is set to `6`, then the returned value will be `48`.
 
-If the inputted value or parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If it cannot be parsed or converted, then the conversion fails. Thus, this converter also has the functionality of being able to provide parsing or converting values into a double if needed, and the parameter can be set to 1 to not multiply it.
+If the inputted value or parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If it cannot be parsed or converted, then the conversion fails. Thus, this converter also has the functionality of being able to provide parsing or converting values into a double if needed, and the parameter can be set to `1` to not multiply it.
 
 Converting back is supported by dividing the value by the parameter value rather than multiplying.
 
@@ -175,9 +173,9 @@ Converting back is supported by dividing the value by the parameter value rather
 *   **Valid parameter types:** double, IConvertible, string
 *   **Supports convert back:** Yes
 
-This converter is pretty straightforward based upon the name: it will multiply all values of a Thickness by the value specified in the parameter. So if the parameter is set to 4, a Thickness of (2, 2, 2, 2) will return (8, 8, 8, 8), and a Thickness of (3, 1, 4, 2) will return (12, 4, 16, 8).
+This converter is pretty straightforward based upon the name: it will multiply all values of a Thickness by the value specified in the parameter. So if the parameter is set to `4`, a Thickness of `(2, 2, 2, 2)` will return `(8, 8, 8, 8)`, and a Thickness of `(3, 1, 4, 2)` will return `(12, 4, 16, 8)`.
 
-If the inputted value is a double, then a uniform Thickness will be created and multiplied (e.g., the value 2 will create a Thickness of (2, 2, 2, 2)). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform Thickness created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a Thickness if needed, and the parameter can be set to 1 to not multiply it.
+If the inputted value is a double, then a uniform Thickness will be created and multiplied (e.g., the value `2` will create a Thickness of `(2, 2, 2, 2)`). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform Thickness created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a Thickness if needed, and the parameter can be set to `1` to not multiply it.
 
 If the parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If neither the input or the parameter can be parsed or converted, then the conversion fails.
 
@@ -190,9 +188,9 @@ Converting back is supported by dividing the values by the parameter value rathe
 *   **Valid parameter types:** double, IConvertible, string
 *   **Supports convert back:** Yes
 
-This converter is pretty straightforward based upon the name: it will multiply all values of a CornerRadius by the value specified in the parameter. So if the parameter is set to 4, a CornerRadius of (2, 2, 2, 2) will return (8, 8, 8, 8), and a CornerRadius of (3, 1, 4, 2) will return (12, 4, 16, 8).
+This converter is pretty straightforward based upon the name: it will multiply all values of a CornerRadius by the value specified in the parameter. So if the parameter is set to `4`, a CornerRadius of `(2, 2, 2, 2)` will return `(8, 8, 8, 8)`, and a CornerRadius of `(3, 1, 4, 2)` will return `(12, 4, 16, 8)`.
 
-If the inputted value is a double, then a uniform CornerRadius will be created and multiplied (e.g., the value 2 will create a CornerRadius of (2, 2, 2, 2)). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform CornerRadius created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a CornerRadius if needed, and the parameter can be set to 1 to not multiply it.
+If the inputted value is a double, then a uniform CornerRadius will be created and multiplied (e.g., the value `2` will create a CornerRadius of `(2, 2, 2, 2)`). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform CornerRadius created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a CornerRadius if needed, and the parameter can be set to `1` to not multiply it.
 
 If the parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If neither the input or the parameter can be parsed or converted, then the conversion fails.
 
@@ -205,9 +203,9 @@ Converting back is supported by dividing the values by the parameter value rathe
 *   **Valid parameter types:** double, IConvertible, string
 *   **Supports convert back:** Yes
 
-This converter is pretty straightforward based upon the name: it will multiply all values of a Point by the value specified in the parameter. So if the parameter is set to 4, a Point of (2, 2) will return (8, 8), and a Point of (3, 4) will return (12, 16).
+This converter is pretty straightforward based upon the name: it will multiply all values of a Point by the value specified in the parameter. So if the parameter is set to `4`, a Point of `(2, 2)` will return `(8, 8)`, and a Point of `(3, 4)` will return `(12, 16)`.
 
-If the inputted value is a double, then a uniform Point will be created and multiplied (e.g., the value 2 will create a Point of (2, 2)). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform Point created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a Point if needed, and the parameter can be set to 1 to not multiply it.
+If the inputted value is a double, then a uniform Point will be created and multiplied (e.g., the value `2` will create a Point of `(2, 2)`). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform Point created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a Point if needed, and the parameter can be set to `1` to not multiply it.
 
 If the parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If neither the input or the parameter can be parsed or converted, then the conversion fails.
 
@@ -220,11 +218,11 @@ Converting back is supported by dividing the values by the parameter value rathe
 *   **Valid parameter types:** string, byte
 *   **Supports convert back:** No
 
-This converter allows you to select certain values of a CornerRadius to not pass through in the returned CornerRadius object. For example, if you input a CornerRadius of (2, 2, 2, 2) and you only want the BottomRight and TopRight values to be passed through (and the others set to 0), this converter can change those particular values to 0 and return (0, 2, 2, 0).
+This converter allows you to select certain values of a CornerRadius to pass through in the returned CornerRadius object, and leave the others set to 0. For example, if you input a CornerRadius of `(2, 2, 2, 2)` and you only want the BottomRight and TopRight values to be passed through (and the others set to 0), this converter can change those particular values to 0 and return `(0, 2, 2, 0)`.
 
-To specify which values should be passed through, a string or byte specifying the particular values need to be provided as a parameter. It's recommended to put together a string (by combining the strings "TL", "TR", "BL", and "BR" into a string, such as "BR,TR") or to use the PartialValueHelper helper class to create the correct string or byte. If a string or byte is passed in that wasn't parseable, then a CornerRadius of (0, 0, 0, 0) is returned.
+To specify which values should be passed through, a string or byte specifying the particular values need to be provided as a parameter. It's recommended to put together a string (by combining the strings "TL", "TR", "BL", and "BR" into a string, such as "BR,TR") or to use the PartialValueHelper helper class to create the correct string or byte. If a string or byte is passed in that wasn't parseable, then a CornerRadius of `(0, 0, 0, 0)` is returned.
 
-If the input is a double or an IConvertible object that can be converted to a double, then a CornerRadius is created where the specified values are set to that double and the others are set to 0.
+If the input is a double or an IConvertible object that can be converted to a double, then a CornerRadius is created where the specified values are set to that double and the others are set to `0`.
 
 This is recommended if you have a CornerRadius value that you want to use across your interface, but for particular controls, you only want some of the corners to be rounded and others to remain square.
 
@@ -238,11 +236,11 @@ This is recommended if you have a CornerRadius value that you want to use across
 *   **Valid parameter types:** string, byte
 *   **Supports convert back:** No
 
-This converter allows you to select certain values of a Thickness to not pass through in the returned Thickness object. For example, if you input a Thickness of (2, 2, 2, 2) and you only want the Bottom and Right values to be passed through (and the others set to 0), this converter can change those particular values to 0 and return (0, 0, 2, 2).
+This converter allows you to select certain values of a Thickness to pass through in the returned Thickness object, and leave the others at 0. For example, if you input a Thickness of `(2, 2, 2, 2)` and you only want the Bottom and Right values to be passed through (and the others set to 0), this converter can change those particular values to 0 and return `(0, 0, 2, 2)`.
 
-To specify which values should be passed through, a string or byte specifying the particular values need to be provided as a parameter. It's recommended to put together a string (by combining the chars "T", "R", "L", and "B" into a string, such as "B,R") or to use the PartialValueHelper helper class to create the correct string or byte. If a string or byte is passed in that wasn't parseable, then a Thickness of (0, 0, 0, 0) is returned.
+To specify which values should be passed through, a string or byte specifying the particular values need to be provided as a parameter. It's recommended to put together a string (by combining the chars "`T`", "`R`", "`L`", and "`B`" into a string, such as "B,R") or to use the PartialValueHelper helper class to create the correct string or byte. If a string or byte is passed in that wasn't parseable, then a Thickness of `(0, 0, 0, 0)` is returned.
 
-If the input is a double or an IConvertible object that can be converted to a double, then a Thickness is created where the specified values are set to that double and the others are set to 0.
+If the input is a double or an IConvertible object that can be converted to a double, then a Thickness is created where the specified values are set to that double and the others are set to `0`.
 
 This is recommended if you have a Thickness you need to apply to a control, but you need to leave particular sides as 0.
 
@@ -260,7 +258,7 @@ This is a multi-value converter to use with a MultiBinding.
 
 By default, a Rect or its values cannot be used for binding with WPF, so this operates as a workaround. A Rect object is created by inputting 4 doubles representing the X, Y, Width, and Height values respectively.
 
-The X and Y values correspond to the X and Y coordinates of the Rect's top-left corner. A static value of Zero is also provided as part of this converter in case that is needed (for example, to set the top-left corner to (0, 0).
+The X and Y values correspond to the X and Y coordinates of the Rect's top-left corner. A static value of Zero is also provided as part of this converter in case that is needed (for example, to set the top-left corner to `(0, 0)`).
 
 Example:
 
