@@ -36,57 +36,54 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
 
 ## Future
 
-### 2025
-
--   Avalonia support
--   Ribbon control
--   Toolbar control
--   Revamp/polish all existing controls
--   Redesigned ColorScheme (to be called SsuiTheme)
-
 ### First Half 2026
 
--   FileSelect control for Avalonia
--   Improve drag-drop visuals of TabControl
--   New SelectableControl for SelectPanel
--   Multiple TabControl drag-and-drop
--   More editors for PropertyList
--   More color spaces/profiles support
-    -   CMYK, CIELAB
--   SsuiTheme editor dialog
-    -   Use editor in PathfinderJson and PropertyBuilder as basis
--   Touch/keyboard support for ImageColorPicker
-    -   May require yet another rewrite
+- Version 2.0
+    - Revamp/polish all existing controls
+    - Redesigned ColorScheme (to be called SsuiTheme)
 
 ### Second Half 2026
 
--   Ribbon control/tab rearrangment
+- Ribbon control
+- Toolbar control
+- ColorPicker control
+- More premade SsuiThemes (e.g., Office 2010 theme, Visual Studio 2019 theme)
+- TabControl vertical tabs
+
+### 2027
+
+-   Avalonia port of most/all controls
+-   New SelectableControl for SelectPanel
+-   Multiple TabControl drag-and-drop
+-   More editors for PropertyList
+-   SsuiTheme editor dialog
+    -   Use editor in PathfinderJson and PropertyBuilder as basis
+
+### 2028
+
+-   Ribbon control/tab rearrangement
+-   Improve drag-drop visuals of TabControl
 -   Tear off Ribbon groups
 -   XML support for Ribbon/Toolbar
--   Commands library - connect with existing command libraries
-    -   Integrates with Toolbar, Ribbon, Keyboard shortcuts
--   Less dense style / other alternative styles (to fit with Avalonia's Fluent theme, for example)
--   Typography support in FontSelectDialog (might be pushed back)
+-   Typography support in FontSelectDialog
+
+### 2029
+
+-   New major version - 3.0
+    -   Drop .NET Framework support, .NET Standard
+    -   Minimum .NET version: 10.0
 -   DataTable, DataInputDialog (might be pushed back)
     -   Will rely on core bits of PropertyList
     -   Will require a global static list of property editors (rename to data type editors?), rather than a list being stored in a PropertyList instance
+-   JSON support for Ribbon, Toolbar, SsuiTheme, keyboard shortcuts
+-   Generic commands library?
+-   More color spaces/profiles support
+    -   CMYK, CIELAB
 -   Consider breaking library into separate parts?
     -   Non-UI elements in one package (i.e. WildcardMatch, ArithmeticParser)
     -   PropertyList and DataTable in its own package
     -   Ribbon, Toolbar in their own packages
-    -   Commands library in its own package?
-        -   Could have versions that interface with various existing command libraries
 
-### 2027
-
--   New major version
-    -   Drop .NET Framework support, .NET Standard
-    -   Minimum .NET version: 8.0
--   MAUI support
--   Maybe Uno support?
--   Improvements to DataTable?
--   JSON support for Ribbon, Toolbar, SsuiTheme, keyboard shortcuts
-
-### 2028
+### 2030
 
 -   Figure out what I wanna even do after that
