@@ -11,9 +11,19 @@ Note that for right now, there's still more work to be done, but a lot of docume
 - [Button Controls](ButtonControls)
 - [Value Converters](Value-Converters)
 
+## Version 2.0
+
+- [Release](https://github.com/JaykeBird/ssui/releases/tag/2.0)
+- [Full Changelog](2-0-FullChangeList)
+- [Breaking Changes](2-0-BreakingChanges)
+
+For other releases, see [their respective release page](https://github.com/JaykeBird/ssui/releases/) for the changelog and any applicable breaking changes. I made specific pages for version 2.0 due to the lists being so long.
+
 ## Reference
 
-[Library Reference](Reference)
+[Library Reference (1.9.7)](Reference)
+
+Library reference for 2.0 will be coming soon!
 
 ## Development Notes
 
