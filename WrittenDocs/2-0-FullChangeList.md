@@ -1,0 +1,250 @@
+Version 2.0 Full Changelog
+==========================
+
+This was moved to its own page to prevent the release page from being too large. See [the release page for 2.0](https://github.com/JaykeBird/ssui/releases/tag/2.0) for more comments and info on this release.
+
+This is a full list of all the additions and changes made to Solid Shine UI 2.0, in comparison to 1.9.10.
+
+See [Version 2.0 Breaking Changes](2-0-BreakingChanges) for a list of changes that may require adjustments for code that upgrading from using 1.9.10 to using 2.0.
+
+-   New SsuiTheme class, replacement for ColorScheme
+    -   This new class supports brushes rather than just ColorScheme's colors
+        -   Allows for gradients, for example!
+    -   More clear property names, to make it more obvious what each one is for
+        -   Also, a lot more properties for more fine control
+    -   This is also a freezable and animatable object, so binding, freezing, and animating are all supported
+    -   To use in your application, create a SsuiAppTheme and set the SsuiTheme property in your FlatWindow or ThemedWindow objects
+        -   SsuiTheme is an inheritable property, so just setting the theme for the parent ThemedWindow should be all that's needed to apply it to all child controls
+        -   If you use ColorScheme currently, just replace it with a SsuiAppTheme and replace/remove references to ColorScheme and you should be set!
+        -   (There's a constructor to create a SsuiTheme from a ColorScheme, to help with the transition)
+    -   For serialization (such as storing in a settings file), use the ToSerializableObject method to create an object specifically to be used for that
+        -   WPF objects on their own tend to not play well with XML or JSON serialization
+        -   Constructors exist for SsuiTheme and SsuiAppTheme to parse the serializable object
+        -   Powered by a BrushSerializer class that I created
+    -   Includes pre-made SsuiTheme objects, similar to the pre-made ColorScheme methods
+        -   All found in the SsuiThemes static class
+        -   DarkTheme and LightTheme properties for a basic dark theme and light theme (as well as CreateDarkTheme and CreateLightTheme for making one with an accent color)
+        -   High contrast SsuiTheme objects are found here, with better visuals than the ColorScheme counterparts
+        -   A new System SsuiTheme uses system colors (not necessarily the most modern look, but it's something)
+        -   Will add more pre-made themes in future versions
+    -   New ThemedControl, ThemedContentControl, ThemedUserControl, and ThemedWindow base classes make it easier for custom controls to implement and use SsuiTheme for theming
+        -   Either override the OnApplySsuiTheme method or listen for the SsuiThemeApplied event, and use that space for you to apply the brushes you want for your controls
+    -   My controls now have a SsuiTheme property alongside the ColorScheme property
+        -   Since the property is inheritable, you no longer need to set the SsuiTheme for every control; instead, just set it on the parent ThemedWindow/FlatWindow and you're set!
+        -   All controls also now have a UseAccentTheme property, so you can use the accent theme on any control, not just buttons
+        -   The ColorScheme property will likely be removed in version 3.0 (whenever that comes)
+    -   Important note: when you set the SsuiTheme on a ThemedWindow (or ThemedControl/ThemedContentControl), the SsuiTheme will overwrite whatever brushes you set in XAML in that control/window and its children (if the children also take a SsuiTheme, such as the other SSUI controls)
+        -   SsuiTheme was written with the intention that it alone will set the colors and appearance of your program
+            -   Try to lean into this, if possible
+            -   Remember that you can use an accent theme if you need certain things to pop out in a different color
+        -   Three workarounds to keep a set brush for a particular child control:
+            -   Set the child control's ThemeExcludeValue property to include the names of the properties you don't want overwritten by the SsuiTheme; when the theme is applied, these properties won't be changed (this is the easiest and most recommended method)
+            -   Listen to the SsuiThemeChanged event for the particular control, or the parent control/window. In that event handler, reset those brushes back to the values you need
+            -   Set that control's SsuiTheme to null, to cancel the inheriting; you'll then need to set all of the brushes yourself (I recommend using a style if you need to do this with multiple controls)
+        -   If you don't use a ThemedWindow and instead just use my controls in your own windows, then you don't *need* to use SsuiTheme and can treat my controls like any other WPF controls
+            -   (That being said, PropertyList is designed around having a SsuiTheme; if nothing else, set the PropertyList's SsuiTheme to SsuiThemes.SystemTheme and then set your own brushes afterwards)
+-   New control: ParticleEmitter
+    -   Not sure how many people may need this, but since I haven't seen an existing one, I figure I may as well release mine as open source!
+        -   (I have since found an existing one that Microsoft made; it's set up differently, so compare and contrast what you need!)
+    -   Has a number of properties to control how the particles act and appear
+    -   I haven't focused on making it performant, but it should be decently efficient
+    -   To reduce resource usage, I recommend adjusting the numbers for some properties (such as MaxCount, SleepAmount, EmitRate, and UpdateRate)
+-   Completely rewrote existing spinner controls, added more spinner controls
+    -   Created SpinnerBase class to consolidate functionality, and NumericSpinnerBase for usage by the previously-made spinners
+    -   More stable, predictable code (less bugs and quirks!) and better for maintenance
+    -   The spinners are now templated controls, so you can create custom styles and templates for them now!
+    -   Minor breaking change: many properties and some methods are now in SpinnerBase rather than the individual controls, but names and functionality should still be the same
+    -   Added new control: StringSpinner
+        -   Allows selection from a set list of strings (set via XAML, or using C\# with Items.Add or Items.Remove)
+        -   Includes auto-complete behavior when typing in a string
+        -   Inspired by the DomainUpDown control in Windows Forms
+        -   Admittedly, probably has limited use cases (most cases would be better covered by a ComboBox), but I wanted to make it anyway
+    -   Added another new control: TimeSpinner
+        -   Can be used to represent the time of day
+        -   WPF includes a DatePicker out of the box, but didn't have a TimePicker, so this control rectifies that
+        -   You can use Use12HourClock to display values with the AM/PM notation
+        -   Times can be entered in 12-hour clock format, 24-hour clock format, or just a plain number that's converted to hours and minutes (note that the typed-in times will be subject to what the current UI culture is)
+        -   TimeSpinner can actually handle any valid value for TimeSpan, not just the standard 00:00 to 23:59 - just change the MinValue and MaxValue to reflect what you need
+-   Improvements to PropertyList
+    -   Created templated control version of PropertyList
+        -   This control is now actually called PropertyList
+            -   The existing non-templated ExperimentalPropertyList will be removed in a later version
+        -   PropertyList has all the functionality of the old ExperimentalPropertyList, but with these changes:
+            -   Converted most properties over to dependency properties
+            -   Added HasLoadedObject read-only property
+            -   Added various commands via PropertyListCommands static class
+            -   Breaking change: FilterProperties is no longer a publicly-available function. Instead, please use the FilterText property - changing this property will trigger the FilterProperties function internally
+    -   Added CursorEditor
+        -   (this was backported to 1.9.9)
+        -   Select the cursor to use when the mouse is over a control - either a preset one included with .NET/Windows, or load in a cursor from a .cur file or .ani file
+    -   Added TimeSpanEditor
+        -   Uses the new TimeSpinner, can be used to input any value for TimeSpan
+        -   Also supports nullable TimeSpan?, and the .NET 6+ type TimeOnly
+    -   Added DateTimeEditor
+        -   Includes a DatePicker and TimeSpinner to select a date and time value
+        -   Also supports nullable DateTime?, and the .NET 6+ type DateOnly
+    -   Added RectEditor
+        -   For editing Rect objects (i.e. rectangles that are used in drawing or UI)
+        -   Created a RectEditDialog to go along with it
+    -   Created IPropertyEditorHost interface, so that property editors can access certain functions or info without needing to know specifically what the host control is
+    -   Created Strings class that contains a list of all the strings used by the built-in property editors
+        -   Update these strings if you're needing to localize the library into other languages
+        -   Not the most conventional or convenient method, but it's the best I can think of while not forcing the adoption of any particular localization library
+    -   With this, now a large majority of the common types used in WPF and .NET objects are supported by PropertyList - this control is now good to use in a large number of scenarios!
+        -   I'll continue to add editors for other various types in the future as well
+        -   As always, you can also provide your own editors for PropertyList by creating a control and having it implement the IPropertyEditor interface, and then registering your editor with the PropertyList
+-   New helper classes: BrushSerializer and TransformSerializer
+    -   These can be used to convert brushes and WPF transforms into short, serializable and transportable strings (and convert them back again)
+    -   Designed to also be compatible with Avalonia once I make Avalonia versions of these classes
+    -   Easier to do and creates shorter strings than XAML serialization
+    -   One key limitation: BrushSerializer only supports SolidColorBrush, LinearGradientBrush, and RadialGradientBrush
+        -   Trying to support and parse the nearly-limitless possibilities of ImageBrush and DrawingBrush is beyond what I want to do here and now
+-   Improvements to SelectPanel, SelectableUserControl, SelectableCollection
+    -   Renamed ISelectableCollectionSource to ISelectableCollection, added non-generic version
+        -   ISelectableCollection\<T\> takes from ICollection\<T\>, ISelectableCollection takes from IEnumerable
+    -   Renamed SelectableCollection/ISelectableCollection's Select method to SelectItem
+        -   This is to avoid clashing with existing uses of the term Select in .NET, such as Linq's Select method
+        -   (breaking change)
+    -   Changes to SelectPanel
+        -   Fixed/improved SelectPanel handling of ItemsSource property (by using ISelectableCollection)
+        -   SelectPanel now uses IClickSelectableControl, rather than SelectableUserControl for its Items property (this change was backported to 1.9.8)
+        -   Removed various methods marked as obsolete in 1.9 - please use the Items property to access and modify items as needed
+        -   Updated MultiSelect property to support ItemsSource
+        -   Changed ItemsAdded, ItemsRemoved, and SelectionChanged events to use the RoutedSelectionChangedEventHandler (breaking change)
+    -   Improvements to SelectableUserControl
+        -   Changed some properties over to dependency properties, and events over to routed events
+        -   Added SelectOnClick property to better control selecting the control
+        -   Changed SelectionChanged event to IsSelectedChanged (to match FlatButton) (backported to 1.9.7)
+        -   Added BaseForeground to use alongside BaseBackground
+            -   I'm not particularly happy about having either of these brushes, but it's a workaround for how user controls are set up in WPF
+        -   Added HighlightForeground and SelectedForeground brushes to change foreground while the control is highlighted or selected
+        -   Provided virtual Highlight and Unhighlight methods, and Highlighting property for usage in controls that inherit from this
+        -   Cleaned up code
+    -   Improvements to SelectableItem
+        -   More consistent visuals, cleaned up code
+        -   Renamed MatchCheckboxValueToSelect to just SelectOnCheck; shorter and clearer name
+-   More work with colors
+    -   Added more helper methods in ColorsHelper, to get the name of a color in the X11 table, and list out the entire X11 table
+    -   Added support for converting RGB colors to/from the HSL color space
+        -   Fairly similar to HSV, but also fairly different
+        -   Based upon the HslColor code present in ControlzEx
+    -   Added support for converting colors to/from the ARGB object that is used by GDI+
+    -   Added a few extra static colors in ColorsHelper that I use in my controls
+-   Major rewrite/improvements to CheckBox control
+    -   Changed how visuals are done
+        -   Added HighlightBrush, BackgroundHighlightBrush properties
+        -   Improve how CheckBox appears when using a high-contrast ColorScheme or SsuiTheme
+        -   Check and background will now light up a bit while mouse is hovering over it
+            -   (felt that the border changing wasn't enough visual feedback)
+    -   Added BoxPlacement property to change where the actual checkbox is rendered within the control
+        -   Use Top or Bottom to put the checkbox above or below the content, or Right to put the checkbox on the opposite side than normal
+        -   Use Hidden to hide the actual checkbox itself completely (only your content is shown; users can still click on it to check or uncheck the box, they just won't see it)
+    -   Other smaller improvements to how the control is rendered and handled - makes for easier code to manage in the future!
+-   Changes to FlatWindow and ChromeButtons
+    -   Renamed many brushes in FlatWindow, and added CaptionAreaBackground
+        -   The new brush names should make a lot more sense on first glance
+        -   When upgrading, you'll probably need to update your code to use the new brush names
+        -   In 1.9.10, I did write extra notes in the XML comments for the ones that will be renamed
+        -   (breaking change)
+    -   FlatWindow now uses Control's Background, BorderBrush, or BorderThickness properties, rather than defining its own
+        -   The functionality is still the same, this will primarily just help with certain binding/advanced WPF scenarios
+    -   Changing the FlatWindow's ResizeMode property or using the DisableMaximizeButton or DisableMinimizeButton methods now automatically update the CaptionDisplayType property
+        -   Generally, this is a good thing as the displayed caption buttons now match what is expected, but watch out in case you relied upon the methods/properties previously not doing this
+    -   FlatWindow now displays the window's icon by default in the top-left corner (change ShowIcon to false to hide it)
+    -   Changed the default for CaptionButtonPadding to 15,7,15,7
+        -   Changed to properly fit Windows 10/11's style
+        -   The previous default was 9,7,9,7 in case you need to change it back
+    -   The CaptionType enum is now moved out into the namespace, rather than being tucked under ChromeButtons (i.e., SolidShineUi.CaptionType, rather than SolidShineUi.ChromeButtons.CaptionType)
+    -   ChromeButtons's "MarginButton" was renamed to "ButtonMargin", a more conventional naming
+    -   ChromeButtons's "SelectionBrush" was renamed to "ClickBrush", to match the rest of the library
+-   Improvements to TabControl
+    -   TabControl now uses an ITabDisplayItem interface internally, so that those who want their own template for TabControl can now use their own controls for rendering how tabs look on the tab bar (as long as it inherits that interface)
+        -   The default template uses the built-in TabDisplayItem in the Utils namespace, it's recommended to stick with this unless you have a custom visual style that you need
+    -   Improvements to performance and code quality, and cleaned up various little parts
+    -   Removed code marked as obsolete in 1.9.9/1.9.10
+    -   Vertical tab support is coming for a future version
+-   RelativePositionSelect rewritten, renamed to PositionSelect
+    -   Rewritten now as a templated control and moved to the main namespace
+    -   Just makes it easier for me and prevents some weirdness that you can do with UserControls (partly the same reason why I changed FileSelect back in 1.9)
+    -   Renamed control to reflect the potentially wider use case it may have
+        -   Granted, this is still probably a pretty niche control
+    -   SelectedWidth and SelectedHeight properties were renamed to SelectedX and SelectedY, and changed to dependency properties
+    -   SelectedPoint is also now a dependency property, and SelectedPositionChanged is a routed event
+    -   The selected values will be in between 0.0 and 1.0, use PointMultiplierConverter or MultiplierConverter to have a larger range
+    -   KeyMoveStep was renamed to just Step
+    -   No major changes to TwoPositionsSelect, I have other plans in the future for this
+    -   Existing RelativePositionSelect control will be removed in version 2.1
+-   New control: ContentControlWithMenu
+    -   Basically designed to look and act like a ContentControl, but with a menu displayed alongside it
+    -   Like a few other controls I made, this one was built specifically for a problem I had, but maybe it'll help you too!
+    -   Set menu items in the Items property to have them appear next to the content
+    -   Use the MenuPlacement property to set which side of the control to place the menu on
+    -   Used internally for the BrushEditor in PropertyList, and will also be used for a few things in future versions
+-   Improvements to FlatButton, MenuButton, SplitButton
+    -   Added HighlightForeground and SelectedForeground properties to change the foreground while the buttons are highlighted or selected
+    -   Added MenuPlacementTarget property to MenuButton
+    -   Added MenuChanged, MenuOpening, and MenuOpened events to MenuButton and SplitButton (backported to 1.9.9)
+    -   UseAccentColors in FlatButton, MenuButton, and SplitButton is marked as obsolete
+        -   Switch to using UseAccentTheme instead
+    -   HighlightOnKeyboardFocus is staying false by default
+        -   Didn't like the look of it across the whole interface, so I decided to revert changing the default value
+-   WPF value converters
+    -   All have been moved into the Converters namespace/folder
+        -   Just helps keep them all organized
+        -   If you use any of my converters (such as ColorToBrushConverter), just update the namespace you use
+    -   All of the converters that I created for 2.0, I ended up backporting to 1.9.8 and 1.9.10
+        -   MultiplierConverter, ThicknessMultiplierConverter, CornerRadiusMultiplierConverter, and PointMultiplierConverter allow you to multiply values
+            -   So, having a Thickness of 1,2,1,3 and using this converter with the parameter "2", you'll end up with 2,4,2,6
+            -   Fairly flexible with the data types you can put in: strings will be parsed, numbers will be converted to doubles or will create uniform Thickness, CornerRadius, Point objects
+            -   Backported to 1.9.10
+        -   PartialThicknessConverter and PartialCornerRadiusConverter
+            -   Use this to select which edges or corners of an element to apply a uniform Thickness or CornerRadius value onto
+            -   Pass in the Thickness or CornerRadius as the value, and pass a filter value as the converter parameter (which can be a string of a comma-separated list of edges/corners)
+            -   A double can also be passed in to create a uniform Thickness or CornerRadius, or any IConvertible object that can be changed into a double (new to 2.0)
+            -   Use PartialValueHelper to assist with getting the filter values, or performing this conversion outside of a XAML converter context
+            -   Used with SplitButton and a few other places internally
+            -   Backported to 1.9.8, with new improvements in 2.0
+-   Other stuff
+    -   New ColorSwatchButton control
+        -   Good for showing a color and clicking on a color… mainly built to be used with ColorPickerDialog
+        -   You probably won't find much usage for it, but who knows lol
+    -   Added UseTitleBarThemeBrush property to Menu to control how you want the menu's background to appear (set to true by default to preserve behavior from 1.x)
+    -   Changes to MessageDialog
+        -   Removed the marked-as-obsolete ShowDialog overload, but did create a new one that's simpler and meant for OK-button messages
+        -   Changed a number of properties to be dependency properties
+        -   Renamed some properties and parameter names, such as changing "extraButton" to "choiceButton", or "customOkButtonText" to just "okButtonText"
+    -   Improvements to FileSelect
+        -   Added FileMustExist property to disable file-checking
+            -   Useful if you're using this control to create new files
+        -   Changed more properties to dependency properties
+        -   Cleaned up code, improved performance
+    -   Cleaned up and improved the code for LinkTextBlock
+        -   It no longer uses its own special IsEnabled property, and instead just uses the standard TextBlock one
+        -   Text decorations will no longer be removed or changed at all while UnderlineOnHover is set to false
+        -   Backported to 1.9.10
+    -   RectEdit control is fully done and ready to use
+        -   As you can tell by the name, this control is meant to be used for editing Rect values
+        -   I primarily use it for the RectEditDialog, but you may have other uses for it elsewhere
+        -   Has a number of properties to control its visuals and behavior
+    -   Another new helper control: ForeBorder
+        -   In the Utils namespace
+        -   Just a plain ol' WPF Border, but it has a Foreground property
+        -   Allows me to control foreground inheritance in certain situations in my control templates
+    -   Added TemplateButton helper control and ISsuiButton interface
+        -   Has all of the functionality of a FlatButton and FlatRepeatButton
+        -   Used internally in control templates to better control the appearance/usage of buttons in larger controls
+        -   ISsuiButton interface allows control templates to support either a TemplateButton or FlatButton
+    -   Moved a lot of delegate methods up to the main namespace, rather than being within various classes
+        -   (provide example)
+    -   ArithmeticParser's Evaluate method has a new argument for providing a IFormatProvider, for usage in various cultures
+    -   A lot of cleaning up code and small improvements across the whole library
+        -   Explicitly set and noted the culture used in various parts of the library
+        -   A lot of rearranging and tidying, so that I come into 2.0 with a pretty fresh start
+-   .NET Version support
+    -   Dropped support for .NET Core 3.1, .NET Framework 4 and 4.5
+    -   Support for .NET 5 will also be dropped in a future version. Probably in version 2.1
+        -   .NET 5 is already way out of support (since May 2022), and its lack of support for DateOnly and TimeOnly makes certain aspects of the code hard to read/manage
+    -   The 2.x releases (in other words, everything up until 3.0) will be the last to support .NET Framework and anything below .NET 10
+        -   It's not been hard to continue supporting .NET Framework, since the work to set up that support was put in years ago... but if I want to really modernize my code in Solid Shine UI 3.0, support for these older frameworks will have to go
+        -   .NET 10 will be the new minimum version at that time (although I could later change this to .NET 12)
+        -   There will be a decent bit of time before 3.0 comes (I mean, you saw how long building 2.0 took!), but wanted to get the warning out as soon as I can

@@ -1,0 +1,109 @@
+Version 2.0 Breaking Changes
+============================
+
+This is a bulleted list of breaking changes when upgrading from  1.9.x to version 2.0.
+
+(Some breaking changes were actually backported to 1.9.8, so if you had already adjusted and fixed some things with 1.9.8, then that will make some aspects of upgrading to 2.0 easier.)
+
+-   ISelectableCollectionSource was renamed to ISelectableCollection
+    -   Also now inherits from IEnumerable, so any objects that inherit from ISelectableCollection should also be a collection
+-   Changes to SelectPanel
+    -   Removed convenience methods in SelectPanel that were marked "Obsolete", such as "AddItem", "RemoveItems", "Clear", and "GetItemsOfType"
+        -   Please instead access the items and functions you need via the "Items" property
+        -   This also includes the internal field use_lbrdr
+        -   Note that "RemoveSelectedItems" is still present
+    -   Changed SelectPanel's ItemsAdded, ItemsRemoved, and SelectionChanged events to use RoutedSelectionChangedEventHandler
+    -   Breaking change from 1.9.7 and earlier: 
+        -   SelectPanel's ItemsSource and Items properties now reference IClickSelectableControl, rather than SelectableUserControl. SelectableUserControl itself inherits this interface, but if you have code that interacts with SelectPanel, you may need to adjust it at places where it's now expecting IClickSelectableControl
+        -   (this change was backported to 1.9.8)
+-   Changes to SelectableUserControl
+    -   Click and RightClick are now routed events. Existing implementations of SelectableUserControl will need to adjust to this new usage (primarily by changing EventArgs to RoutedEventArgs).
+    -   Changed "SelectionChanged" event to "IsSelectedChanged"
+    -   Added an "DisableSelecting" option to SelectionChangeTrigger enum
+    -   Added a new "BaseForeground" property that is utilized in some cases where Foreground was before
+        -    (there are also new brushes that have been added, see the full changelog for more details)
+-   Changes to SelectableItem
+    -   MatchCheckboxValueToSelect property was renamed to SelectOnCheck
+        -   Much shorter and easier to remember name
+-   Changes to MessageDialog
+    -   MessageDialogImageConverter now uses the SolidShineUi.Utils.IconVariation enum, rather than an internal enum like before
+        -   Just change the enum type and you should be good to go - the values are identical
+    -   The obsolete ShowDialog method from MessageDialog was removed - now only the intended ones remain
+    -   Certain property or parameter names were changed
+        -   "ExtraButton1", "ExtraButton2", and "ExtraButton3" are now instead called "ChoiceButton1", "ChoiceButton2", "ChoiceButton3"
+        -   The "customOkButtonText", "customCancelButtonText", and "customDiscardButtonText" parameters are now just called "okButtonText", "cancelButtonText", and "discardButtonText"
+    -   The "defaultButton" parameter is renamed to "defaultResult", and now functions
+        -   This will tell the message dialog which button to focus when it is opened
+        -   (and so if the user presses the Space or Enter key, this button will be pressed)
+-   Changes to PropertyList
+    -   ExperimentalPropertyList is not supported, please start using the PropertyList control
+        -   PropertyList is a templated control now, versus the ExperimentalPropertyList which was a UserControl
+        -   Most properties are now dependency properties
+        -   There may be some changes to the internals of how the control works, in case you were relying upon that for some reason
+    -   The function "FilterProperties" is no longer available. Instead, please update the "FilterText" property, which will trigger the function internally
+    -   The IPropertyEditor interface has changed
+        -   Only noteworthy if you made your own property editor controls for PropertyList
+        -   ColorScheme property was removed, replaced with ApplySsuiTheme method
+        -   ParentPropertyList property was removed, replaced with SetHostControl method
+        -   Just didn't want to have set-only properties; now these are methods
+-   RelativePositionSelect rewritten, renamed to PositionSelect
+    -   Rewritten now as a templated control and moved to the main namespace
+    -   The changes below pertain to PositionSelect, if you're transitioning to it from RelativePositionSelect:
+        -   SelectedWidth and SelectedHeight properties were renamed to SelectedX and SelectedY, and changed to dependency properties
+        -   SelectedPoint is also now a dependency property, and SelectedPositionChanged is a routed event
+        -   KeyMoveStep was renamed to just Step
+-   Changes to FlatWindow
+    -   Changing the ResizeMode property or using the DisableMaximizeButton or DisableMinimizeButton methods now automatically update the CaptionDisplayType property
+        -   Generally, this is a good thing as the displayed caption buttons now match what is expected, but this is technically a breaking change and can throw off people who relied upon the old behavior
+    -   ShowIcon is now "true" by default
+    -   The default value for CaptionButonPadding is now 15,7,15,7
+        -   This fits in more with the Windows 10/11 appearance
+    -   Some incorrect or poorly descriptive property names were changed
+        -   SelectionBrush renamed to CaptionButtonsClickBrush
+        -   HighlightBrush renamed to CaptionButtonsHighlightBrush
+        -   CaptionButtonsBrush renamed to CaptionButtonsForeground
+        -   CaptionTextBrush renamed to TitleBarForeground
+        -   InactiveTextBrush renamed to InactiveForeground
+        -   Background renamed to TitleBarBackground
+        -   (new Background property is now present, will set the background for the full window, but TitleBarBackground and ContentBackground are laid on top of it)
+-   Changes to ChromeButtons
+    -   Moved CaptionType out of CaptionButtons, now it is its own top-level enum
+    -   Rename "MarginButton" to "ButtonMargin" (more conventional naming)
+    -   Rename "SelectionBrush" to "ClickBrush" (matches with the rest of the library)
+-   Obsolete ApplyColorScheme(HighContrastOption) methods have been removed
+    -   instead, the main ApplyColorScheme method should be used, and you can use ColorScheme.GetHighContrastScheme static method to get the high contrast theme
+-   Changes to event handler delegates/args classes
+    -   Created new RoutedSelectionChangedEventHandler to use in place of using WPF's SelectionChangedEventHandler, as it was causing confusion in my code - see breaking change above with SelectPanel
+    -   Most event handler delegates were moved out into the namespace, rather than being contained within classes
+        -   I genuinely did not know this was a thing I could do!
+    -   Removed ItemAddingEventArgs and ItemRemovingEventArgs, replaced with CancelableItemEventArgs
+        -   Just removed a bit of redundant code
+    -   Changed LimitableStringCollection's ItemAdding event to use CancelableItemEventArgs\<string\>, rather than a dedicated ItemAddingStringEventArgs
+        -   This was extra code that I didn't really need, since they're both identical in functionality
+-   Spinners (LongSpinner, IntegerSpinner, DoubleSpinner)
+    -   All spinners (LongSpinner, IntegerSpinner, DoubleSpinner) are now based upon SpinnerBase
+    -   Various properties are now defined in SpinnerBase (such as RepeatDelay and ShowArrows)
+    -   Various property changed routed events are now changed to use RoutedPropertyChangedEventArgs
+    -   RepeatDelay property was changed to int (since DispatcherTimer uses integers) - this is still in milliseconds, so an integral value of milliseconds is probably a fine enough level of detail
+    -   DoubleSpinner's Step property is now 1 by default, and Decimals property is now 15 by default
+        -   This just helps with ease of use and expected behavior out of the box
+-   Changed KeyboardShortcutsIo.WriteToFile to be KeyboardShortcutsIo.WriteToFileAsync (breaking change from 1.9.8 and earlier)
+    -   Properly telegraphs that this is an async method
+    -   Added a non-async WriteToFile method as well
+    -   (backported to 1.9.9)
+-   Many controls had defined their own versions of Control's properties, and now I instead use that
+    -   For example, FileSelect and FlatButton had its own BorderBrush and BorderThickness properties, hiding the Control properties with the same name
+    -   This made some things harder in advanced WPF scenarios, or straight up broke some things
+    -   For many situations, there is no practical difference and may not require any changes or work
+-   SplitButton now adds itself as owner of various FlatButton dependency properties
+    -   Again, this is for more advanced WPF scenarios with binding
+    -   For many situations, there is no practical difference and may not require any changes or work
+-   Small changes to how brushes work for CheckBox
+    -   Generally, the experience should still be the same, but there may be some minor differences to account for if you set your own brushes or made your own style
+-   Removed IsVisible property from TabItem
+-   Removed StreamExtensions file
+-   Various methods/code that handles string parsing or outputting now explicitly use CurrentCulture
+    -   This can be changed in certain situations via using a method overload that takes an IFormatProvider
+    -   For example, ArithmeticParser's Evaluate now has an IFormatProvider argument
+-   The WindowChromeWrapper code from 1.9.x was removed
+    -   This was only needed to support .NET Framework 4, which SSUI 2.0 and later does not support
