@@ -7,23 +7,26 @@ This is a bulleted list of breaking changes when upgrading from  1.9.x to versio
 
 -   ISelectableCollectionSource was renamed to ISelectableCollection
     -   Also now inherits from IEnumerable, so any objects that inherit from ISelectableCollection should also be a collection
+-   SelectableCollection and ISelectableCollection's `Select` method was renamed to `SelectItem`
+    -   Prevents clashing with existing usages of `Select` in .NET, such as the Linq's Select method
 -   Changes to SelectPanel
-    -   Removed convenience methods in SelectPanel that were marked "Obsolete", such as "AddItem", "RemoveItems", "Clear", and "GetItemsOfType"
+    -   Removed convenience methods in SelectPanel that were marked "Obsolete", such as `AddItem`, `RemoveItems`, `Clear`, `Select`, and `GetItemsOfType`
         -   Please instead access the items and functions you need via the "Items" property
+            -    For example, `Items.Add`, `Items.Remove`, `Items.Clear`, `Items.SelectItem`
         -   This also includes the internal field use_lbrdr
-        -   Note that "RemoveSelectedItems" is still present
-    -   Changed SelectPanel's ItemsAdded, ItemsRemoved, and SelectionChanged events to use RoutedSelectionChangedEventHandler
+        -   Note that `RemoveSelectedItems` is still present
+    -   Changed SelectPanel's ItemsAdded, ItemsRemoved, and SelectionChanged events to use `RoutedSelectionChangedEventHandler`
     -   Breaking change from 1.9.7 and earlier: 
         -   SelectPanel's ItemsSource and Items properties now reference IClickSelectableControl, rather than SelectableUserControl. SelectableUserControl itself inherits this interface, but if you have code that interacts with SelectPanel, you may need to adjust it at places where it's now expecting IClickSelectableControl
         -   (this change was backported to 1.9.8)
 -   Changes to SelectableUserControl
     -   Click and RightClick are now routed events. Existing implementations of SelectableUserControl will need to adjust to this new usage (primarily by changing EventArgs to RoutedEventArgs).
-    -   Changed "SelectionChanged" event to "IsSelectedChanged"
+    -   Changed `SelectionChanged` event to `IsSelectedChanged`
     -   Added an "DisableSelecting" option to SelectionChangeTrigger enum
     -   Added a new "BaseForeground" property that is utilized in some cases where Foreground was before
         -    (there are also new brushes that have been added, see the full changelog for more details)
 -   Changes to SelectableItem
-    -   MatchCheckboxValueToSelect property was renamed to SelectOnCheck
+    -   `MatchCheckboxValueToSelect` property was renamed to `SelectOnCheck`
         -   Much shorter and easier to remember name
 -   Changes to MessageDialog
     -   MessageDialogImageConverter now uses the SolidShineUi.Utils.IconVariation enum, rather than an internal enum like before
@@ -59,23 +62,26 @@ This is a bulleted list of breaking changes when upgrading from  1.9.x to versio
     -   The default value for CaptionButonPadding is now 15,7,15,7
         -   This fits in more with the Windows 10/11 appearance
     -   Some incorrect or poorly descriptive property names were changed
-        -   SelectionBrush renamed to CaptionButtonsClickBrush
-        -   HighlightBrush renamed to CaptionButtonsHighlightBrush
-        -   CaptionButtonsBrush renamed to CaptionButtonsForeground
-        -   CaptionTextBrush renamed to TitleBarForeground
-        -   InactiveTextBrush renamed to InactiveForeground
-        -   Background renamed to TitleBarBackground
-        -   (new Background property is now present, will set the background for the full window, but TitleBarBackground and ContentBackground are laid on top of it)
+        -   `SelectionBrush` renamed to `CaptionButtonsClickBrush`
+        -   `HighlightBrush` renamed to `CaptionButtonsHighlightBrush`
+        -   `CaptionButtonsBrush` renamed to `CaptionButtonsForeground`
+        -   `CaptionTextBrush` renamed to `TitleBarForeground`
+        -   `InactiveTextBrush` renamed to `InactiveForeground`
+        -   `Background` renamed to `TitleBarBackground`
+        -   (new Background property will now set the background for the full window, with `TitleBarBackground` and `ContentBackground` laid on top of it)
 -   Changes to ChromeButtons
     -   Moved CaptionType out of CaptionButtons, now it is its own top-level enum
-    -   Rename "MarginButton" to "ButtonMargin" (more conventional naming)
-    -   Rename "SelectionBrush" to "ClickBrush" (matches with the rest of the library)
--   Obsolete ApplyColorScheme(HighContrastOption) methods have been removed
-    -   instead, the main ApplyColorScheme method should be used, and you can use ColorScheme.GetHighContrastScheme static method to get the high contrast theme
+    -   Rename `MarginButton` to `ButtonMargin` (more conventional naming)
+    -   Rename `SelectionBrush` to `ClickBrush` (matches with the rest of the library)
+-   Obsolete `ApplyColorScheme(HighContrastOption)` methods have been removed
+    -   instead, the main ApplyColorScheme method should be used, and you can use `ColorScheme.GetHighContrastScheme` static method to get the high contrast theme
 -   Changes to event handler delegates/args classes
-    -   Created new RoutedSelectionChangedEventHandler to use in place of using WPF's SelectionChangedEventHandler, as it was causing confusion in my code - see breaking change above with SelectPanel
+    -   Created new `RoutedSelectionChangedEventHandler` to use in place of using WPF's SelectionChangedEventHandler, as it was causing confusion in my code - see breaking change above with SelectPanel
     -   Most event handler delegates were moved out into the namespace, rather than being contained within classes
         -   I genuinely did not know this was a thing I could do!
+        -   For example, moving `KeyRegistry.KeyboardShortcutEventHandler` out of KeyRegistry, and now it's just `KeyboardShortcutEventHandler`
+        -   Or moving `PropertyValueChangedEventHandler` out of the PropertyList controls, or `TabItemClosingEventHandler` out of the TabControl control
+        -   see commit [48b0b832c08f7530131ac3f41a4bf5082c577b14](https://github.com/JaykeBird/ssui/commit/48b0b832c08f7530131ac3f41a4bf5082c577b14) for most (but not all) of these changes
     -   Removed ItemAddingEventArgs and ItemRemovingEventArgs, replaced with CancelableItemEventArgs
         -   Just removed a bit of redundant code
     -   Changed LimitableStringCollection's ItemAdding event to use CancelableItemEventArgs\<string\>, rather than a dedicated ItemAddingStringEventArgs
