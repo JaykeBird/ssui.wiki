@@ -235,7 +235,9 @@ See [Version 2.0 Breaking Changes](2-0-BreakingChanges) for a list of changes th
         -   Used internally in control templates to better control the appearance/usage of buttons in larger controls
         -   ISsuiButton interface allows control templates to support either a TemplateButton or FlatButton
     -   Moved a lot of delegate methods up to the main namespace, rather than being within various classes
-        -   (provide example)
+        -   For example, moving `KeyRegistry.KeyboardShortcutEventHandler` out of KeyRegistry, and now it's just `KeyboardShortcutEventHandler`
+        -   Or moving `PropertyValueChangedEventHandler` out of the PropertyList controls, or `TabItemClosingEventHandler` out of the TabControl control
+        -   see commit 48b0b832c08f7530131ac3f41a4bf5082c577b14 for more details
     -   ArithmeticParser's Evaluate method has a new argument for providing a IFormatProvider, for usage in various cultures
     -   A lot of cleaning up code and small improvements across the whole library
         -   Explicitly set and noted the culture used in various parts of the library
