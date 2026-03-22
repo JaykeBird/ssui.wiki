@@ -9,6 +9,7 @@ Note that for right now, there's still more work to be done, but a lot of docume
 - [Using the PropertyList control](UsingPropertyList)
 - [Using the StringInputDialog](UsingStringInputDialog)
 - [Button Controls](ButtonControls)
+- [SsuiTheme and Themed Controls](UsingSsuiTheme)
 - [Value Converters](Value-Converters)
 
 ## Version 2.0
