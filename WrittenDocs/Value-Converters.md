@@ -15,6 +15,7 @@ To describe the converters added in this library, here's a basic list/table, and
 | ColorToBrushConverter           | Creates a SolidColorBrush based upon a Color object.                                                  |
 | CornerRadiusModifierConverter   | Adds two CornerRadius values together, or adds a uniform double to all corners.                       |
 | DebugOutputValueConverter       | Does not actually do any converting; instead, the passed through value is printed out to the console. |
+| DelimitedStringToListConverter  | Converts a string with comma-separated values (or other delimiter) to a list of strings.              |
 | DoubleStringConverter           | Converts a double to a string, rounding the output to a set max number of digits.                     |
 | FilePathToIconConverter         | Provides an icon BitmapSource for a file if a file path is passed in.                                 |
 | FilePathToNameConverter         | Provides just the name portion for a file if a file path is passed in.                                |
@@ -65,6 +66,24 @@ Printing out is done by using Debug.WriteLine, which should then appear in your 
 If a parameter is provided and that parameter is an IValueConverter, that converter is then called and its Convert or ConvertBack function is run after the inputted value is printed out. This allows you to still perform an actual conversion if needed, although in this case you won't be able to provide a parameter to this converter.
 
 If a parameter is provided and that parameter is a string, that string value is prepended to the printed out value - this can be helpful to identify the particular property if you're using this converter in multiple places. If there is a parameter that is any other type, that parameter's ToString method is called and it is then treated as a string as described here.
+
+## DelimitedStringToListConverter
+
+*   **Valid input types:** string
+*   **Output type:** List<string>
+*   **Valid parameter types:** char, string, or none (no parameter needed)
+*   **Supports convert back:** Yes
+
+> [!WARNING] 
+> This converter was added in SolidShineUi 2.0.2. This is not present in earlier versions of the library.
+
+This converter can take a string of comma-separated values (such as `apple,banana,orange`) and convert it into a List (`["apple", "banana", "orange"]`). This includes supporting quotes for values that contain a comma (such as `apple,"orange, mandarin",banana`). (If a value is in quotes and needs a quotation mark inside it, use double quotes to escape. E.g., `"orange, mandarin (""mandarin"")",apple` changes to `["orange, mandarin (\"mandarin\")", "apple"]`.)
+
+This is handled using the CsvLineHelper class that was added in SolidShineUi 2.0.2. Conversion is done with the `CsvLineToArray` function, and converting back is done with the `ArrayToCsvLine` function.
+
+The delimiter between values is a comma (`,`) by default, but can be changed if a parameter is passed in with a different delimiter character. For example, passing in `';'` as the parameter allows the string `apple;banana;orange` to be parsed as values. If the parameter passed in is a string, then the first character of that string is used as the delimiter.
+
+If the input value is an empty or null string, then the conversion fails.
 
 ## DoubleStringConverter
 
@@ -136,9 +155,9 @@ Corresponding strings and values:
 *   **Valid parameter types:** No parameter needed
 *   **Supports convert back:** Yes
 
-This is a simple converter that will take an integer value, and return the FontWeight by using the method [FontWeight.FromOpenTypeWeight](https://learn.microsoft.com/en-us/dotnet/api/system.windows.fontweight.fromopentypeweight). Use the table above in the FontWeightStringConverter for some common values.
+This is a simple converter that will take an integer value, and return the FontWeight by using the method [FontWeight.FromOpenTypeWeight](https://learn.microsoft.com/en-us/dotnet/api/system.windows.fontweight.fromopentypeweight). Use the table above for FontWeightStringConverter for some common values. The inputted values should be between (or including) 1 and 999.
 
-Most fonts will only support some of the above common values (typically "Normal" and "Bold", and occasionally "Light" and "Black"), and any other numbers will simply be interpreted as one of the supported values. However, some newer fonts do support all valid OpenType weight values, and scale the weights/thicknesses of their letters accordingly.
+Most fonts will only support some of the common values (typically "Normal" and "Bold", and occasionally "Light" and "Black"), and any other numbers will simply be interpreted as one of the values the font does support. However, some newer fonts do support all valid OpenType weight values, and scale the weights/thicknesses of their letters accordingly.
 
 ## IconSizeConverter
 
@@ -175,9 +194,9 @@ Converting back is supported by dividing the value by the parameter value rather
 
 This converter is pretty straightforward based upon the name: it will multiply all values of a Thickness by the value specified in the parameter. So if the parameter is set to `4`, a Thickness of `(2, 2, 2, 2)` will return `(8, 8, 8, 8)`, and a Thickness of `(3, 1, 4, 2)` will return `(12, 4, 16, 8)`.
 
-If the inputted value is a double, then a uniform Thickness will be created and multiplied (e.g., the value `2` will create a Thickness of `(2, 2, 2, 2)`). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform Thickness created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a Thickness if needed, and the parameter can be set to `1` to not multiply it.
+If the inputted value is a double, then a uniform Thickness will be created and multiplied (e.g., the value `2` will create a Thickness of `(2, 2, 2, 2)`, which will then be multiplied). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform Thickness created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a Thickness if needed, and the parameter can be set to `1` to not multiply it.
 
-If the parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If neither the input or the parameter can be parsed or converted, then the conversion fails.
+If the parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If either the input or the parameter cannot be parsed or converted, then the conversion fails.
 
 Converting back is supported by dividing the values by the parameter value rather than multiplying.
 
@@ -190,9 +209,9 @@ Converting back is supported by dividing the values by the parameter value rathe
 
 This converter is pretty straightforward based upon the name: it will multiply all values of a CornerRadius by the value specified in the parameter. So if the parameter is set to `4`, a CornerRadius of `(2, 2, 2, 2)` will return `(8, 8, 8, 8)`, and a CornerRadius of `(3, 1, 4, 2)` will return `(12, 4, 16, 8)`.
 
-If the inputted value is a double, then a uniform CornerRadius will be created and multiplied (e.g., the value `2` will create a CornerRadius of `(2, 2, 2, 2)`). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform CornerRadius created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a CornerRadius if needed, and the parameter can be set to `1` to not multiply it.
+If the inputted value is a double, then a uniform CornerRadius will be created and multiplied (e.g., the value `2` will create a CornerRadius of `(2, 2, 2, 2)`, wwhich will then be multiplied). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform CornerRadius created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a CornerRadius if needed, and the parameter can be set to `1` to not multiply it.
 
-If the parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If neither the input or the parameter can be parsed or converted, then the conversion fails.
+If the parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If either the input or the parameter cannot be parsed or converted, then the conversion fails.
 
 Converting back is supported by dividing the values by the parameter value rather than multiplying.
 
@@ -205,9 +224,9 @@ Converting back is supported by dividing the values by the parameter value rathe
 
 This converter is pretty straightforward based upon the name: it will multiply all values of a Point by the value specified in the parameter. So if the parameter is set to `4`, a Point of `(2, 2)` will return `(8, 8)`, and a Point of `(3, 4)` will return `(12, 16)`.
 
-If the inputted value is a double, then a uniform Point will be created and multiplied (e.g., the value `2` will create a Point of `(2, 2)`). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform Point created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a Point if needed, and the parameter can be set to `1` to not multiply it.
+If the inputted value is a double, then a uniform Point will be created and multiplied (e.g., the value `2` will create a Point of `(2, 2)`, which will then be multiplied). If the inputted value is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double and then a uniform Point created. Thus, this converter also has the functionality of being able to provide parsing or converting values into a Point if needed, and the parameter can be set to `1` to not multiply it.
 
-If the parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If neither the input or the parameter can be parsed or converted, then the conversion fails.
+If the parameter is a string or an IConvertible object, it will be attempted to be parsed as or converted to a double. If either the input or the parameter cannot be parsed or converted, then the conversion fails.
 
 Converting back is supported by dividing the values by the parameter value rather than multiplying.
 
