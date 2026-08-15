@@ -33,29 +33,28 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
   - Further work on PropertyGrid
   - .NET 7.0 support
   - Bulk of online documentation set up
+- Version 2.0
+  - Revamp/polish all existing controls
+  - Redesigned ColorScheme (to be called SsuiTheme)
+  - New TimeSpinner, StringSpinner, ParticleEmitter controls
 
 ## Future
 
-### First Half 2026
-
-- Version 2.0
-    - Revamp/polish all existing controls
-    - Redesigned ColorScheme (to be called SsuiTheme)
-
-### Second Half 2026
+### First Half 2027
 
 - Ribbon control
 - Toolbar control
 - ColorPicker control
 - More premade SsuiThemes (e.g., Office 2010 theme, Visual Studio 2019 theme)
 - TabControl vertical tabs
+- Preview of Avalonia port?
 
-### 2027
+### Later 2027
 
--   Avalonia port of most/all controls
--   New SelectableControl for SelectPanel
--   Multiple TabControl drag-and-drop
--   More editors for PropertyList
+-   Avalonia port of most controls
+-   New SelectableControl for SelectPanel?
+-   Multiple TabControl drag-and-drop (named groups)
+-   More editors for PropertyList (Pen, Matrix, ImageSource)
 -   SsuiTheme editor dialog
     -   Use editor in PathfinderJson and PropertyBuilder as basis
 
@@ -66,18 +65,19 @@ This file will be edited as I make adjustments and changes. Nothing here is set 
 -   Tear off Ribbon groups
 -   XML support for Ribbon/Toolbar
 -   Typography support in FontSelectDialog
+-   Finish Avalonia port of controls
 
 ### 2029
 
 -   New major version - 3.0
     -   Drop .NET Framework support, .NET Standard
-    -   Minimum .NET version: 10.0
+    -   Minimum .NET version: 10.0 or 12.0
 -   DataTable, DataInputDialog (might be pushed back)
     -   Will rely on core bits of PropertyList
     -   Will require a global static list of property editors (rename to data type editors?), rather than a list being stored in a PropertyList instance
 -   JSON support for Ribbon, Toolbar, SsuiTheme, keyboard shortcuts
 -   Generic commands library?
--   More color spaces/profiles support
+-   More color spaces/profiles support?
     -   CMYK, CIELAB
 -   Consider breaking library into separate parts?
     -   Non-UI elements in one package (i.e. WildcardMatch, ArithmeticParser)
