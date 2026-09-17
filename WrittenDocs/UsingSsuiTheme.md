@@ -151,6 +151,32 @@ Note that when the SsuiTheme is applied to a control, this will overwrite the br
     <ssui:IntegerSpinner x:Name="mySpinner" ButtonBackground="Red" ThemeValueExclude="ButtonBackground" />
 ```
 
+## Other Features and More Notes
+
+### Accent theme
+
+The `SsuiAppTheme` class allows you to set an accent theme that you can use in any SSUI-themed control. This can be used to give certain controls a different color or pop, to help them stand out from the rest of the controls.
+
+> [!NOTE]
+> This is the recommended way to have controls with different colors. While `ThemeValueExclude` allows you to have a control ignore the SsuiTheme for a few properties (so that you can instead set them locally), that can become a cumbersome way to supply alternate theming for multiple controls. Setting the AccentTheme and SubitemTheme (explained in brief later) are the best ways to have differently-themed controls while using SsuiAppTheme.
+
+There's a few ways to set up an accent theme for your SsuiAppTheme, one of the easiest being specifying a different accent theme color that's different from the main theme color in the constructor:
+
+```csharp
+    // we'll use Green as the main color, and Yellow as the accent color
+    public static SsuiAppTheme AppTheme { get; set; } = new SsuiAppTheme(Colors.Green, Colors.Yellow);
+```
+
+You can also set or edit a SsuiAppTheme's accent theme via its `AccentTheme` property, allowing you to initialize the SsuiTheme a different way or to modify specific brushes in the accent theme.
+
+From there, you can set `UseAccentTheme` on any control to have them use the accent theme's colors/brushes instead.
+
+```xaml
+    <flat:FlatButton Content="My Button 2" x:Name="btn2" UseAccentTheme="true" />
+```
+
+There is also a subitem theme that you can set in `SsuiAppTheme`, if you want the `Menu`, `ContextMenu`, and `SelectPanel` controls to use that for its child items instead. Make sure to also set the `UseSubitemThemeWith...` properties in the SsuiAppTheme to set which types of controls to use the subitem theme with. You won't need to change anything with the Menu, ContextMenu, or SelectPanel controls; they will start using the subitem theme with their child items automatically.
+
 ### Serializing SsuiTheme
 
 The SsuiTheme and SsuiAppTheme classes themselves are not suited for your regular serialization methods like XML or JSON serialization. WPF dependency objects are generally not built for supporting this (although from what I've seen online, this is generally worked around by serializing objects or controls to XAML instead).
@@ -229,7 +255,7 @@ See Microsoft's documentation on [WPF Freezable objects](https://learn.microsoft
 
 Most of the controls in Solid Shine UI have built-in support for applying and using a SsuiTheme, and if you want to, you can set up your own custom controls to also be able to support applying and using a SsuiTheme too!
 
-Solid Shine UI comes with "themed" versions of various base WPF controls that contains most of the logic and code needed: a ThemedControl, ThemedContentControl, and ThemedUserControl. Just change your control to inherit from one of these "themed" ones in place of the standard WPF control.
+Solid Shine UI comes with "themed" versions of various base WPF controls that contains most of the logic and code needed: a `ThemedControl`, `ThemedContentControl`, and `ThemedUserControl`. Just change your control to inherit from one of these "themed" ones in place of the standard WPF control.
 
 After that, you will then want to override the OnApplySsuiTheme method, and within there, set which properties to update with the applied SsuiTheme. You can use this code snippet to get started:
 
@@ -263,9 +289,9 @@ The recommended way to apply theme brushes to your controls is to use the `Apply
 
 Keep in mind that `null` can be passed in for theme. ApplyThemeBinding can handle the null value, it will then clear the existing SsuiTheme binding instead.
 
-For examples of how I have implemented this, take a look at the OnApplySsuiTheme code for [TabControl](https://github.com/JaykeBird/ssui/blob/b1ccb6761f25f03024067a46c2b1f33b37bd36c5/SolidShineUi/TabControl.cs#L953), [SpinnerBase](https://github.com/JaykeBird/ssui/blob/b1ccb6761f25f03024067a46c2b1f33b37bd36c5/SolidShineUi/Utils/SpinnerBase.cs#L492), and [PositonSelect](https://github.com/JaykeBird/ssui/blob/b1ccb6761f25f03024067a46c2b1f33b37bd36c5/SolidShineUi/PositionSelect.cs#L325).
+For examples of how I have implemented this, take a look at the OnApplySsuiTheme code for [TabControl](https://github.com/JaykeBird/ssui/blob/main/SolidShineUi/TabControl.cs#L953), [SpinnerBase](https://github.com/JaykeBird/ssui/blob/main/SolidShineUi/Utils/SpinnerBase.cs#L492), and [PositonSelect](https://github.com/JaykeBird/ssui/blob/main/SolidShineUi/PositionSelect.cs#L325).
 
-If you're wanting to look into using the SubitemTheme for child controls within your control, you can use the [OnApplySsuiTheme code for ContextMenu](https://github.com/JaykeBird/ssui/blob/b1ccb6761f25f03024067a46c2b1f33b37bd36c5/SolidShineUi/ContextMenu.cs#L511) as a starting point (just change `sat.UseSubitemThemeWithMenus` to `sat.UseSubitemThemeWithPanels`).
+If you're wanting to look into using the SubitemTheme for child controls within your control, you can use the [OnApplySsuiTheme code for ContextMenu](https://github.com/JaykeBird/ssui/blob/main/SolidShineUi/ContextMenu.cs#L511) as a starting point (just change `sat.UseSubitemThemeWithMenus` to `sat.UseSubitemThemeWithPanels`).
 
 If your control may create and display windows and you want to pass a SsuiAppTheme to it, you can use this code to try to locate a SsuiAppTheme:
 
