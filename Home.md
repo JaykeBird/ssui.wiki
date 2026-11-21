@@ -20,15 +20,19 @@ Note that for right now, there's still more work to be done, but a lot of docume
 
 For other releases, see [their respective release page](https://github.com/JaykeBird/ssui/releases/) for the changelog and any applicable breaking changes. I made specific pages for version 2.0 due to the lists being so long.
 
+## Future Versions
+
+[Roadmap](Roadmap)
+
+[Upcoming Breaking Changes](UpcomingBreakingChanges)
+
 ## Reference
 
 [Library Reference (1.9.7)](Reference)
 
 Library reference for 2.0 will be coming soon!
 
-## Development Notes
-
-[Roadmap](Roadmap)
+## Development / Advanced
 
 [Design Principles](DesignPrinciples)
 
