@@ -31,8 +31,9 @@ releasing in that version; all versions prior to 3.0 will not have those changes
     - Instead, it will control whether the SelectPanel is actively in multi-selecting mode, where clicking on controls (even without holding Ctrl) will add them to the selection
     - To control if the collection itself supports multiple selections, instead edit the collection's CanSelectMultiple property
     - Will be better experience for non-keyboard usage, better clarity on functionality, and will allow better UI to be built that more visibly reflects the SelectPanel's state
-- I'll be adjusting various controls to make sure `ColorSchemeChanged` is always raised after the `ColorScheme` property is updated
-    - Currently for a number of controls, the event is raised before the property is actually changed
+- I'll be adjusting various controls to make sure `ColorSchemeChanged` is always raised after `ApplyColorScheme` is called
+    - Currently for a number of controls, the event is raised before `ApplyColorScheme` actually applies the color scheme's values to the controls; the `ColorScheme` property itself has been updated though
+    - Also `ColorSchemeChanged` will be changed to a DependencyPropertyChangedEventHandler
 - Further adjustment to BrushSerializer to have different parsing/writing for certain values, more similar to something like Avalonia's RelativePoint or CSS values (e.g., to allow "100%", rather than "1.0" and setting "b")
     - This will not be backwards compatible with the existing version of BrushSerializer
     - I'll also add in a separate method to support deserializing brushes from the existing version of BrushSerializer
