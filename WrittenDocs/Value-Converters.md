@@ -1,7 +1,7 @@
 Solid Shine UI includes a number of various WPF value converters that can be used in any WPF app, even if you don't use any of the controls or other features included in the library. (Or, alternatively, if there's just a value converter or two that you need, you could also just copy that converter's code into your own project; this is totally fine, although I would appreciate a credit/mention!)
 
 > [!NOTE]
-> 
+>
 > If you're not familiar with WPF value converters, see Microsoft's documentation on [IValueConverter](https://learn.microsoft.com/en-us/dotnet/api/system.windows.data.ivalueconverter) and [WPF Data Binding](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/data/data-binding-overview).
 
 For Solid Shine UI 1.9.10 (and below), these converters are in either the `SolidShineUi` or `SolidShineUi.Utils` namespace.  
@@ -33,19 +33,19 @@ To describe the converters added in this library, here's a basic list/table, and
 
 ## ColorToBrushConverter
 
-*   **Valid input types:** Color
-*   **Output type:** SolidColorBrush
-*   **Valid parameter types:** No parameter needed
-*   **Supports convert back:** Yes
+* **Valid input types:** Color
+* **Output type:** SolidColorBrush
+* **Valid parameter types:** No parameter needed
+* **Supports convert back:** Yes
 
 Pretty basic and straightforward converter, to the point that Microsoft themselves use their own version of this as an example for demonstrating how to create a value converter. This simply allows creating a Brush from a Color object, by creating a SolidColorBrush and providing the inputted Color in the constructor.
 
 ## CornerRadiusModifierConverter
 
-*   **Valid input types:** CornerRadius, double
-*   **Output type:** CornerRadius
-*   **Valid parameter types:** CornerRadius, double
-*   **Supports convert back:** No
+* **Valid input types:** CornerRadius, double
+* **Output type:** CornerRadius
+* **Valid parameter types:** CornerRadius, double
+* **Supports convert back:** No
 
 This allows adding in two CornerRadius values, or adding a double value to an existing CornerRadius (e.g., to increase the radius of all corners by a value).
 
@@ -53,10 +53,10 @@ For example, when updating a bound CornerRadius property but you want to increas
 
 ## DebugOutputValueConverter
 
-*   **Valid input types:** Any
-*   **Output type:** Any
-*   **Valid parameter types:** string, IValueConverter, or none (no parameter needed)
-*   **Supports convert back:** Yes
+* **Valid input types:** Any
+* **Output type:** Any
+* **Valid parameter types:** string, IValueConverter, or none (no parameter needed)
+* **Supports convert back:** Yes
 
 This is less an actual "converter" and more of a debugging tool.
 
@@ -70,12 +70,13 @@ If a parameter is provided and that parameter is a string, that string value is 
 
 ## DelimitedStringToListConverter
 
-*   **Valid input types:** string
-*   **Output type:** List<string>
-*   **Valid parameter types:** char, string, or none (no parameter needed)
-*   **Supports convert back:** Yes
+* **Valid input types:** string
+* **Output type:** List<string>
+* **Valid parameter types:** char, string, or none (no parameter needed)
+* **Supports convert back:** Yes
 
-> [!WARNING] 
+> [!WARNING]
+>
 > This converter was added in SolidShineUi 2.0.2. This is not present in earlier versions of the library.
 
 This converter can take a string of comma-separated values (such as `apple,banana,orange`) and convert it into a List (`["apple", "banana", "orange"]`). This includes supporting quotes for values that contain a comma (such as `apple,"orange, mandarin",banana`). (If a value is in quotes and needs a quotation mark inside it, use double quotes to escape. E.g., `"orange, mandarin (""mandarin"")",apple` changes to `["orange, mandarin (\"mandarin\")", "apple"]`.)
@@ -88,10 +89,10 @@ If the input value is an empty or null string, then the conversion fails.
 
 ## DoubleStringConverter
 
-*   **Valid input types:** double
-*   **Output type:** string
-*   **Valid parameter types:** int, or none (no parameter needed)
-*   **Supports convert back:** Yes
+* **Valid input types:** double
+* **Output type:** string
+* **Valid parameter types:** int, or none (no parameter needed)
+* **Supports convert back:** Yes
 
 On the surface, having a converter that converts a double to a string seems unnecessary since in many cases, the double's string representation is automatically used where needed in WPF/XAML. However, the primary feature of this converter is providing the ability to round the double to a certain digit before outputting it as a string. This is useful for, say, a text block displaying the status/updates of a number that has a lot of fractional digits, and you only want/need the first 3 digits.
 
@@ -101,10 +102,10 @@ For example, providing an int parameter of "2" will convert the double 2.1345 to
 
 ## FilePathToIconConverter
 
-*   **Valid input types:** string, IEnumerable<string>
-*   **Output type:** BitmapSource
-*   **Valid parameter types:** No parameter needed
-*   **Supports convert back:** No
+* **Valid input types:** string, IEnumerable<string>
+* **Output type:** BitmapSource
+* **Valid parameter types:** No parameter needed
+* **Supports convert back:** No
 
 If the input string is a Windows file path, this converter will attempt to use a Windows API to get the system's icon for that file type. This can be useful when you have a file path and want to display an icon to go alongside it. If the string isn't a valid file path, then a null image source is returned.
 
@@ -112,10 +113,10 @@ If an IEnumerable (e.g., a list) of strings is supplied, only the first string o
 
 ## FilePathToNameConverter
 
-*   **Valid input types:** string, IEnumerable<string>
-*   **Output type:** string
-*   **Valid parameter types:** No parameter needed
-*   **Supports convert back:** No
+* **Valid input types:** string, IEnumerable<string>
+* **Output type:** string
+* **Valid parameter types:** No parameter needed
+* **Supports convert back:** No
 
 If the input string is a file path, this converter will grab the filename for the path provided; this is the name as the file appears within the folder itself, not including any of the parent directories. For example, "C:/folder/myfile.txt" will just return "myfile.txt". This is done using the [Path.GetFileName](https://learn.microsoft.com/en-us/dotnet/api/system.io.path.getfilename) method.
 
@@ -123,10 +124,10 @@ If an IEnumerable (e.g., a list) of strings is supplied, only the first string o
 
 ## FontWeightStringConverter
 
-*   **Valid input types:** int, FontWeight
-*   **Output type:** string
-*   **Valid parameter types:** No parameter needed
-*   **Supports convert back:** Yes
+* **Valid input types:** int, FontWeight
+* **Output type:** string
+* **Valid parameter types:** No parameter needed
+* **Supports convert back:** Yes
 
 This converter provides a corresponding English string for certain FontWeight values, based upon the values in WPF's [FontWeights](https://learn.microsoft.com/en-us/dotnet/api/system.windows.fontweights) class. For example, `400` will return the string "Normal" and `700` will return the string "Bold". If a value doesn't have a corresponding value in FontWeights, then the string "(no name)" is returned.
 
@@ -151,10 +152,10 @@ Corresponding strings and values:
 
 ## FontWeightValueConverter
 
-*   **Valid input types:** int
-*   **Output type:** FontWeight
-*   **Valid parameter types:** No parameter needed
-*   **Supports convert back:** Yes
+* **Valid input types:** int
+* **Output type:** FontWeight
+* **Valid parameter types:** No parameter needed
+* **Supports convert back:** Yes
 
 This is a simple converter that will take an integer value, and return the FontWeight by using the method [FontWeight.FromOpenTypeWeight](https://learn.microsoft.com/en-us/dotnet/api/system.windows.fontweight.fromopentypeweight). Use the table above for FontWeightStringConverter for some common values. The inputted values should be between (or including) 1 and 999.
 
@@ -162,10 +163,10 @@ Most fonts will only support some of the common values (typically "Normal" and "
 
 ## IconSizeConverter
 
-*   **Valid input types:** BitmapFrame, BitmapImage, string
-*   **Output type:** BitmapFrame
-*   **Valid parameter types:** int
-*   **Supports convert back:** No
+* **Valid input types:** BitmapFrame, BitmapImage, string
+* **Output type:** BitmapFrame
+* **Valid parameter types:** int
+* **Supports convert back:** No
 
 This converter will return a particular icon out of an ICO file that contains multiple icons at various sizes. The inputted string value should be from an ICO file that is an actual physical file, or is a URI resource (such as a http URL or pack URL) that can be located via the [BitmapDecoder.Create](https://learn.microsoft.com/en-us/dotnet/api/system.windows.media.imaging.bitmapdecoder.create#system-windows-media-imaging-bitmapdecoder-create(system-uri-system-windows-media-imaging-bitmapcreateoptions-system-windows-media-imaging-bitmapcacheoption)) method. A BitmapFrame or BitmapImage is supported as the source URI can be located from there. ICO file data from a stream or a byte array/span is not supported.
 
@@ -175,10 +176,10 @@ This is primarily used within Solid Shine UI to display a 16x16 icon in the top-
 
 ## MultiplierConverter
 
-*   **Valid input types:** double, IConvertible, string
-*   **Output type:** double
-*   **Valid parameter types:** double, IConvertible, string
-*   **Supports convert back:** Yes
+* **Valid input types:** double, IConvertible, string
+* **Output type:** double
+* **Valid parameter types:** double, IConvertible, string
+* **Supports convert back:** Yes
 
 This converter is pretty straightforward based upon the name: it will multiply a double by the value specified in the parameter. So if the value `8` is put in and the parameter is set to `6`, then the returned value will be `48`.
 
@@ -188,10 +189,10 @@ Converting back is supported by dividing the value by the parameter value rather
 
 ## ThicknessMultiplierConverter
 
-*   **Valid input types:** Thickness, double, IConvertible, string
-*   **Output type:** Thickness
-*   **Valid parameter types:** double, IConvertible, string
-*   **Supports convert back:** Yes
+* **Valid input types:** Thickness, double, IConvertible, string
+* **Output type:** Thickness
+* **Valid parameter types:** double, IConvertible, string
+* **Supports convert back:** Yes
 
 This converter is pretty straightforward based upon the name: it will multiply all values of a Thickness by the value specified in the parameter. So if the parameter is set to `4`, a Thickness of `(2, 2, 2, 2)` will return `(8, 8, 8, 8)`, and a Thickness of `(3, 1, 4, 2)` will return `(12, 4, 16, 8)`.
 
@@ -203,10 +204,10 @@ Converting back is supported by dividing the values by the parameter value rathe
 
 ## CornerRadiusMultiplierConverter
 
-*   **Valid input types:** CornerRadius, double, IConvertible, string
-*   **Output type:** CornerRadius
-*   **Valid parameter types:** double, IConvertible, string
-*   **Supports convert back:** Yes
+* **Valid input types:** CornerRadius, double, IConvertible, string
+* **Output type:** CornerRadius
+* **Valid parameter types:** double, IConvertible, string
+* **Supports convert back:** Yes
 
 This converter is pretty straightforward based upon the name: it will multiply all values of a CornerRadius by the value specified in the parameter. So if the parameter is set to `4`, a CornerRadius of `(2, 2, 2, 2)` will return `(8, 8, 8, 8)`, and a CornerRadius of `(3, 1, 4, 2)` will return `(12, 4, 16, 8)`.
 
@@ -218,10 +219,10 @@ Converting back is supported by dividing the values by the parameter value rathe
 
 ## PointMultiplierConverter
 
-*   **Valid input types:** Point, double, IConvertible, string
-*   **Output type:** Point
-*   **Valid parameter types:** double, IConvertible, string
-*   **Supports convert back:** Yes
+* **Valid input types:** Point, double, IConvertible, string
+* **Output type:** Point
+* **Valid parameter types:** double, IConvertible, string
+* **Supports convert back:** Yes
 
 This converter is pretty straightforward based upon the name: it will multiply all values of a Point by the value specified in the parameter. So if the parameter is set to `4`, a Point of `(2, 2)` will return `(8, 8)`, and a Point of `(3, 4)` will return `(12, 16)`.
 
@@ -233,10 +234,10 @@ Converting back is supported by dividing the values by the parameter value rathe
 
 ## PartialCornerRadiusConverter
 
-*   **Valid input types:** CornerRadius, double, IConvertible
-*   **Output type:** CornerRadius
-*   **Valid parameter types:** string, byte
-*   **Supports convert back:** No
+* **Valid input types:** CornerRadius, double, IConvertible
+* **Output type:** CornerRadius
+* **Valid parameter types:** string, byte
+* **Supports convert back:** No
 
 This converter allows you to select certain values of a CornerRadius to pass through in the returned CornerRadius object, and leave the others set to 0. For example, if you input a CornerRadius of `(2, 2, 2, 2)` and you only want the BottomRight and TopRight values to be passed through (and the others set to 0), this converter can change those particular values to 0 and return `(0, 2, 2, 0)`.
 
@@ -246,15 +247,16 @@ If the input is a double or an IConvertible object that can be converted to a do
 
 This is recommended if you have a CornerRadius value that you want to use across your interface, but for particular controls, you only want some of the corners to be rounded and others to remain square.
 
-> [!WARNING] 
+> [!WARNING]
+>
 > Support for an IConvertible as an input is added in Solid Shine UI 2.0. Previous versions with this converter still support a double being inputted.
 
 ## PartialThicknessConverter
 
-*   **Valid input types:** Thickness, double, IConvertible
-*   **Output type:** Thickness
-*   **Valid parameter types:** string, byte
-*   **Supports convert back:** No
+* **Valid input types:** Thickness, double, IConvertible
+* **Output type:** Thickness
+* **Valid parameter types:** string, byte
+* **Supports convert back:** No
 
 This converter allows you to select certain values of a Thickness to pass through in the returned Thickness object, and leave the others at 0. For example, if you input a Thickness of `(2, 2, 2, 2)` and you only want the Bottom and Right values to be passed through (and the others set to 0), this converter can change those particular values to 0 and return `(0, 0, 2, 2)`.
 
@@ -264,15 +266,16 @@ If the input is a double or an IConvertible object that can be converted to a do
 
 This is recommended if you have a Thickness you need to apply to a control, but you need to leave particular sides as 0.
 
-> [!WARNING] 
+> [!WARNING]
+>
 > Support for an IConvertible as an input is added in Solid Shine UI 2.0. Previous versions with this converter still support a double being inputted.
 
 ## RectConverter
 
-*   **Valid input types:** Array of 4 doubles
-*   **Output type:** Rect
-*   **Valid parameter types:** No parameter needed
-*   **Supports convert back:** Yes
+* **Valid input types:** Array of 4 doubles
+* **Output type:** Rect
+* **Valid parameter types:** No parameter needed
+* **Supports convert back:** Yes
 
 This is a multi-value converter to use with a MultiBinding.
 

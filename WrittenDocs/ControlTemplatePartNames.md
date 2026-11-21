@@ -3,7 +3,7 @@ modify the appearance of the controls pretty heavily without needing to create a
 but if you still need or want to move forward with making your own template, please read on.
 
 > [!NOTE]
-> 
+>
 > This only applies to the WPF version of Solid Shine UI. I'll be writing a version in the future for the Avalonia version
 
 One of the core concepts of many XAML frameworks, including WPF, is the idea of "lookless controls" - the logic and behavior is stored separately from the control's actual appearance. This means a developer could create their own appearance for a control, and it'll still have the same logic and functionality.
