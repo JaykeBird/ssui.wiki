@@ -31,3 +31,5 @@ Library reference for 2.0 will be coming soon!
 [Roadmap](Roadmap)
 
 [Design Principles](DesignPrinciples)
+
+[Control Template Part Names](ControlTemplatePartNames)

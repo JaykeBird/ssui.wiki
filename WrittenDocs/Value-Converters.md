@@ -1,6 +1,7 @@
 Solid Shine UI includes a number of various WPF value converters that can be used in any WPF app, even if you don't use any of the controls or other features included in the library. (Or, alternatively, if there's just a value converter or two that you need, you could also just copy that converter's code into your own project; this is totally fine, although I would appreciate a credit/mention!)
 
-> [!NOTE] 
+> [!NOTE]
+> 
 > If you're not familiar with WPF value converters, see Microsoft's documentation on [IValueConverter](https://learn.microsoft.com/en-us/dotnet/api/system.windows.data.ivalueconverter) and [WPF Data Binding](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/data/data-binding-overview).
 
 For Solid Shine UI 1.9.10 (and below), these converters are in either the `SolidShineUi` or `SolidShineUi.Utils` namespace.  
