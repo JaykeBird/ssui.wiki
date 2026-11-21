@@ -1,5 +1,6 @@
 {
     "MD041": false,
     "MD013": false,
-    "MD003": false
+    "MD003": false,
+    "MD007": { "indent": 4 }
 }
